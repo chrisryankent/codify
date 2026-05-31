@@ -1,0 +1,548 @@
+[
+  {
+    "lessonId": "rust-001",
+    "title": "Hello, Rust!",
+    "description": "Write your first Rust program and learn the basic structure.",
+    "languageId": "rust",
+    "contentMarkdown": "## Welcome to Rust \ud83e\udd80\n\nRust is a systems programming language designed for safety and speed. It prevents many common bugs at compile time.\n\n### Explanation\nA Rust program starts with a `main` function. The `println!` macro prints output to the console.\n\n### Example\n``` rust\nfn main() {\n  println!(\"Hello, Rust!\");\n}\n```\n\n### Real-life use\nRust is used for performance-critical applications like command-line tools, web servers, and systems code where memory safety is important.",
+    "starterCode": "fn main() {\n  println!(\"Hello, Rust!\");\n}",
+    "solutionCode": "fn main() {\n  println!(\"Hello, Rust!\");\n}",
+    "order": 1,
+    "durationMinutes": 8,
+    "points": 12,
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "rust-002",
+    "title": "Variables and Data Types in Rust",
+    "description": "Learn how Rust stores values with typed variables.",
+    "languageId": "rust",
+    "contentMarkdown": "## Variables and Data Types\n\nRust variables are immutable by default, and ownership rules keep memory safe. Use `let` to define a variable and `mut` when it must change.\n\n### Example\n``` rust\nfn main() {\n  let name = \"Alice\";\n  let age = 25;\n  println!(\"{} is {}\", name, age);\n}\n```\n\n### Real-life use\nRust's safe variable rules are ideal for low-level services, file processing, and applications that must avoid crashes and memory leaks.",
+    "starterCode": "fn main() {\n  let name = \"Alice\";\n  let age = 25;\n  println!(\"{} is {}\", name, age);\n}",
+    "solutionCode": "fn main() {\n  let name = \"Alice\";\n  let age = 25;\n  println!(\"{} is {}\", name, age);\n}",
+    "order": 2,
+    "durationMinutes": 10,
+    "points": 14,
+    "tags": [
+      "variables",
+      "types"
+    ]
+  },
+  {
+    "lessonId": "rust-003",
+    "title": "Operators and Expressions",
+    "description": "Explore arithmetic, comparison, and logical operators in Rust.",
+    "languageId": "rust",
+    "contentMarkdown": "## Operators and Expressions\n\nRust provides a rich set of operators to perform calculations, compare values, and build logic.\n\n### Types of Operators\n- **Arithmetic**: `+`, `-`, `*`, `/`, `%`\n- **Comparison**: `==`, `!=`, `<`, `>`, `<=`, `>=`\n- **Logical**: &&, ||, !\n- **Assignment**: `=`, `+=`, `-=`, `*=`, `/=`\n\n### Example\n``` rust\nfn main() {\n  let a = 10;\n  let b = 3;\n  println!(\"Sum: {}\", a + b);\n  println!(\"Remainder: {}\", a % b);\n  println!(\"Is a > b? {}\", a > b);\n  println!(\"Both positive? {}\", a > 0 && b > 0);\n}\n```\n\n### Real-life use\nOperators are used in every program \u2014 from calculating totals in a shopping cart to validating login conditions.",
+    "starterCode": "fn main() {\n  let a = 10;\n  let b = 3;\n  println!(\"Sum: {}\", a + b);\n  println!(\"Remainder: {}\", a % b);\n  println!(\"Is a > b? {}\", a > b);\n  println!(\"Both positive? {}\", a > 0 && b > 0);\n}",
+    "solutionCode": "fn main() {\n  let a = 10;\n  let b = 3;\n  println!(\"Sum: {}\", a + b);\n  println!(\"Remainder: {}\", a % b);\n  println!(\"Is a > b? {}\", a > b);\n  println!(\"Both positive? {}\", a > 0 && b > 0);\n}",
+    "order": 3,
+    "durationMinutes": 10,
+    "points": 14,
+    "tags": [
+      "operators",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "rust-004",
+    "title": "String Methods",
+    "description": "Manipulate text using Rust's built-in string methods.",
+    "languageId": "rust",
+    "contentMarkdown": "## String Methods\n\nStrings in Rust are complex due to ownership. `&str` is a string slice, `String` is owned.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` rust\nfn main() {\n  let sentence = \"  Hello, Rust World!  \";\n  println!(\"{}\", sentence.trim());\n  println!(\"{}\", sentence.trim().to_uppercase());\n  println!(\"{}\", sentence.trim().replace(\"Rust\", \"Amazing\"));\n  println!(\"{}\", sentence.trim().len());\n  println!(\"{}\", &sentence.trim()[7..11]);\n}\n```\n\n### Real-life use\nString methods are used to clean user input, format messages, parse CSV data, and validate fields like email addresses.",
+    "starterCode": "fn main() {\n  let sentence = \"  Hello, Rust World!  \";\n  println!(\"{}\", sentence.trim());\n  println!(\"{}\", sentence.trim().to_uppercase());\n  println!(\"{}\", sentence.trim().replace(\"Rust\", \"Amazing\"));\n  println!(\"{}\", sentence.trim().len());\n  println!(\"{}\", &sentence.trim()[7..11]);\n}",
+    "solutionCode": "fn main() {\n  let sentence = \"  Hello, Rust World!  \";\n  println!(\"{}\", sentence.trim());\n  println!(\"{}\", sentence.trim().to_uppercase());\n  println!(\"{}\", sentence.trim().replace(\"Rust\", \"Amazing\"));\n  println!(\"{}\", sentence.trim().len());\n  println!(\"{}\", &sentence.trim()[7..11]);\n}",
+    "order": 4,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "strings",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "rust-005",
+    "title": "Conditional Statements: if / else",
+    "description": "Control your program's flow using if, else if, and else blocks.",
+    "languageId": "rust",
+    "contentMarkdown": "## Conditional Statements\n\nConditionals let your program make decisions based on values or expressions.\n\n### Syntax\n``` rust\nif condition {\n    // ...\n}\n```\n\n### Example\n``` rust\nfn main() {\n  let score = 72;\n  if score >= 90 {\n    println!(\"Grade: A\");\n  } else if score >= 75 {\n    println!(\"Grade: B\");\n  } else if score >= 60 {\n    println!(\"Grade: C\");\n  } else {\n    println!(\"Grade: F\");\n  }\n}\n```\n\n### Real-life use\nConditionals are used in login checks, access control, pricing tiers, and any decision-making logic in applications.",
+    "starterCode": "fn main() {\n  let score = 72;\n  if score >= 90 {\n    println!(\"Grade: A\");\n  } else if score >= 75 {\n    println!(\"Grade: B\");\n  } else if score >= 60 {\n    println!(\"Grade: C\");\n  } else {\n    println!(\"Grade: F\");\n  }\n}",
+    "solutionCode": "fn main() {\n  let score = 72;\n  if score >= 90 {\n    println!(\"Grade: A\");\n  } else if score >= 75 {\n    println!(\"Grade: B\");\n  } else if score >= 60 {\n    println!(\"Grade: C\");\n  } else {\n    println!(\"Grade: F\");\n  }\n}",
+    "order": 5,
+    "durationMinutes": 12,
+    "points": 14,
+    "tags": [
+      "conditionals",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "rust-006",
+    "title": "Switch Statements",
+    "description": "Use switch to handle multiple fixed conditions cleanly.",
+    "languageId": "rust",
+    "contentMarkdown": "## Switch Statements\n\nRust uses `match` for pattern matching, which is more powerful than traditional switch statements.\n\n### Syntax\n``` rust\nswitch variable {\n    case value: \n        // ...\n    default:\n        // ...\n}\n```\n\n### Example\n``` rust\nfn main() {\n  let day = \"Monday\";\n  match day {\n    \"Monday\" | \"Tuesday\" | \"Wednesday\" | \"Thursday\" | \"Friday\" => println!(\"Weekday\"),\n    \"Saturday\" | \"Sunday\" => println!(\"Weekend\"),\n    _ => println!(\"Unknown day\"),\n  }\n}\n```\n\n### Real-life use\nMatch expressions are great for mapping commands, statuses, or menu choices to actions \u2014 e.g., routing HTTP methods.",
+    "starterCode": "fn main() {\n  let day = \"Monday\";\n  match day {\n    \"Monday\" | \"Tuesday\" | \"Wednesday\" | \"Thursday\" | \"Friday\" => println!(\"Weekday\"),\n    \"Saturday\" | \"Sunday\" => println!(\"Weekend\"),\n    _ => println!(\"Unknown day\"),\n  }\n}",
+    "solutionCode": "fn main() {\n  let day = \"Monday\";\n  match day {\n    \"Monday\" | \"Tuesday\" | \"Wednesday\" | \"Thursday\" | \"Friday\" => println!(\"Weekday\"),\n    \"Saturday\" | \"Sunday\" => println!(\"Weekend\"),\n    _ => println!(\"Unknown day\"),\n  }\n}",
+    "order": 6,
+    "durationMinutes": 10,
+    "points": 13,
+    "tags": [
+      "conditionals",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "rust-007",
+    "title": "for Loops",
+    "description": "Repeat actions a set number of times using the for loop.",
+    "languageId": "rust",
+    "contentMarkdown": "## for Loops\n\nRust's `for` loop works with iterators and is very safe and efficient.\n\n### Syntax\n``` rust\nfor (initialization; condition; update) {\n    // ...\n}\n```\n\n### Example\n``` rust\nfn main() {\n  for i in 1..=10 {\n    println!(\"5 x {} = {}\", i, 5 * i);\n  }\n}\n```\n\n### Enhanced for (for-each)\nA for-each loop iterates over each item in a collection.\n\n### Real-life use\nLoops are essential for iterating over lists of users, processing batches of transactions, and generating repeated UI elements.",
+    "starterCode": "fn main() {\n  for i in 1..=10 {\n    println!(\"5 x {} = {}\", i, 5 * i);\n  }\n}",
+    "solutionCode": "fn main() {\n  for i in 1..=10 {\n    println!(\"5 x {} = {}\", i, 5 * i);\n  }\n}",
+    "order": 7,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "loops",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "rust-008",
+    "title": "while and do-while Loops",
+    "description": "Use while loops when the number of iterations is unknown.",
+    "languageId": "rust",
+    "contentMarkdown": "## while and do-while Loops\n\nRust has `while` and `loop` constructs for conditional and infinite looping.\n\n### while Loop\n``` rust\nwhile condition {\n    // ...\n}\n```\n\n### do-while Loop\nA do-while loop runs once before checking the condition.\n``` rust\ndo {\n    // ...\n} while (condition);\n```\n\n### Example\n``` rust\nfn main() {\n  let mut count = 1;\n  while count <= 5 {\n    println!(\"Count: {}\", count);\n    count += 1;\n  }\n\n  let mut num = 1;\n  loop {\n    println!(\"loop: {}\", num);\n    num += 1;\n    if num > 3 { break; }\n  }\n}\n```\n\n### Real-life use\nwhile loops are used when waiting for user input, polling a service, or reading lines from a file until the end.",
+    "starterCode": "fn main() {\n  let mut count = 1;\n  while count <= 5 {\n    println!(\"Count: {}\", count);\n    count += 1;\n  }\n\n  let mut num = 1;\n  loop {\n    println!(\"loop: {}\", num);\n    num += 1;\n    if num > 3 { break; }\n  }\n}",
+    "solutionCode": "fn main() {\n  let mut count = 1;\n  while count <= 5 {\n    println!(\"Count: {}\", count);\n    count += 1;\n  }\n\n  let mut num = 1;\n  loop {\n    println!(\"loop: {}\", num);\n    num += 1;\n    if num > 3 { break; }\n  }\n}",
+    "order": 8,
+    "durationMinutes": 12,
+    "points": 14,
+    "tags": [
+      "loops",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "rust-009",
+    "title": "Arrays",
+    "description": "Store and access multiple values in a fixed-size array.",
+    "languageId": "rust",
+    "contentMarkdown": "## Arrays\n\nAn array holds a fixed number of values of the same type. Array indices start at 0.\n\n### Declaration\n``` rust\nType name[size];\n```\n\n### Example\n``` rust\nfn main() {\n  let scores = [88, 92, 75, 63, 97];\n  let mut sum = 0;\n  for &score in scores.iter() {\n    sum += score;\n  }\n  let average = sum as f64 / scores.len() as f64;\n  println!(\"Total: {}\", sum);\n  println!(\"Average: {}\", average);\n  println!(\"First score: {}\", scores[0]);\n}\n```\n\n### Real-life use\nArrays are used to store fixed sets of data like days of the week, pixel values in an image, or a batch of sensor readings.",
+    "starterCode": "fn main() {\n  let scores = [88, 92, 75, 63, 97];\n  let mut sum = 0;\n  for &score in scores.iter() {\n    sum += score;\n  }\n  let average = sum as f64 / scores.len() as f64;\n  println!(\"Total: {}\", sum);\n  println!(\"Average: {}\", average);\n  println!(\"First score: {}\", scores[0]);\n}",
+    "solutionCode": "fn main() {\n  let scores = [88, 92, 75, 63, 97];\n  let mut sum = 0;\n  for &score in scores.iter() {\n    sum += score;\n  }\n  let average = sum as f64 / scores.len() as f64;\n  println!(\"Total: {}\", sum);\n  println!(\"Average: {}\", average);\n  println!(\"First score: {}\", scores[0]);\n}",
+    "order": 9,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "arrays",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "rust-010",
+    "title": "Dynamic Arrays / Vectors",
+    "description": "Use dynamic arrays for resizable collections.",
+    "languageId": "rust",
+    "contentMarkdown": "## Dynamic Arrays\n\nVectors (`Vec<T>`) are dynamic arrays that can grow or shrink. They have many methods.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` rust\nfn main() {\n  let mut fruits = Vec::new();\n  fruits.push(\"Apple\".to_string());\n  fruits.push(\"Banana\".to_string());\n  fruits.push(\"Cherry\".to_string());\n  \n  if let Some(pos) = fruits.iter().position(|f| f == \"Banana\") {\n    fruits.remove(pos);\n  }\n  \n  println!(\"{:?}\", fruits);\n  println!(\"Size: {}\", fruits.len());\n  for fruit in &fruits {\n    println!(\"{}\", fruit);\n  }\n}\n```\n\n### Real-life use\nVectors are ideal for shopping carts, todo lists, search results, or any collection where items are added or removed at runtime.",
+    "starterCode": "fn main() {\n  let mut fruits = Vec::new();\n  fruits.push(\"Apple\".to_string());\n  fruits.push(\"Banana\".to_string());\n  fruits.push(\"Cherry\".to_string());\n  \n  if let Some(pos) = fruits.iter().position(|f| f == \"Banana\") {\n    fruits.remove(pos);\n  }\n  \n  println!(\"{:?}\", fruits);\n  println!(\"Size: {}\", fruits.len());\n  for fruit in &fruits {\n    println!(\"{}\", fruit);\n  }\n}",
+    "solutionCode": "fn main() {\n  let mut fruits = Vec::new();\n  fruits.push(\"Apple\".to_string());\n  fruits.push(\"Banana\".to_string());\n  fruits.push(\"Cherry\".to_string());\n  \n  if let Some(pos) = fruits.iter().position(|f| f == \"Banana\") {\n    fruits.remove(pos);\n  }\n  \n  println!(\"{:?}\", fruits);\n  println!(\"Size: {}\", fruits.len());\n  for fruit in &fruits {\n    println!(\"{}\", fruit);\n  }\n}",
+    "order": 10,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "rust-011",
+    "title": "Functions",
+    "description": "Define and call reusable blocks of code using functions.",
+    "languageId": "rust",
+    "contentMarkdown": "## Functions\n\nFunctions are reusable blocks of code that perform a specific task. They help avoid repetition and make code easier to maintain.\n\n### Syntax\n``` rust\nreturnType functionName(parameters) {\n    // ...\n}\n```\n\n### Example\n``` rust\nfn add(a: i32, b: i32) -> i32 {\n  a + b\n}\n\nfn greet(name: &str) -> String {\n  format!(\"Hello, {}!\", name)\n}\n\nfn main() {\n  println!(\"{}\", add(5, 3));\n  println!(\"{}\", greet(\"Alice\"));\n}\n```\n\n### Real-life use\nFunctions are used everywhere \u2014 calculating tax, formatting dates, validating email addresses \u2014 any task that may need to run more than once.",
+    "starterCode": "fn add(a: i32, b: i32) -> i32 {\n  a + b\n}\n\nfn greet(name: &str) -> String {\n  format!(\"Hello, {}!\", name)\n}\n\nfn main() {\n  println!(\"{}\", add(5, 3));\n  println!(\"{}\", greet(\"Alice\"));\n}",
+    "solutionCode": "fn add(a: i32, b: i32) -> i32 {\n  a + b\n}\n\nfn greet(name: &str) -> String {\n  format!(\"Hello, {}!\", name)\n}\n\nfn main() {\n  println!(\"{}\", add(5, 3));\n  println!(\"{}\", greet(\"Alice\"));\n}",
+    "order": 11,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "functions",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "rust-012",
+    "title": "Function Overloading",
+    "description": "Define multiple functions with the same name but different parameters.",
+    "languageId": "rust",
+    "contentMarkdown": "## Function Overloading\n\nRust doesn't support function overloading. Each function must have a unique name.\n\n### Rules\nDefine rules that specify how the function or class should behave.\n\n### Example\n``` rust\n// Rust doesn't support overloading\nfn multiply(a: i32, b: i32) -> i32 {\n  a * b\n}\n\nfn multiply_float(a: f64, b: f64) -> f64 {\n  a * b\n}\n\nfn multiply_three(a: i32, b: i32, c: i32) -> i32 {\n  a * b * c\n}\n\nfn main() {\n  println!(\"{}\", multiply(3, 4));\n  println!(\"{}\", multiply_float(2.5, 3.0));\n  println!(\"{}\", multiply_three(2, 3, 4));\n}\n```\n\n### Real-life use\nDifferent function names for similar operations are used in utility functions that need to handle different types.",
+    "starterCode": "// Rust doesn't support overloading\nfn multiply(a: i32, b: i32) -> i32 {\n  a * b\n}\n\nfn multiply_float(a: f64, b: f64) -> f64 {\n  a * b\n}\n\nfn multiply_three(a: i32, b: i32, c: i32) -> i32 {\n  a * b * c\n}\n\nfn main() {\n  println!(\"{}\", multiply(3, 4));\n  println!(\"{}\", multiply_float(2.5, 3.0));\n  println!(\"{}\", multiply_three(2, 3, 4));\n}",
+    "solutionCode": "// Rust doesn't support overloading\nfn multiply(a: i32, b: i32) -> i32 {\n  a * b\n}\n\nfn multiply_float(a: f64, b: f64) -> f64 {\n  a * b\n}\n\nfn multiply_three(a: i32, b: i32, c: i32) -> i32 {\n  a * b * c\n}\n\nfn main() {\n  println!(\"{}\", multiply(3, 4));\n  println!(\"{}\", multiply_float(2.5, 3.0));\n  println!(\"{}\", multiply_three(2, 3, 4));\n}",
+    "order": 12,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "functions",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "rust-013",
+    "title": "Classes and Objects",
+    "description": "Model real-world entities using classes and instantiate them as objects.",
+    "languageId": "rust",
+    "contentMarkdown": "## Classes and Objects\n\nRust doesn't have classes, but structs with implementations provide similar functionality.\n\n### Example\n``` rust\nstruct Car {\n  brand: String,\n  year: u32,\n}\n\nimpl Car {\n  fn describe(&self) {\n    println!(\"{} ({})\", self.brand, self.year);\n  }\n}\n\nfn main() {\n  let car1 = Car { brand: \"Toyota\".to_string(), year: 2022 };\n  let car2 = Car { brand: \"Tesla\".to_string(), year: 2024 };\n  car1.describe();\n  car2.describe();\n}\n```\n\n### Real-life use\nStructs with implementations model anything: User, Product, Order, Invoice \u2014 the foundation of every Rust application.",
+    "starterCode": "struct Car {\n  brand: String,\n  year: u32,\n}\n\nimpl Car {\n  fn describe(&self) {\n    println!(\"{} ({})\", self.brand, self.year);\n  }\n}\n\nfn main() {\n  let car1 = Car { brand: \"Toyota\".to_string(), year: 2022 };\n  let car2 = Car { brand: \"Tesla\".to_string(), year: 2024 };\n  car1.describe();\n  car2.describe();\n}",
+    "solutionCode": "struct Car {\n  brand: String,\n  year: u32,\n}\n\nimpl Car {\n  fn describe(&self) {\n    println!(\"{} ({})\", self.brand, self.year);\n  }\n}\n\nfn main() {\n  let car1 = Car { brand: \"Toyota\".to_string(), year: 2022 };\n  let car2 = Car { brand: \"Tesla\".to_string(), year: 2024 };\n  car1.describe();\n  car2.describe();\n}",
+    "order": 13,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "oop",
+      "classes"
+    ]
+  },
+  {
+    "lessonId": "rust-014",
+    "title": "Constructors",
+    "description": "Initialize objects cleanly using constructors.",
+    "languageId": "rust",
+    "contentMarkdown": "## Constructors\n\nRust doesn't have constructors, but you can create associated functions that return initialized structs.\n\n### Rules\nDefine rules that specify how the function or class should behave.\n\n### Example\n``` rust\nstruct Person {\n  name: String,\n  age: u32,\n}\n\nimpl Person {\n  fn new(name: String, age: u32) -> Person {\n    Person { name, age }\n  }\n\n  fn introduce(&self) {\n    println!(\"Hi, I'm {} and I'm {} years old.\", self.name, self.age);\n  }\n}\n\nfn main() {\n  let p1 = Person::new(\"Alice\".to_string(), 30);\n  let p2 = Person::new(\"Bob\".to_string(), 25);\n  p1.introduce();\n  p2.introduce();\n}\n```\n\n### Real-life use\nAssociated functions ensure structs are always created in a valid state, preventing missing or invalid values.",
+    "starterCode": "struct Person {\n  name: String,\n  age: u32,\n}\n\nimpl Person {\n  fn new(name: String, age: u32) -> Person {\n    Person { name, age }\n  }\n\n  fn introduce(&self) {\n    println!(\"Hi, I'm {} and I'm {} years old.\", self.name, self.age);\n  }\n}\n\nfn main() {\n  let p1 = Person::new(\"Alice\".to_string(), 30);\n  let p2 = Person::new(\"Bob\".to_string(), 25);\n  p1.introduce();\n  p2.introduce();\n}",
+    "solutionCode": "struct Person {\n  name: String,\n  age: u32,\n}\n\nimpl Person {\n  fn new(name: String, age: u32) -> Person {\n    Person { name, age }\n  }\n\n  fn introduce(&self) {\n    println!(\"Hi, I'm {} and I'm {} years old.\", self.name, self.age);\n  }\n}\n\nfn main() {\n  let p1 = Person::new(\"Alice\".to_string(), 30);\n  let p2 = Person::new(\"Bob\".to_string(), 25);\n  p1.introduce();\n  p2.introduce();\n}",
+    "order": 14,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "oop",
+      "constructors"
+    ]
+  },
+  {
+    "lessonId": "rust-015",
+    "title": "Encapsulation",
+    "description": "Protect class fields using private access and public methods.",
+    "languageId": "rust",
+    "contentMarkdown": "## Encapsulation\n\nRust uses `pub` for public visibility and private by default.\n\n### Example\n``` rust\nstruct BankAccount {\n  balance: f64,\n}\n\nimpl BankAccount {\n  fn new(initial_balance: f64) -> BankAccount {\n    BankAccount { balance: initial_balance }\n  }\n\n  pub fn get_balance(&self) -> f64 {\n    self.balance\n  }\n\n  pub fn deposit(&mut self, amount: f64) {\n    if amount > 0.0 {\n      self.balance += amount;\n    }\n  }\n\n  pub fn withdraw(&mut self, amount: f64) {\n    if amount > 0.0 && amount <= self.balance {\n      self.balance -= amount;\n    }\n  }\n}\n\nfn main() {\n  let mut account = BankAccount::new(1000.0);\n  account.deposit(500.0);\n  account.withdraw(200.0);\n  println!(\"Balance: {}\", account.get_balance());\n}\n```\n\n### Real-life use\nPublic/private visibility protects internal state and provides controlled access to data.",
+    "starterCode": "struct BankAccount {\n  balance: f64,\n}\n\nimpl BankAccount {\n  fn new(initial_balance: f64) -> BankAccount {\n    BankAccount { balance: initial_balance }\n  }\n\n  pub fn get_balance(&self) -> f64 {\n    self.balance\n  }\n\n  pub fn deposit(&mut self, amount: f64) {\n    if amount > 0.0 {\n      self.balance += amount;\n    }\n  }\n\n  pub fn withdraw(&mut self, amount: f64) {\n    if amount > 0.0 && amount <= self.balance {\n      self.balance -= amount;\n    }\n  }\n}\n\nfn main() {\n  let mut account = BankAccount::new(1000.0);\n  account.deposit(500.0);\n  account.withdraw(200.0);\n  println!(\"Balance: {}\", account.get_balance());\n}",
+    "solutionCode": "struct BankAccount {\n  balance: f64,\n}\n\nimpl BankAccount {\n  fn new(initial_balance: f64) -> BankAccount {\n    BankAccount { balance: initial_balance }\n  }\n\n  pub fn get_balance(&self) -> f64 {\n    self.balance\n  }\n\n  pub fn deposit(&mut self, amount: f64) {\n    if amount > 0.0 {\n      self.balance += amount;\n    }\n  }\n\n  pub fn withdraw(&mut self, amount: f64) {\n    if amount > 0.0 && amount <= self.balance {\n      self.balance -= amount;\n    }\n  }\n}\n\nfn main() {\n  let mut account = BankAccount::new(1000.0);\n  account.deposit(500.0);\n  account.withdraw(200.0);\n  println!(\"Balance: {}\", account.get_balance());\n}",
+    "order": 15,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "oop",
+      "encapsulation"
+    ]
+  },
+  {
+    "lessonId": "rust-016",
+    "title": "Inheritance",
+    "description": "Reuse and extend class behavior using inheritance.",
+    "languageId": "rust",
+    "contentMarkdown": "## Inheritance\n\nRust doesn't have inheritance, but traits provide polymorphism and code reuse.\n\n### Example\n``` rust\n// Rust uses traits instead of inheritance\ntrait Animal {\n  fn sound(&self);\n}\n\nstruct Dog {\n  name: String,\n}\n\nimpl Animal for Dog {\n  fn sound(&self) {\n    println!(\"{} barks!\", self.name);\n  }\n}\n\nstruct Cat {\n  name: String,\n}\n\nimpl Animal for Cat {\n  fn sound(&self) {\n    println!(\"{} meows!\", self.name);\n  }\n}\n\nfn main() {\n  let dog = Dog { name: \"Rex\".to_string() };\n  let cat = Cat { name: \"Whiskers\".to_string() };\n  dog.sound();\n  cat.sound();\n}\n```\n\n### Real-life use\nTraits provide polymorphism and code reuse without the complexity of inheritance hierarchies.",
+    "starterCode": "// Rust uses traits instead of inheritance\ntrait Animal {\n  fn sound(&self);\n}\n\nstruct Dog {\n  name: String,\n}\n\nimpl Animal for Dog {\n  fn sound(&self) {\n    println!(\"{} barks!\", self.name);\n  }\n}\n\nstruct Cat {\n  name: String,\n}\n\nimpl Animal for Cat {\n  fn sound(&self) {\n    println!(\"{} meows!\", self.name);\n  }\n}\n\nfn main() {\n  let dog = Dog { name: \"Rex\".to_string() };\n  let cat = Cat { name: \"Whiskers\".to_string() };\n  dog.sound();\n  cat.sound();\n}",
+    "solutionCode": "// Rust uses traits instead of inheritance\ntrait Animal {\n  fn sound(&self);\n}\n\nstruct Dog {\n  name: String,\n}\n\nimpl Animal for Dog {\n  fn sound(&self) {\n    println!(\"{} barks!\", self.name);\n  }\n}\n\nstruct Cat {\n  name: String,\n}\n\nimpl Animal for Cat {\n  fn sound(&self) {\n    println!(\"{} meows!\", self.name);\n  }\n}\n\nfn main() {\n  let dog = Dog { name: \"Rex\".to_string() };\n  let cat = Cat { name: \"Whiskers\".to_string() };\n  dog.sound();\n  cat.sound();\n}",
+    "order": 16,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "inheritance"
+    ]
+  },
+  {
+    "lessonId": "rust-017",
+    "title": "Polymorphism",
+    "description": "Use inheritance and method overriding for flexible behavior.",
+    "languageId": "rust",
+    "contentMarkdown": "## Polymorphism\n\nTraits in Rust provide polymorphism - a type can implement multiple traits.\n\n### Example\n``` rust\ntrait Shape {\n  fn draw(&self);\n}\n\nstruct Circle;\nimpl Shape for Circle {\n  fn draw(&self) {\n    println!(\"Drawing a circle\");\n  }\n}\n\nstruct Rectangle;\nimpl Shape for Rectangle {\n  fn draw(&self) {\n    println!(\"Drawing a rectangle\");\n  }\n}\n\nfn main() {\n  let shapes: Vec<Box<dyn Shape>> = vec![Box::new(Circle), Box::new(Rectangle), Box::new(Circle)];\n  for shape in shapes {\n    shape.draw();\n  }\n}\n```\n\n### Real-life use\nTraits power plugin systems, serialization frameworks, and any code that needs to work with multiple types through a common interface.",
+    "starterCode": "trait Shape {\n  fn draw(&self);\n}\n\nstruct Circle;\nimpl Shape for Circle {\n  fn draw(&self) {\n    println!(\"Drawing a circle\");\n  }\n}\n\nstruct Rectangle;\nimpl Shape for Rectangle {\n  fn draw(&self) {\n    println!(\"Drawing a rectangle\");\n  }\n}\n\nfn main() {\n  let shapes: Vec<Box<dyn Shape>> = vec![Box::new(Circle), Box::new(Rectangle), Box::new(Circle)];\n  for shape in shapes {\n    shape.draw();\n  }\n}",
+    "solutionCode": "trait Shape {\n  fn draw(&self);\n}\n\nstruct Circle;\nimpl Shape for Circle {\n  fn draw(&self) {\n    println!(\"Drawing a circle\");\n  }\n}\n\nstruct Rectangle;\nimpl Shape for Rectangle {\n  fn draw(&self) {\n    println!(\"Drawing a rectangle\");\n  }\n}\n\nfn main() {\n  let shapes: Vec<Box<dyn Shape>> = vec![Box::new(Circle), Box::new(Rectangle), Box::new(Circle)];\n  for shape in shapes {\n    shape.draw();\n  }\n}",
+    "order": 17,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "polymorphism"
+    ]
+  },
+  {
+    "lessonId": "rust-018",
+    "title": "Abstract Classes / Interfaces",
+    "description": "Define incomplete blueprints that subclasses must complete.",
+    "languageId": "rust",
+    "contentMarkdown": "## Abstract Classes / Interfaces\n\nRust uses traits to define contracts that types must implement.\n\n### Example\n``` rust\ntrait Vehicle {\n  fn fuel_type(&self);\n  fn describe(&self);\n}\n\nstruct ElectricCar {\n  brand: String,\n}\n\nimpl Vehicle for ElectricCar {\n  fn fuel_type(&self) {\n    println!(\"{} runs on electricity.\", self.brand);\n  }\n\n  fn describe(&self) {\n    println!(\"Vehicle brand: {}\", self.brand);\n  }\n}\n\nfn main() {\n  let car = ElectricCar { brand: \"Tesla\".to_string() };\n  car.describe();\n  car.fuel_type();\n}\n```\n\n### Real-life use\nTraits define contracts in frameworks \u2014 e.g., a Serialize trait that forces all data types to implement serialization.",
+    "starterCode": "trait Vehicle {\n  fn fuel_type(&self);\n  fn describe(&self);\n}\n\nstruct ElectricCar {\n  brand: String,\n}\n\nimpl Vehicle for ElectricCar {\n  fn fuel_type(&self) {\n    println!(\"{} runs on electricity.\", self.brand);\n  }\n\n  fn describe(&self) {\n    println!(\"Vehicle brand: {}\", self.brand);\n  }\n}\n\nfn main() {\n  let car = ElectricCar { brand: \"Tesla\".to_string() };\n  car.describe();\n  car.fuel_type();\n}",
+    "solutionCode": "trait Vehicle {\n  fn fuel_type(&self);\n  fn describe(&self);\n}\n\nstruct ElectricCar {\n  brand: String,\n}\n\nimpl Vehicle for ElectricCar {\n  fn fuel_type(&self) {\n    println!(\"{} runs on electricity.\", self.brand);\n  }\n\n  fn describe(&self) {\n    println!(\"Vehicle brand: {}\", self.brand);\n  }\n}\n\nfn main() {\n  let car = ElectricCar { brand: \"Tesla\".to_string() };\n  car.describe();\n  car.fuel_type();\n}",
+    "order": 18,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "abstraction"
+    ]
+  },
+  {
+    "lessonId": "rust-019",
+    "title": "Error Handling",
+    "description": "Handle runtime errors gracefully.",
+    "languageId": "rust",
+    "contentMarkdown": "## Error Handling\n\nRust uses `Result<T, E>` for recoverable errors and `panic!` for unrecoverable ones.\n\n### Example\n``` rust\nuse std::fs::File;\nuse std::io::{self, Read};\n\nfn read_file() -> Result<String, io::Error> {\n  let mut file = File::open(\"nonexistent.txt\")?;\n  let mut contents = String::new();\n  file.read_to_string(&mut contents)?;\n  Ok(contents)\n}\n\nfn main() {\n  match read_file() {\n    Ok(contents) => println!(\"File contents: {}\", contents),\n    Err(e) => println!(\"Error: {}\", e),\n  }\n}\n```\n\n### Real-life use\nResult types are critical in file I/O, network requests, database operations, and parsing.",
+    "starterCode": "use std::fs::File;\nuse std::io::{self, Read};\n\nfn read_file() -> Result<String, io::Error> {\n  let mut file = File::open(\"nonexistent.txt\")?;\n  let mut contents = String::new();\n  file.read_to_string(&mut contents)?;\n  Ok(contents)\n}\n\nfn main() {\n  match read_file() {\n    Ok(contents) => println!(\"File contents: {}\", contents),\n    Err(e) => println!(\"Error: {}\", e),\n  }\n}",
+    "solutionCode": "use std::fs::File;\nuse std::io::{self, Read};\n\nfn read_file() -> Result<String, io::Error> {\n  let mut file = File::open(\"nonexistent.txt\")?;\n  let mut contents = String::new();\n  file.read_to_string(&mut contents)?;\n  Ok(contents)\n}\n\nfn main() {\n  match read_file() {\n    Ok(contents) => println!(\"File contents: {}\", contents),\n    Err(e) => println!(\"Error: {}\", e),\n  }\n}",
+    "order": 19,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "exceptions",
+      "error-handling"
+    ]
+  },
+  {
+    "lessonId": "rust-020",
+    "title": "Custom Exceptions / Errors",
+    "description": "Create your own exception classes to represent domain-specific errors.",
+    "languageId": "rust",
+    "contentMarkdown": "## Custom Exceptions / Errors\n\nYou can create custom error types by implementing the `Error` trait.\n\n### Example\n``` rust\nuse std::fmt;\n\n#[derive(Debug)]\nstruct InsufficientFundsError {\n  amount: f64,\n}\n\nimpl fmt::Display for InsufficientFundsError {\n  fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {\n    write!(f, \"Insufficient funds. Tried to withdraw: {}\", self.amount)\n  }\n}\n\nimpl std::error::Error for InsufficientFundsError {}\n\nstruct Wallet {\n  balance: f64,\n}\n\nimpl Wallet {\n  fn withdraw(&mut self, amount: f64) -> Result<(), InsufficientFundsError> {\n    if amount > self.balance {\n      return Err(InsufficientFundsError { amount });\n    }\n    self.balance -= amount;\n    println!(\"Withdrew: {}. Remaining: {}\", amount, self.balance);\n    Ok(())\n  }\n}\n\nfn main() {\n  let mut wallet = Wallet { balance: 100.0 };\n  match wallet.withdraw(50.0) {\n    Ok(()) => {},\n    Err(e) => println!(\"{}\", e),\n  }\n  match wallet.withdraw(80.0) {\n    Ok(()) => {},\n    Err(e) => println!(\"{}\", e),\n  }\n}\n```\n\n### Real-life use\nCustom errors improve error clarity \u2014 ValidationError, NetworkError, and AuthenticationError all convey domain meaning.",
+    "starterCode": "use std::fmt;\n\n#[derive(Debug)]\nstruct InsufficientFundsError {\n  amount: f64,\n}\n\nimpl fmt::Display for InsufficientFundsError {\n  fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {\n    write!(f, \"Insufficient funds. Tried to withdraw: {}\", self.amount)\n  }\n}\n\nimpl std::error::Error for InsufficientFundsError {}\n\nstruct Wallet {\n  balance: f64,\n}\n\nimpl Wallet {\n  fn withdraw(&mut self, amount: f64) -> Result<(), InsufficientFundsError> {\n    if amount > self.balance {\n      return Err(InsufficientFundsError { amount });\n    }\n    self.balance -= amount;\n    println!(\"Withdrew: {}. Remaining: {}\", amount, self.balance);\n    Ok(())\n  }\n}\n\nfn main() {\n  let mut wallet = Wallet { balance: 100.0 };\n  match wallet.withdraw(50.0) {\n    Ok(()) => {},\n    Err(e) => println!(\"{}\", e),\n  }\n  match wallet.withdraw(80.0) {\n    Ok(()) => {},\n    Err(e) => println!(\"{}\", e),\n  }\n}",
+    "solutionCode": "use std::fmt;\n\n#[derive(Debug)]\nstruct InsufficientFundsError {\n  amount: f64,\n}\n\nimpl fmt::Display for InsufficientFundsError {\n  fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {\n    write!(f, \"Insufficient funds. Tried to withdraw: {}\", self.amount)\n  }\n}\n\nimpl std::error::Error for InsufficientFundsError {}\n\nstruct Wallet {\n  balance: f64,\n}\n\nimpl Wallet {\n  fn withdraw(&mut self, amount: f64) -> Result<(), InsufficientFundsError> {\n    if amount > self.balance {\n      return Err(InsufficientFundsError { amount });\n    }\n    self.balance -= amount;\n    println!(\"Withdrew: {}. Remaining: {}\", amount, self.balance);\n    Ok(())\n  }\n}\n\nfn main() {\n  let mut wallet = Wallet { balance: 100.0 };\n  match wallet.withdraw(50.0) {\n    Ok(()) => {},\n    Err(e) => println!(\"{}\", e),\n  }\n  match wallet.withdraw(80.0) {\n    Ok(()) => {},\n    Err(e) => println!(\"{}\", e),\n  }\n}",
+    "order": 20,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "exceptions",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "rust-021",
+    "title": "Maps / Dictionaries",
+    "description": "Store and retrieve key-value pairs efficiently.",
+    "languageId": "rust",
+    "contentMarkdown": "## Maps / Dictionaries\n\nA `HashMap` stores data as key-value pairs. Keys must implement `Hash` and `Eq`.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` rust\nuse std::collections::HashMap;\n\nfn main() {\n  let mut scores = HashMap::new();\n  scores.insert(\"Alice\", 95);\n  scores.insert(\"Bob\", 82);\n  scores.insert(\"Charlie\", 91);\n\n  println!(\"Bob's score: {:?}\", scores.get(\"Bob\"));\n  scores.insert(\"Bob\", 88);\n  println!(\"Updated Bob: {:?}\", scores.get(\"Bob\"));\n\n  for (name, score) in &scores {\n    println!(\"{} -> {}\", name, score);\n  }\n}\n```\n\n### Real-life use\nHashMaps power dictionaries, caches, session stores, and config maps in nearly every application.",
+    "starterCode": "use std::collections::HashMap;\n\nfn main() {\n  let mut scores = HashMap::new();\n  scores.insert(\"Alice\", 95);\n  scores.insert(\"Bob\", 82);\n  scores.insert(\"Charlie\", 91);\n\n  println!(\"Bob's score: {:?}\", scores.get(\"Bob\"));\n  scores.insert(\"Bob\", 88);\n  println!(\"Updated Bob: {:?}\", scores.get(\"Bob\"));\n\n  for (name, score) in &scores {\n    println!(\"{} -> {}\", name, score);\n  }\n}",
+    "solutionCode": "use std::collections::HashMap;\n\nfn main() {\n  let mut scores = HashMap::new();\n  scores.insert(\"Alice\", 95);\n  scores.insert(\"Bob\", 82);\n  scores.insert(\"Charlie\", 91);\n\n  println!(\"Bob's score: {:?}\", scores.get(\"Bob\"));\n  scores.insert(\"Bob\", 88);\n  println!(\"Updated Bob: {:?}\", scores.get(\"Bob\"));\n\n  for (name, score) in &scores {\n    println!(\"{} -> {}\", name, score);\n  }\n}",
+    "order": 21,
+    "durationMinutes": 14,
+    "points": 17,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "rust-022",
+    "title": "Sets",
+    "description": "Store unique values and perform set operations.",
+    "languageId": "rust",
+    "contentMarkdown": "## Sets\n\nA `HashSet` stores unique values. It's backed by a hash table.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` rust\nuse std::collections::HashSet;\n\nfn main() {\n  let mut tags = HashSet::new();\n  tags.insert(\"rust\");\n  tags.insert(\"oop\");\n  tags.insert(\"rust\");\n  tags.insert(\"collections\");\n\n  println!(\"{:?}\", tags);\n  println!(\"Contains rust: {}\", tags.contains(\"rust\"));\n  println!(\"Size: {}\", tags.len());\n}\n```\n\n### Real-life use\nHashSets enforce uniqueness \u2014 perfect for tracking visited URLs, unique user IDs, or deduplicating records.",
+    "starterCode": "use std::collections::HashSet;\n\nfn main() {\n  let mut tags = HashSet::new();\n  tags.insert(\"rust\");\n  tags.insert(\"oop\");\n  tags.insert(\"rust\");\n  tags.insert(\"collections\");\n\n  println!(\"{:?}\", tags);\n  println!(\"Contains rust: {}\", tags.contains(\"rust\"));\n  println!(\"Size: {}\", tags.len());\n}",
+    "solutionCode": "use std::collections::HashSet;\n\nfn main() {\n  let mut tags = HashSet::new();\n  tags.insert(\"rust\");\n  tags.insert(\"oop\");\n  tags.insert(\"rust\");\n  tags.insert(\"collections\");\n\n  println!(\"{:?}\", tags);\n  println!(\"Contains rust: {}\", tags.contains(\"rust\"));\n  println!(\"Size: {}\", tags.len());\n}",
+    "order": 22,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "rust-023",
+    "title": "Generics / Templates",
+    "description": "Write flexible, type-safe code that works with any data type.",
+    "languageId": "rust",
+    "contentMarkdown": "## Generics / Templates\n\nRust has powerful generics with trait bounds for type safety.\n\n### Example\n``` rust\nstruct Box<T> {\n  value: T,\n}\n\nimpl<T> Box<T> {\n  fn new(value: T) -> Box<T> {\n    Box { value }\n  }\n\n  fn get(&self) -> &T {\n    &self.value\n  }\n}\n\nfn main() {\n  let int_box = Box::new(42);\n  let str_box = Box::new(\"Hello\".to_string());\n  println!(\"{}\", int_box.get());\n  println!(\"{}\", str_box.get());\n}\n```\n\n### Real-life use\nGenerics enable type-safe, reusable code for collections, algorithms, and data structures.",
+    "starterCode": "struct Box<T> {\n  value: T,\n}\n\nimpl<T> Box<T> {\n  fn new(value: T) -> Box<T> {\n    Box { value }\n  }\n\n  fn get(&self) -> &T {\n    &self.value\n  }\n}\n\nfn main() {\n  let int_box = Box::new(42);\n  let str_box = Box::new(\"Hello\".to_string());\n  println!(\"{}\", int_box.get());\n  println!(\"{}\", str_box.get());\n}",
+    "solutionCode": "struct Box<T> {\n  value: T,\n}\n\nimpl<T> Box<T> {\n  fn new(value: T) -> Box<T> {\n    Box { value }\n  }\n\n  fn get(&self) -> &T {\n    &self.value\n  }\n}\n\nfn main() {\n  let int_box = Box::new(42);\n  let str_box = Box::new(\"Hello\".to_string());\n  println!(\"{}\", int_box.get());\n  println!(\"{}\", str_box.get());\n}",
+    "order": 23,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "generics",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "rust-024",
+    "title": "Recursion",
+    "description": "Solve problems by having a function call itself.",
+    "languageId": "rust",
+    "contentMarkdown": "## Recursion\n\nRecursion is when a function calls itself. Every recursive function needs a base case to stop.\n\n### Example\n``` rust\nfn factorial(n: u32) -> u32 {\n  if n <= 1 {\n    1\n  } else {\n    n * factorial(n - 1)\n  }\n}\n\nfn fibonacci(n: u32) -> u32 {\n  if n <= 1 {\n    n\n  } else {\n    fibonacci(n - 1) + fibonacci(n - 2)\n  }\n}\n\nfn main() {\n  println!(\"5! = {}\", factorial(5));\n  println!(\"Fib(7) = {}\", fibonacci(7));\n}\n```\n\n### Real-life use\nRecursion is used in tree traversals, folder scanning, parsing nested structures (JSON/XML), and divide-and-conquer algorithms like mergesort.",
+    "starterCode": "fn factorial(n: u32) -> u32 {\n  if n <= 1 {\n    1\n  } else {\n    n * factorial(n - 1)\n  }\n}\n\nfn fibonacci(n: u32) -> u32 {\n  if n <= 1 {\n    n\n  } else {\n    fibonacci(n - 1) + fibonacci(n - 2)\n  }\n}\n\nfn main() {\n  println!(\"5! = {}\", factorial(5));\n  println!(\"Fib(7) = {}\", fibonacci(7));\n}",
+    "solutionCode": "fn factorial(n: u32) -> u32 {\n  if n <= 1 {\n    1\n  } else {\n    n * factorial(n - 1)\n  }\n}\n\nfn fibonacci(n: u32) -> u32 {\n  if n <= 1 {\n    n\n  } else {\n    fibonacci(n - 1) + fibonacci(n - 2)\n  }\n}\n\nfn main() {\n  println!(\"5! = {}\", factorial(5));\n  println!(\"Fib(7) = {}\", fibonacci(7));\n}",
+    "order": 24,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "recursion",
+      "algorithms"
+    ]
+  },
+  {
+    "lessonId": "rust-025",
+    "title": "Static Members / Global Functions",
+    "description": "Use static/global members that belong to the class/module.",
+    "languageId": "rust",
+    "contentMarkdown": "## Static Members / Global Functions\n\nRust has associated functions and constants for class-like static members.\n\n### Example\n``` rust\nstruct Counter {\n  count: u32,\n}\n\nimpl Counter {\n  fn new() -> Counter {\n    Counter { count: 0 }\n  }\n\n  fn increment(&mut self) {\n    self.count += 1;\n  }\n\n  fn get_count(&self) -> u32 {\n    self.count\n  }\n}\n\nstatic mut GLOBAL_COUNT: u32 = 0;\n\nfn increment_global() {\n  unsafe {\n    GLOBAL_COUNT += 1;\n  }\n}\n\nfn main() {\n  increment_global();\n  increment_global();\n  increment_global();\n  unsafe {\n    println!(\"Global count: {}\", GLOBAL_COUNT);\n  }\n}\n```\n\n### Real-life use\nAssociated functions and constants are used for constructors, utility methods, and shared state management.",
+    "starterCode": "struct Counter {\n  count: u32,\n}\n\nimpl Counter {\n  fn new() -> Counter {\n    Counter { count: 0 }\n  }\n\n  fn increment(&mut self) {\n    self.count += 1;\n  }\n\n  fn get_count(&self) -> u32 {\n    self.count\n  }\n}\n\nstatic mut GLOBAL_COUNT: u32 = 0;\n\nfn increment_global() {\n  unsafe {\n    GLOBAL_COUNT += 1;\n  }\n}\n\nfn main() {\n  increment_global();\n  increment_global();\n  increment_global();\n  unsafe {\n    println!(\"Global count: {}\", GLOBAL_COUNT);\n  }\n}",
+    "solutionCode": "struct Counter {\n  count: u32,\n}\n\nimpl Counter {\n  fn new() -> Counter {\n    Counter { count: 0 }\n  }\n\n  fn increment(&mut self) {\n    self.count += 1;\n  }\n\n  fn get_count(&self) -> u32 {\n    self.count\n  }\n}\n\nstatic mut GLOBAL_COUNT: u32 = 0;\n\nfn increment_global() {\n  unsafe {\n    GLOBAL_COUNT += 1;\n  }\n}\n\nfn main() {\n  increment_global();\n  increment_global();\n  increment_global();\n  unsafe {\n    println!(\"Global count: {}\", GLOBAL_COUNT);\n  }\n}",
+    "order": 25,
+    "durationMinutes": 13,
+    "points": 16,
+    "tags": [
+      "static",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "rust-026",
+    "title": "Enums",
+    "description": "Define a fixed set of named constants using enum.",
+    "languageId": "rust",
+    "contentMarkdown": "## Enums\n\nRust enums are very powerful and can carry data in their variants.\n\n### Example\n``` rust\nenum Direction {\n  North,\n  South,\n  East,\n  West,\n}\n\nimpl Direction {\n  fn as_str(&self) -> &'static str {\n    match self {\n      Direction::North => \"North\",\n      Direction::South => \"South\",\n      Direction::East => \"East\",\n      Direction::West => \"West\",\n    }\n  }\n}\n\nfn main() {\n  let dir = Direction::North;\n  println!(\"Direction: {}\", dir.as_str());\n\n  let directions = [Direction::North, Direction::South, Direction::East, Direction::West];\n  for d in directions.iter() {\n    println!(\"{}\", d.as_str());\n  }\n}\n```\n\n### Real-life use\nEnums model states: order status (PENDING, SHIPPED, DELIVERED), user roles (ADMIN, USER, GUEST), HTTP methods (GET, POST, PUT, DELETE).",
+    "starterCode": "enum Direction {\n  North,\n  South,\n  East,\n  West,\n}\n\nimpl Direction {\n  fn as_str(&self) -> &'static str {\n    match self {\n      Direction::North => \"North\",\n      Direction::South => \"South\",\n      Direction::East => \"East\",\n      Direction::West => \"West\",\n    }\n  }\n}\n\nfn main() {\n  let dir = Direction::North;\n  println!(\"Direction: {}\", dir.as_str());\n\n  let directions = [Direction::North, Direction::South, Direction::East, Direction::West];\n  for d in directions.iter() {\n    println!(\"{}\", d.as_str());\n  }\n}",
+    "solutionCode": "enum Direction {\n  North,\n  South,\n  East,\n  West,\n}\n\nimpl Direction {\n  fn as_str(&self) -> &'static str {\n    match self {\n      Direction::North => \"North\",\n      Direction::South => \"South\",\n      Direction::East => \"East\",\n      Direction::West => \"West\",\n    }\n  }\n}\n\nfn main() {\n  let dir = Direction::North;\n  println!(\"Direction: {}\", dir.as_str());\n\n  let directions = [Direction::North, Direction::South, Direction::East, Direction::West];\n  for d in directions.iter() {\n    println!(\"{}\", d.as_str());\n  }\n}",
+    "order": 26,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "enums",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "rust-027",
+    "title": "Lambda Expressions / Closures",
+    "description": "Write concise anonymous functions.",
+    "languageId": "rust",
+    "contentMarkdown": "## Lambda Expressions / Closures\n\nRust supports closures, which are anonymous functions that can capture their environment.\n\n### Syntax\n``` rust\nparameter => expression\n```\n\n### Example\n``` rust\nfn main() {\n  let numbers = vec![1, 2, 3, 4, 5];\n  \n  let evens: Vec<i32> = numbers.iter().filter(|&n| n % 2 == 0).cloned().collect();\n  println!(\"{:?}\", evens);\n  \n  let squares: Vec<i32> = evens.iter().map(|&n| n * n).collect();\n  println!(\"{:?}\", squares);\n  \n  let sum: i32 = numbers.iter().sum();\n  println!(\"Sum: {}\", sum);\n}\n```\n\n### Real-life use\nClosures are used for callbacks, filtering, mapping operations, and event handling.",
+    "starterCode": "fn main() {\n  let numbers = vec![1, 2, 3, 4, 5];\n  \n  let evens: Vec<i32> = numbers.iter().filter(|&n| n % 2 == 0).cloned().collect();\n  println!(\"{:?}\", evens);\n  \n  let squares: Vec<i32> = evens.iter().map(|&n| n * n).collect();\n  println!(\"{:?}\", squares);\n  \n  let sum: i32 = numbers.iter().sum();\n  println!(\"Sum: {}\", sum);\n}",
+    "solutionCode": "fn main() {\n  let numbers = vec![1, 2, 3, 4, 5];\n  \n  let evens: Vec<i32> = numbers.iter().filter(|&n| n % 2 == 0).cloned().collect();\n  println!(\"{:?}\", evens);\n  \n  let squares: Vec<i32> = evens.iter().map(|&n| n * n).collect();\n  println!(\"{:?}\", squares);\n  \n  let sum: i32 = numbers.iter().sum();\n  println!(\"Sum: {}\", sum);\n}",
+    "order": 27,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "lambdas",
+      "functional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "rust-028",
+    "title": "Streams / Iterators",
+    "description": "Process collections declaratively.",
+    "languageId": "rust",
+    "contentMarkdown": "## Streams / Iterators\n\nRust has iterators for processing collections declaratively.\n\n### Example\n``` rust\nfn main() {\n  let numbers = vec![1, 2, 3, 4, 5, 6, 7, 8, 9, 10];\n  \n  let result: Vec<i32> = numbers.iter()\n    .filter(|&n| n % 2 == 0)\n    .map(|&n| n * n)\n    .collect();\n  \n  println!(\"{:?}\", result);\n  \n  let sum: i32 = numbers.iter().sum();\n  println!(\"Sum: {}\", sum);\n  \n  let count = numbers.iter().filter(|&n| *n > 5).count();\n  println!(\"Count > 5: {}\", count);\n}\n```\n\n### Real-life use\nIterators enable efficient, lazy processing of collections and streams of data.",
+    "starterCode": "fn main() {\n  let numbers = vec![1, 2, 3, 4, 5, 6, 7, 8, 9, 10];\n  \n  let result: Vec<i32> = numbers.iter()\n    .filter(|&n| n % 2 == 0)\n    .map(|&n| n * n)\n    .collect();\n  \n  println!(\"{:?}\", result);\n  \n  let sum: i32 = numbers.iter().sum();\n  println!(\"Sum: {}\", sum);\n  \n  let count = numbers.iter().filter(|&n| *n > 5).count();\n  println!(\"Count > 5: {}\", count);\n}",
+    "solutionCode": "fn main() {\n  let numbers = vec![1, 2, 3, 4, 5, 6, 7, 8, 9, 10];\n  \n  let result: Vec<i32> = numbers.iter()\n    .filter(|&n| n % 2 == 0)\n    .map(|&n| n * n)\n    .collect();\n  \n  println!(\"{:?}\", result);\n  \n  let sum: i32 = numbers.iter().sum();\n  println!(\"Sum: {}\", sum);\n  \n  let count = numbers.iter().filter(|&n| *n > 5).count();\n  println!(\"Count > 5: {}\", count);\n}",
+    "order": 28,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "streams",
+      "functional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "rust-029",
+    "title": "File I/O",
+    "description": "Read from and write to files.",
+    "languageId": "rust",
+    "contentMarkdown": "## File I/O\n\nRust uses the `std::fs` module for file operations.\n\n### Example\n``` rust\nuse std::fs;\nuse std::io::{self, Write};\n\nfn main() -> io::Result<()> {\n  // Write to file\n  let mut file = fs::File::create(\"output.txt\")?;\n  file.write_all(b\"Hello, File I/O!\\nSecond line.\\n\")?;\n\n  // Read from file\n  let contents = fs::read_to_string(\"output.txt\")?;\n  println!(\"{}\", contents);\n  Ok(())\n}\n```\n\n### Real-life use\nFile I/O is used in log writing, config file reading, report generation, and data import/export.",
+    "starterCode": "use std::fs;\nuse std::io::{self, Write};\n\nfn main() -> io::Result<()> {\n  // Write to file\n  let mut file = fs::File::create(\"output.txt\")?;\n  file.write_all(b\"Hello, File I/O!\\nSecond line.\\n\")?;\n\n  // Read from file\n  let contents = fs::read_to_string(\"output.txt\")?;\n  println!(\"{}\", contents);\n  Ok(())\n}",
+    "solutionCode": "use std::fs;\nuse std::io::{self, Write};\n\nfn main() -> io::Result<()> {\n  // Write to file\n  let mut file = fs::File::create(\"output.txt\")?;\n  file.write_all(b\"Hello, File I/O!\\nSecond line.\\n\")?;\n\n  // Read from file\n  let contents = fs::read_to_string(\"output.txt\")?;\n  println!(\"{}\", contents);\n  Ok(())\n}",
+    "order": 29,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "file-io",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "rust-030",
+    "title": "Concurrency / Threads",
+    "description": "Run multiple tasks concurrently.",
+    "languageId": "rust",
+    "contentMarkdown": "## Concurrency / Threads\n\nRust's ownership system makes concurrent programming safe and efficient.\n\n### Example\n``` rust\nuse std::thread;\nuse std::time::Duration;\n\nfn task(name: &str) {\n  for i in 1..=3 {\n    println!(\"{} - step {}\", name, i);\n    thread::sleep(Duration::from_millis(100));\n  }\n}\n\nfn main() {\n  let handle1 = thread::spawn(|| task(\"Thread A\"));\n  let handle2 = thread::spawn(|| task(\"Thread B\"));\n  \n  handle1.join().unwrap();\n  handle2.join().unwrap();\n  \n  println!(\"All threads done.\");\n}\n```\n\n### Real-life use\nRust's ownership system makes concurrent programming safe and efficient, preventing data races.",
+    "starterCode": "use std::thread;\nuse std::time::Duration;\n\nfn task(name: &str) {\n  for i in 1..=3 {\n    println!(\"{} - step {}\", name, i);\n    thread::sleep(Duration::from_millis(100));\n  }\n}\n\nfn main() {\n  let handle1 = thread::spawn(|| task(\"Thread A\"));\n  let handle2 = thread::spawn(|| task(\"Thread B\"));\n  \n  handle1.join().unwrap();\n  handle2.join().unwrap();\n  \n  println!(\"All threads done.\");\n}",
+    "solutionCode": "use std::thread;\nuse std::time::Duration;\n\nfn task(name: &str) {\n  for i in 1..=3 {\n    println!(\"{} - step {}\", name, i);\n    thread::sleep(Duration::from_millis(100));\n  }\n}\n\nfn main() {\n  let handle1 = thread::spawn(|| task(\"Thread A\"));\n  let handle2 = thread::spawn(|| task(\"Thread B\"));\n  \n  handle1.join().unwrap();\n  handle2.join().unwrap();\n  \n  println!(\"All threads done.\");\n}",
+    "order": 30,
+    "durationMinutes": 20,
+    "points": 24,
+    "tags": [
+      "concurrency",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "rust-031",
+    "title": "Optionals / Null Safety",
+    "description": "Handle nullable values safely.",
+    "languageId": "rust",
+    "contentMarkdown": "## Optionals / Null Safety\n\nRust's `Option<T>` is a built-in enum for optional values.\n\n### Example\n``` rust\nfn find_user(id: u32) -> Option<String> {\n  if id == 1 {\n    Some(\"Alice\".to_string())\n  } else {\n    None\n  }\n}\n\nfn main() {\n  let user1 = find_user(1);\n  let user2 = find_user(99);\n  \n  println!(\"User 1: {:?}\", user1.as_ref().unwrap_or(&\"Unknown\".to_string()));\n  println!(\"User 2: {:?}\", user2.as_ref().unwrap_or(&\"Unknown\".to_string()));\n  \n  if let Some(name) = user1 {\n    println!(\"Found: {}\", name);\n  }\n}\n```\n\n### Real-life use\nOption types prevent null pointer dereferences and make optional values explicit in the type system.",
+    "starterCode": "fn find_user(id: u32) -> Option<String> {\n  if id == 1 {\n    Some(\"Alice\".to_string())\n  } else {\n    None\n  }\n}\n\nfn main() {\n  let user1 = find_user(1);\n  let user2 = find_user(99);\n  \n  println!(\"User 1: {:?}\", user1.as_ref().unwrap_or(&\"Unknown\".to_string()));\n  println!(\"User 2: {:?}\", user2.as_ref().unwrap_or(&\"Unknown\".to_string()));\n  \n  if let Some(name) = user1 {\n    println!(\"Found: {}\", name);\n  }\n}",
+    "solutionCode": "fn find_user(id: u32) -> Option<String> {\n  if id == 1 {\n    Some(\"Alice\".to_string())\n  } else {\n    None\n  }\n}\n\nfn main() {\n  let user1 = find_user(1);\n  let user2 = find_user(99);\n  \n  println!(\"User 1: {:?}\", user1.as_ref().unwrap_or(&\"Unknown\".to_string()));\n  println!(\"User 2: {:?}\", user2.as_ref().unwrap_or(&\"Unknown\".to_string()));\n  \n  if let Some(name) = user1 {\n    println!(\"Found: {}\", name);\n  }\n}",
+    "order": 31,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "optional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "rust-032",
+    "title": "Nested Classes / Modules",
+    "description": "Define classes within classes or organize code in modules.",
+    "languageId": "rust",
+    "contentMarkdown": "## Nested Classes / Modules\n\nRust supports nested structs and modules for organization.\n\n### Example\n``` rust\nstruct Outer {\n  message: String,\n}\n\nimpl Outer {\n  fn new(message: String) -> Outer {\n    Outer { message }\n  }\n\n  fn get_inner(&self) -> Inner {\n    Inner { outer: self }\n  }\n}\n\nstruct Inner<'a> {\n  outer: &'a Outer,\n}\n\nimpl<'a> Inner<'a> {\n  fn display(&self) {\n    println!(\"{}\", self.outer.message);\n  }\n}\n\nfn main() {\n  let outer = Outer::new(\"Hello from Outer!\".to_string());\n  let inner = outer.get_inner();\n  inner.display();\n}\n```\n\n### Real-life use\nNested structs and modules are used in complex data models and for organizing related functionality.",
+    "starterCode": "struct Outer {\n  message: String,\n}\n\nimpl Outer {\n  fn new(message: String) -> Outer {\n    Outer { message }\n  }\n\n  fn get_inner(&self) -> Inner {\n    Inner { outer: self }\n  }\n}\n\nstruct Inner<'a> {\n  outer: &'a Outer,\n}\n\nimpl<'a> Inner<'a> {\n  fn display(&self) {\n    println!(\"{}\", self.outer.message);\n  }\n}\n\nfn main() {\n  let outer = Outer::new(\"Hello from Outer!\".to_string());\n  let inner = outer.get_inner();\n  inner.display();\n}",
+    "solutionCode": "struct Outer {\n  message: String,\n}\n\nimpl Outer {\n  fn new(message: String) -> Outer {\n    Outer { message }\n  }\n\n  fn get_inner(&self) -> Inner {\n    Inner { outer: self }\n  }\n}\n\nstruct Inner<'a> {\n  outer: &'a Outer,\n}\n\nimpl<'a> Inner<'a> {\n  fn display(&self) {\n    println!(\"{}\", self.outer.message);\n  }\n}\n\nfn main() {\n  let outer = Outer::new(\"Hello from Outer!\".to_string());\n  let inner = outer.get_inner();\n  inner.display();\n}",
+    "order": 32,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "modules",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "rust-033",
+    "title": "Modern Features",
+    "description": "Explore modern language features and patterns.",
+    "languageId": "rust",
+    "contentMarkdown": "## Modern Features\n\nModern Rust features include async/await, const generics, and improved error handling.\n\n### Example\n``` rust\nfn main() {\n  // Async example (simplified)\n  println!(\"Modern Rust features include async/await, const generics, and more!\");\n}\n```\n\n### Real-life use\nModern Rust features improve safety, performance, and developer experience.",
+    "starterCode": "fn main() {\n  // Async example (simplified)\n  println!(\"Modern Rust features include async/await, const generics, and more!\");\n}",
+    "solutionCode": "fn main() {\n  // Async example (simplified)\n  println!(\"Modern Rust features include async/await, const generics, and more!\");\n}",
+    "order": 33,
+    "durationMinutes": 13,
+    "points": 16,
+    "tags": [
+      "modern",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "rust-034",
+    "title": "Functional Programming",
+    "description": "Use functional programming concepts and built-in functions.",
+    "languageId": "rust",
+    "contentMarkdown": "## Functional Programming\n\nRust supports functional programming with iterators, closures, and immutable data.\n\n### Example\n``` rust\nfn main() {\n  let numbers = vec![1, 2, 3, 4, 5];\n  \n  // Functional style with iterators\n  let result: i32 = numbers.iter()\n    .filter(|&n| n % 2 == 0)\n    .map(|&n| n * n)\n    .sum();\n  \n  println!(\"Functional result: {}\", result);\n  \n  // Closures\n  let is_even = |n: &i32| n % 2 == 0;\n  let square = |n: i32| n * n;\n  \n  let processed: Vec<i32> = numbers.iter()\n    .filter(|&n| is_even(n))\n    .map(|&n| square(n))\n    .collect();\n  \n  println!(\"{:?}\", processed);\n}\n```\n\n### Real-life use\nFunctional programming enables composable, testable code with pure functions and immutable data.",
+    "starterCode": "fn main() {\n  let numbers = vec![1, 2, 3, 4, 5];\n  \n  // Functional style with iterators\n  let result: i32 = numbers.iter()\n    .filter(|&n| n % 2 == 0)\n    .map(|&n| n * n)\n    .sum();\n  \n  println!(\"Functional result: {}\", result);\n  \n  // Closures\n  let is_even = |n: &i32| n % 2 == 0;\n  let square = |n: i32| n * n;\n  \n  let processed: Vec<i32> = numbers.iter()\n    .filter(|&n| is_even(n))\n    .map(|&n| square(n))\n    .collect();\n  \n  println!(\"{:?}\", processed);\n}",
+    "solutionCode": "fn main() {\n  let numbers = vec![1, 2, 3, 4, 5];\n  \n  // Functional style with iterators\n  let result: i32 = numbers.iter()\n    .filter(|&n| n % 2 == 0)\n    .map(|&n| n * n)\n    .sum();\n  \n  println!(\"Functional result: {}\", result);\n  \n  // Closures\n  let is_even = |n: &i32| n % 2 == 0;\n  let square = |n: i32| n * n;\n  \n  let processed: Vec<i32> = numbers.iter()\n    .filter(|&n| is_even(n))\n    .map(|&n| square(n))\n    .collect();\n  \n  println!(\"{:?}\", processed);\n}",
+    "order": 34,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "functional",
+      "advanced"
+    ]
+  }
+]

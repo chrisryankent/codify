@@ -1,0 +1,548 @@
+[
+  {
+    "lessonId": "cpp-001",
+    "title": "Hello, C++!",
+    "description": "Write your first C++ program and learn the basic structure.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Welcome to C++ \u26a1\n\nC++ is a powerful language used in performance-critical applications like games, tools, and system software.\n\n### Explanation\nC++ programs include headers such as `<iostream>` for input and output. The `main` function is the starting point, and `std::cout` prints text.\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint main() {\n  cout << \"Hello, C++!\" << endl;\n  return 0;\n}\n```\n\n### Real-life use\nC++ is used for desktop software, game engines, and applications that need maximum speed and direct control over memory.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint main() {\n  cout << \"Hello, C++!\" << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint main() {\n  cout << \"Hello, C++!\" << endl;\n  return 0;\n}",
+    "order": 1,
+    "durationMinutes": 8,
+    "points": 12,
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "cpp-002",
+    "title": "Variables and Data Types in C++",
+    "description": "Learn how C++ stores values with typed variables.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Variables and Data Types\n\nC++ uses explicit type declarations to store different kinds of data. Every variable must declare its type before it can be used.\n\n### Example\n``` cpp\n#include <iostream>\n#include <string>\nusing namespace std;\nint main() {\n  string name = \"Alice\";\n  int age = 25;\n  cout << name << \" is \" << age << \" years old.\" << endl;\n  return 0;\n}\n```\n\n### Real-life use\nC++ variables are used to store scores in games, configuration values in tools, and numerical data in simulations.",
+    "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\nint main() {\n  string name = \"Alice\";\n  int age = 25;\n  cout << name << \" is \" << age << \" years old.\" << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <string>\nusing namespace std;\nint main() {\n  string name = \"Alice\";\n  int age = 25;\n  cout << name << \" is \" << age << \" years old.\" << endl;\n  return 0;\n}",
+    "order": 2,
+    "durationMinutes": 10,
+    "points": 14,
+    "tags": [
+      "variables",
+      "types"
+    ]
+  },
+  {
+    "lessonId": "cpp-003",
+    "title": "Operators and Expressions",
+    "description": "Explore arithmetic, comparison, and logical operators in C++.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Operators and Expressions\n\nC++ provides a rich set of operators to perform calculations, compare values, and build logic.\n\n### Types of Operators\n- **Arithmetic**: `+`, `-`, `*`, `/`, `%`\n- **Comparison**: `==`, `!=`, `<`, `>`, `<=`, `>=`\n- **Logical**: &&, ||, !\n- **Assignment**: `=`, `+=`, `-=`, `*=`, `/=`\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint main() {\n  int a = 10, b = 3;\n  cout << \"Sum: \" << (a + b) << endl;\n  cout << \"Remainder: \" << (a % b) << endl;\n  cout << \"Is a > b? \" << (a > b) << endl;\n  cout << \"Both positive? \" << (a > 0 && b > 0) << endl;\n  return 0;\n}\n```\n\n### Real-life use\nOperators are used in every program \u2014 from calculating totals in a shopping cart to validating login conditions.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint main() {\n  int a = 10, b = 3;\n  cout << \"Sum: \" << (a + b) << endl;\n  cout << \"Remainder: \" << (a % b) << endl;\n  cout << \"Is a > b? \" << (a > b) << endl;\n  cout << \"Both positive? \" << (a > 0 && b > 0) << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint main() {\n  int a = 10, b = 3;\n  cout << \"Sum: \" << (a + b) << endl;\n  cout << \"Remainder: \" << (a % b) << endl;\n  cout << \"Is a > b? \" << (a > b) << endl;\n  cout << \"Both positive? \" << (a > 0 && b > 0) << endl;\n  return 0;\n}",
+    "order": 3,
+    "durationMinutes": 10,
+    "points": 14,
+    "tags": [
+      "operators",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "cpp-004",
+    "title": "String Methods",
+    "description": "Manipulate text using C++'s built-in string methods.",
+    "languageId": "cpp",
+    "contentMarkdown": "## String Methods\n\nC++ has `std::string` for string objects with many built-in methods for manipulation.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` cpp\n#include <iostream>\n#include <string>\nusing namespace std;\nint main() {\n  string sentence = \"  Hello, C++ World!  \";\n  cout << sentence.erase(0, sentence.find_first_not_of(\" \")) << endl;\n  cout << sentence.substr(sentence.find_first_not_of(\" \")) << endl;\n  cout << sentence.substr(sentence.find_first_not_of(\" \"), sentence.find_last_not_of(\" \") - sentence.find_first_not_of(\" \") + 1) << endl;\n  return 0;\n}\n```\n\n### Real-life use\nString methods are used to clean user input, format messages, parse CSV data, and validate fields like email addresses.",
+    "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\nint main() {\n  string sentence = \"  Hello, C++ World!  \";\n  cout << sentence.erase(0, sentence.find_first_not_of(\" \")) << endl;\n  cout << sentence.substr(sentence.find_first_not_of(\" \")) << endl;\n  cout << sentence.substr(sentence.find_first_not_of(\" \"), sentence.find_last_not_of(\" \") - sentence.find_first_not_of(\" \") + 1) << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <string>\nusing namespace std;\nint main() {\n  string sentence = \"  Hello, C++ World!  \";\n  cout << sentence.erase(0, sentence.find_first_not_of(\" \")) << endl;\n  cout << sentence.substr(sentence.find_first_not_of(\" \")) << endl;\n  cout << sentence.substr(sentence.find_first_not_of(\" \"), sentence.find_last_not_of(\" \") - sentence.find_first_not_of(\" \") + 1) << endl;\n  return 0;\n}",
+    "order": 4,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "strings",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "cpp-005",
+    "title": "Conditional Statements: if / else",
+    "description": "Control your program's flow using if, else if, and else blocks.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Conditional Statements\n\nConditionals let your program make decisions based on values or expressions.\n\n### Syntax\n``` cpp\nif condition {\n    // ...\n}\n```\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint main() {\n  int score = 72;\n  if (score >= 90) {\n    cout << \"Grade: A\" << endl;\n  } else if (score >= 75) {\n    cout << \"Grade: B\" << endl;\n  } else if (score >= 60) {\n    cout << \"Grade: C\" << endl;\n  } else {\n    cout << \"Grade: F\" << endl;\n  }\n  return 0;\n}\n```\n\n### Real-life use\nConditionals are used in login checks, access control, pricing tiers, and any decision-making logic in applications.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint main() {\n  int score = 72;\n  if (score >= 90) {\n    cout << \"Grade: A\" << endl;\n  } else if (score >= 75) {\n    cout << \"Grade: B\" << endl;\n  } else if (score >= 60) {\n    cout << \"Grade: C\" << endl;\n  } else {\n    cout << \"Grade: F\" << endl;\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint main() {\n  int score = 72;\n  if (score >= 90) {\n    cout << \"Grade: A\" << endl;\n  } else if (score >= 75) {\n    cout << \"Grade: B\" << endl;\n  } else if (score >= 60) {\n    cout << \"Grade: C\" << endl;\n  } else {\n    cout << \"Grade: F\" << endl;\n  }\n  return 0;\n}",
+    "order": 5,
+    "durationMinutes": 12,
+    "points": 14,
+    "tags": [
+      "conditionals",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "cpp-006",
+    "title": "Switch Statements",
+    "description": "Use switch to handle multiple fixed conditions cleanly.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Switch Statements\n\nA `switch` statement is a cleaner alternative to long `if/else if` chains when checking a single variable against multiple exact values.\n\n### Syntax\n``` cpp\nswitch variable {\n    case value: \n        // ...\n    default:\n        // ...\n}\n```\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint main() {\n  string day = \"Monday\";\n  if (day == \"Monday\" || day == \"Tuesday\" || day == \"Wednesday\" || day == \"Thursday\" || day == \"Friday\") {\n    cout << \"Weekday\" << endl;\n  } else if (day == \"Saturday\" || day == \"Sunday\") {\n    cout << \"Weekend\" << endl;\n  } else {\n    cout << \"Unknown day\" << endl;\n  }\n  return 0;\n}\n```\n\n### Real-life use\nSwitch statements are great for mapping commands, statuses, or menu choices to actions \u2014 e.g., routing HTTP methods.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint main() {\n  string day = \"Monday\";\n  if (day == \"Monday\" || day == \"Tuesday\" || day == \"Wednesday\" || day == \"Thursday\" || day == \"Friday\") {\n    cout << \"Weekday\" << endl;\n  } else if (day == \"Saturday\" || day == \"Sunday\") {\n    cout << \"Weekend\" << endl;\n  } else {\n    cout << \"Unknown day\" << endl;\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint main() {\n  string day = \"Monday\";\n  if (day == \"Monday\" || day == \"Tuesday\" || day == \"Wednesday\" || day == \"Thursday\" || day == \"Friday\") {\n    cout << \"Weekday\" << endl;\n  } else if (day == \"Saturday\" || day == \"Sunday\") {\n    cout << \"Weekend\" << endl;\n  } else {\n    cout << \"Unknown day\" << endl;\n  }\n  return 0;\n}",
+    "order": 6,
+    "durationMinutes": 10,
+    "points": 13,
+    "tags": [
+      "conditionals",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "cpp-007",
+    "title": "for Loops",
+    "description": "Repeat actions a set number of times using the for loop.",
+    "languageId": "cpp",
+    "contentMarkdown": "## for Loops\n\nC++ has traditional for loops and range-based for loops for iterating over collections.\n\n### Syntax\n``` cpp\nfor (initialization; condition; update) {\n    // ...\n}\n```\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint main() {\n  for (int i = 1; i <= 10; i++) {\n    cout << \"5 x \" << i << \" = \" << (5 * i) << endl;\n  }\n  return 0;\n}\n```\n\n### Enhanced for (for-each)\nA for-each loop iterates over each item in a collection.\n\n### Real-life use\nLoops are essential for iterating over lists of users, processing batches of transactions, and generating repeated UI elements.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint main() {\n  for (int i = 1; i <= 10; i++) {\n    cout << \"5 x \" << i << \" = \" << (5 * i) << endl;\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint main() {\n  for (int i = 1; i <= 10; i++) {\n    cout << \"5 x \" << i << \" = \" << (5 * i) << endl;\n  }\n  return 0;\n}",
+    "order": 7,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "loops",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "cpp-008",
+    "title": "while and do-while Loops",
+    "description": "Use while loops when the number of iterations is unknown.",
+    "languageId": "cpp",
+    "contentMarkdown": "## while and do-while Loops\n\nC++ has `while` and `do-while` constructs for conditional and post-condition looping.\n\n### while Loop\n``` cpp\nwhile condition {\n    // ...\n}\n```\n\n### do-while Loop\nA do-while loop runs once before checking the condition.\n``` cpp\ndo {\n    // ...\n} while (condition);\n```\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint main() {\n  int count = 1;\n  while (count <= 5) {\n    cout << \"Count: \" << count << endl;\n    count++;\n  }\n\n  int num = 1;\n  do {\n    cout << \"do-while: \" << num << endl;\n    num++;\n  } while (num <= 3);\n  return 0;\n}\n```\n\n### Real-life use\nwhile loops are used when waiting for user input, polling a service, or reading lines from a file until the end.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint main() {\n  int count = 1;\n  while (count <= 5) {\n    cout << \"Count: \" << count << endl;\n    count++;\n  }\n\n  int num = 1;\n  do {\n    cout << \"do-while: \" << num << endl;\n    num++;\n  } while (num <= 3);\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint main() {\n  int count = 1;\n  while (count <= 5) {\n    cout << \"Count: \" << count << endl;\n    count++;\n  }\n\n  int num = 1;\n  do {\n    cout << \"do-while: \" << num << endl;\n    num++;\n  } while (num <= 3);\n  return 0;\n}",
+    "order": 8,
+    "durationMinutes": 12,
+    "points": 14,
+    "tags": [
+      "loops",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "cpp-009",
+    "title": "Arrays",
+    "description": "Store and access multiple values in a fixed-size array.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Arrays\n\nAn array holds a fixed number of values of the same type. Array indices start at 0.\n\n### Declaration\n``` cpp\nType name[size];\n```\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint main() {\n  int scores[] = {88, 92, 75, 63, 97};\n  int sum = 0;\n  for (int score : scores) {\n    sum += score;\n  }\n  double average = static_cast<double>(sum) / sizeof(scores) / sizeof(scores[0]);\n  cout << \"Total: \" << sum << endl;\n  cout << \"Average: \" << average << endl;\n  cout << \"First score: \" << scores[0] << endl;\n  return 0;\n}\n```\n\n### Real-life use\nArrays are used to store fixed sets of data like days of the week, pixel values in an image, or a batch of sensor readings.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint main() {\n  int scores[] = {88, 92, 75, 63, 97};\n  int sum = 0;\n  for (int score : scores) {\n    sum += score;\n  }\n  double average = static_cast<double>(sum) / sizeof(scores) / sizeof(scores[0]);\n  cout << \"Total: \" << sum << endl;\n  cout << \"Average: \" << average << endl;\n  cout << \"First score: \" << scores[0] << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint main() {\n  int scores[] = {88, 92, 75, 63, 97};\n  int sum = 0;\n  for (int score : scores) {\n    sum += score;\n  }\n  double average = static_cast<double>(sum) / sizeof(scores) / sizeof(scores[0]);\n  cout << \"Total: \" << sum << endl;\n  cout << \"Average: \" << average << endl;\n  cout << \"First score: \" << scores[0] << endl;\n  return 0;\n}",
+    "order": 9,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "arrays",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "cpp-010",
+    "title": "Dynamic Arrays / Vectors",
+    "description": "Use dynamic arrays for resizable collections.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Dynamic Arrays\n\nVectors (`std::vector`) are dynamic arrays that can grow or shrink. They have many methods.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` cpp\n#include <iostream>\n#include <vector>\nusing namespace std;\nint main() {\n  vector<string> fruits;\n  fruits.push_back(\"Apple\");\n  fruits.push_back(\"Banana\");\n  fruits.push_back(\"Cherry\");\n  \n  auto it = find(fruits.begin(), fruits.end(), \"Banana\");\n  if (it != fruits.end()) {\n    fruits.erase(it);\n  }\n  \n  cout << \"Fruits: \";\n  for (const auto& fruit : fruits) {\n    cout << fruit << \" \";\n  }\n  cout << endl;\n  cout << \"Size: \" << fruits.size() << endl;\n  for (const auto& fruit : fruits) {\n    cout << fruit << endl;\n  }\n  return 0;\n}\n```\n\n### Real-life use\nVectors are ideal for shopping carts, todo lists, search results, or any collection where items are added or removed at runtime.",
+    "starterCode": "#include <iostream>\n#include <vector>\nusing namespace std;\nint main() {\n  vector<string> fruits;\n  fruits.push_back(\"Apple\");\n  fruits.push_back(\"Banana\");\n  fruits.push_back(\"Cherry\");\n  \n  auto it = find(fruits.begin(), fruits.end(), \"Banana\");\n  if (it != fruits.end()) {\n    fruits.erase(it);\n  }\n  \n  cout << \"Fruits: \";\n  for (const auto& fruit : fruits) {\n    cout << fruit << \" \";\n  }\n  cout << endl;\n  cout << \"Size: \" << fruits.size() << endl;\n  for (const auto& fruit : fruits) {\n    cout << fruit << endl;\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <vector>\nusing namespace std;\nint main() {\n  vector<string> fruits;\n  fruits.push_back(\"Apple\");\n  fruits.push_back(\"Banana\");\n  fruits.push_back(\"Cherry\");\n  \n  auto it = find(fruits.begin(), fruits.end(), \"Banana\");\n  if (it != fruits.end()) {\n    fruits.erase(it);\n  }\n  \n  cout << \"Fruits: \";\n  for (const auto& fruit : fruits) {\n    cout << fruit << \" \";\n  }\n  cout << endl;\n  cout << \"Size: \" << fruits.size() << endl;\n  for (const auto& fruit : fruits) {\n    cout << fruit << endl;\n  }\n  return 0;\n}",
+    "order": 10,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "cpp-011",
+    "title": "Functions",
+    "description": "Define and call reusable blocks of code using functions.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Functions\n\nFunctions are reusable blocks of code that perform a specific task. They help avoid repetition and make code easier to maintain.\n\n### Syntax\n``` cpp\nreturnType functionName(parameters) {\n    // ...\n}\n```\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint add(int a, int b) {\n  return a + b;\n}\n\nstring greet(string name) {\n  return \"Hello, \" + name + \"!\";\n}\n\nint main() {\n  cout << add(5, 3) << endl;\n  cout << greet(\"Alice\") << endl;\n  return 0;\n}\n```\n\n### Real-life use\nFunctions are used everywhere \u2014 calculating tax, formatting dates, validating email addresses \u2014 any task that may need to run more than once.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint add(int a, int b) {\n  return a + b;\n}\n\nstring greet(string name) {\n  return \"Hello, \" + name + \"!\";\n}\n\nint main() {\n  cout << add(5, 3) << endl;\n  cout << greet(\"Alice\") << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint add(int a, int b) {\n  return a + b;\n}\n\nstring greet(string name) {\n  return \"Hello, \" + name + \"!\";\n}\n\nint main() {\n  cout << add(5, 3) << endl;\n  cout << greet(\"Alice\") << endl;\n  return 0;\n}",
+    "order": 11,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "functions",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "cpp-012",
+    "title": "Function Overloading",
+    "description": "Define multiple functions with the same name but different parameters.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Function Overloading\n\nC++ supports function overloading. Multiple functions can have the same name with different parameter types.\n\n### Rules\nDefine rules that specify how the function or class should behave.\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint multiply(int a, int b) {\n  return a * b;\n}\n\ndouble multiply(double a, double b) {\n  return a * b;\n}\n\nint multiply(int a, int b, int c) {\n  return a * b * c;\n}\n\nint main() {\n  cout << multiply(3, 4) << endl;\n  cout << multiply(2.5, 3.0) << endl;\n  cout << multiply(2, 3, 4) << endl;\n  return 0;\n}\n```\n\n### Real-life use\nFunction overloading is used in C++'s own operators and standard library functions.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint multiply(int a, int b) {\n  return a * b;\n}\n\ndouble multiply(double a, double b) {\n  return a * b;\n}\n\nint multiply(int a, int b, int c) {\n  return a * b * c;\n}\n\nint main() {\n  cout << multiply(3, 4) << endl;\n  cout << multiply(2.5, 3.0) << endl;\n  cout << multiply(2, 3, 4) << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint multiply(int a, int b) {\n  return a * b;\n}\n\ndouble multiply(double a, double b) {\n  return a * b;\n}\n\nint multiply(int a, int b, int c) {\n  return a * b * c;\n}\n\nint main() {\n  cout << multiply(3, 4) << endl;\n  cout << multiply(2.5, 3.0) << endl;\n  cout << multiply(2, 3, 4) << endl;\n  return 0;\n}",
+    "order": 12,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "functions",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "cpp-013",
+    "title": "Classes and Objects",
+    "description": "Model real-world entities using classes and instantiate them as objects.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Classes and Objects\n\nA class is a blueprint; an object is an instance of that blueprint. Classes bundle data and behavior together.\n\n### Example\n``` cpp\n#include <iostream>\n#include <string>\nusing namespace std;\nclass Car {\npublic:\n  string brand;\n  int year;\n  void describe() {\n    cout << brand << \" (\" << year << \")\" << endl;\n  }\n};\n\nint main() {\n  Car car1;\n  car1.brand = \"Toyota\";\n  car1.year = 2022;\n  car1.describe();\n\n  Car car2;\n  car2.brand = \"Tesla\";\n  car2.year = 2024;\n  car2.describe();\n  return 0;\n}\n```\n\n### Real-life use\nClasses model anything: User, Product, Order, Invoice \u2014 the foundation of every C++ application.",
+    "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\nclass Car {\npublic:\n  string brand;\n  int year;\n  void describe() {\n    cout << brand << \" (\" << year << \")\" << endl;\n  }\n};\n\nint main() {\n  Car car1;\n  car1.brand = \"Toyota\";\n  car1.year = 2022;\n  car1.describe();\n\n  Car car2;\n  car2.brand = \"Tesla\";\n  car2.year = 2024;\n  car2.describe();\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <string>\nusing namespace std;\nclass Car {\npublic:\n  string brand;\n  int year;\n  void describe() {\n    cout << brand << \" (\" << year << \")\" << endl;\n  }\n};\n\nint main() {\n  Car car1;\n  car1.brand = \"Toyota\";\n  car1.year = 2022;\n  car1.describe();\n\n  Car car2;\n  car2.brand = \"Tesla\";\n  car2.year = 2024;\n  car2.describe();\n  return 0;\n}",
+    "order": 13,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "oop",
+      "classes"
+    ]
+  },
+  {
+    "lessonId": "cpp-014",
+    "title": "Constructors",
+    "description": "Initialize objects cleanly using constructors.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Constructors\n\nA constructor is a special member function that runs when an object is created. It initializes the object's members.\n\n### Rules\nDefine rules that specify how the function or class should behave.\n\n### Example\n``` cpp\n#include <iostream>\n#include <string>\nusing namespace std;\nclass Person {\npublic:\n  string name;\n  int age;\n  Person(string n, int a) {\n    name = n;\n    age = a;\n  }\n  void introduce() {\n    cout << \"Hi, I'm \" << name << \" and I'm \" << age << \" years old.\" << endl;\n  }\n};\n\nint main() {\n  Person p1(\"Alice\", 30);\n  Person p2(\"Bob\", 25);\n  p1.introduce();\n  p2.introduce();\n  return 0;\n}\n```\n\n### Real-life use\nConstructors ensure objects are always created in a valid state, preventing missing or null fields.",
+    "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\nclass Person {\npublic:\n  string name;\n  int age;\n  Person(string n, int a) {\n    name = n;\n    age = a;\n  }\n  void introduce() {\n    cout << \"Hi, I'm \" << name << \" and I'm \" << age << \" years old.\" << endl;\n  }\n};\n\nint main() {\n  Person p1(\"Alice\", 30);\n  Person p2(\"Bob\", 25);\n  p1.introduce();\n  p2.introduce();\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <string>\nusing namespace std;\nclass Person {\npublic:\n  string name;\n  int age;\n  Person(string n, int a) {\n    name = n;\n    age = a;\n  }\n  void introduce() {\n    cout << \"Hi, I'm \" << name << \" and I'm \" << age << \" years old.\" << endl;\n  }\n};\n\nint main() {\n  Person p1(\"Alice\", 30);\n  Person p2(\"Bob\", 25);\n  p1.introduce();\n  p2.introduce();\n  return 0;\n}",
+    "order": 14,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "oop",
+      "constructors"
+    ]
+  },
+  {
+    "lessonId": "cpp-015",
+    "title": "Encapsulation",
+    "description": "Protect class fields using private access and public methods.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Encapsulation\n\nEncapsulation hides an object's internal state and only exposes it through controlled methods.\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nclass BankAccount {\nprivate:\n  double balance;\npublic:\n  BankAccount(double initialBalance) {\n    balance = initialBalance;\n  }\n  double getBalance() {\n    return balance;\n  }\n  void deposit(double amount) {\n    if (amount > 0) balance += amount;\n  }\n  void withdraw(double amount) {\n    if (amount > 0 && amount <= balance) balance -= amount;\n  }\n};\n\nint main() {\n  BankAccount account(1000);\n  account.deposit(500);\n  account.withdraw(200);\n  cout << \"Balance: \" << account.getBalance() << endl;\n  return 0;\n}\n```\n\n### Real-life use\nEncapsulation is the backbone of secure application design \u2014 it prevents invalid data from corrupting object state.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nclass BankAccount {\nprivate:\n  double balance;\npublic:\n  BankAccount(double initialBalance) {\n    balance = initialBalance;\n  }\n  double getBalance() {\n    return balance;\n  }\n  void deposit(double amount) {\n    if (amount > 0) balance += amount;\n  }\n  void withdraw(double amount) {\n    if (amount > 0 && amount <= balance) balance -= amount;\n  }\n};\n\nint main() {\n  BankAccount account(1000);\n  account.deposit(500);\n  account.withdraw(200);\n  cout << \"Balance: \" << account.getBalance() << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nclass BankAccount {\nprivate:\n  double balance;\npublic:\n  BankAccount(double initialBalance) {\n    balance = initialBalance;\n  }\n  double getBalance() {\n    return balance;\n  }\n  void deposit(double amount) {\n    if (amount > 0) balance += amount;\n  }\n  void withdraw(double amount) {\n    if (amount > 0 && amount <= balance) balance -= amount;\n  }\n};\n\nint main() {\n  BankAccount account(1000);\n  account.deposit(500);\n  account.withdraw(200);\n  cout << \"Balance: \" << account.getBalance() << endl;\n  return 0;\n}",
+    "order": 15,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "oop",
+      "encapsulation"
+    ]
+  },
+  {
+    "lessonId": "cpp-016",
+    "title": "Inheritance",
+    "description": "Reuse and extend class behavior using inheritance.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Inheritance\n\nInheritance lets a class acquire properties and methods of another class using the `public`, `protected`, or `private` keywords.\n\n### Example\n``` cpp\n#include <iostream>\n#include <string>\nusing namespace std;\nclass Animal {\npublic:\n  string name;\n  Animal(string n) {\n    name = n;\n  }\n  virtual void sound() {\n    cout << name << \" makes a sound.\" << endl;\n  }\n};\n\nclass Dog : public Animal {\npublic:\n  Dog(string n) : Animal(n) {}\n  void sound() override {\n    cout << name << \" barks!\" << endl;\n  }\n};\n\nclass Cat : public Animal {\npublic:\n  Cat(string n) : Animal(n) {}\n  void sound() override {\n    cout << name << \" meows!\" << endl;\n  }\n};\n\nint main() {\n  Dog dog(\"Rex\");\n  Cat cat(\"Whiskers\");\n  dog.sound();\n  cat.sound();\n  return 0;\n}\n```\n\n### Real-life use\nInheritance models hierarchies: Employee \u2192 Manager, Vehicle \u2192 Car \u2192 ElectricCar.",
+    "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\nclass Animal {\npublic:\n  string name;\n  Animal(string n) {\n    name = n;\n  }\n  virtual void sound() {\n    cout << name << \" makes a sound.\" << endl;\n  }\n};\n\nclass Dog : public Animal {\npublic:\n  Dog(string n) : Animal(n) {}\n  void sound() override {\n    cout << name << \" barks!\" << endl;\n  }\n};\n\nclass Cat : public Animal {\npublic:\n  Cat(string n) : Animal(n) {}\n  void sound() override {\n    cout << name << \" meows!\" << endl;\n  }\n};\n\nint main() {\n  Dog dog(\"Rex\");\n  Cat cat(\"Whiskers\");\n  dog.sound();\n  cat.sound();\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <string>\nusing namespace std;\nclass Animal {\npublic:\n  string name;\n  Animal(string n) {\n    name = n;\n  }\n  virtual void sound() {\n    cout << name << \" makes a sound.\" << endl;\n  }\n};\n\nclass Dog : public Animal {\npublic:\n  Dog(string n) : Animal(n) {}\n  void sound() override {\n    cout << name << \" barks!\" << endl;\n  }\n};\n\nclass Cat : public Animal {\npublic:\n  Cat(string n) : Animal(n) {}\n  void sound() override {\n    cout << name << \" meows!\" << endl;\n  }\n};\n\nint main() {\n  Dog dog(\"Rex\");\n  Cat cat(\"Whiskers\");\n  dog.sound();\n  cat.sound();\n  return 0;\n}",
+    "order": 16,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "inheritance"
+    ]
+  },
+  {
+    "lessonId": "cpp-017",
+    "title": "Polymorphism",
+    "description": "Use inheritance and method overriding for flexible behavior.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Polymorphism\n\nPolymorphism allows a parent reference to point to a child object, and the correct overridden method is called at runtime.\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nclass Shape {\npublic:\n  virtual void draw() {\n    cout << \"Drawing a shape\" << endl;\n  }\n};\n\nclass Circle : public Shape {\npublic:\n  void draw() override {\n    cout << \"Drawing a circle\" << endl;\n  }\n};\n\nclass Rectangle : public Shape {\npublic:\n  void draw() override {\n    cout << \"Drawing a rectangle\" << endl;\n  }\n};\n\nint main() {\n  Shape* shapes[] = {new Circle(), new Rectangle(), new Circle()};\n  for (Shape* s : shapes) {\n    s->draw();\n  }\n  return 0;\n}\n```\n\n### Real-life use\nPolymorphism powers plugin systems, UI rendering engines, and payment processors that accept multiple payment types through a shared interface.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nclass Shape {\npublic:\n  virtual void draw() {\n    cout << \"Drawing a shape\" << endl;\n  }\n};\n\nclass Circle : public Shape {\npublic:\n  void draw() override {\n    cout << \"Drawing a circle\" << endl;\n  }\n};\n\nclass Rectangle : public Shape {\npublic:\n  void draw() override {\n    cout << \"Drawing a rectangle\" << endl;\n  }\n};\n\nint main() {\n  Shape* shapes[] = {new Circle(), new Rectangle(), new Circle()};\n  for (Shape* s : shapes) {\n    s->draw();\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nclass Shape {\npublic:\n  virtual void draw() {\n    cout << \"Drawing a shape\" << endl;\n  }\n};\n\nclass Circle : public Shape {\npublic:\n  void draw() override {\n    cout << \"Drawing a circle\" << endl;\n  }\n};\n\nclass Rectangle : public Shape {\npublic:\n  void draw() override {\n    cout << \"Drawing a rectangle\" << endl;\n  }\n};\n\nint main() {\n  Shape* shapes[] = {new Circle(), new Rectangle(), new Circle()};\n  for (Shape* s : shapes) {\n    s->draw();\n  }\n  return 0;\n}",
+    "order": 17,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "polymorphism"
+    ]
+  },
+  {
+    "lessonId": "cpp-018",
+    "title": "Abstract Classes / Interfaces",
+    "description": "Define incomplete blueprints that subclasses must complete.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Abstract Classes / Interfaces\n\nAn `abstract` class cannot be instantiated. It may contain pure virtual methods that subclasses must implement.\n\n### Example\n``` cpp\n#include <iostream>\n#include <string>\nusing namespace std;\nclass Vehicle {\npublic:\n  string brand;\n  Vehicle(string b) {\n    brand = b;\n  }\n  virtual void fuelType() = 0;\n  void describe() {\n    cout << \"Vehicle brand: \" << brand << endl;\n  }\n};\n\nclass ElectricCar : public Vehicle {\npublic:\n  ElectricCar(string b) : Vehicle(b) {}\n  void fuelType() override {\n    cout << brand << \" runs on electricity.\" << endl;\n  }\n};\n\nint main() {\n  Vehicle* v = new ElectricCar(\"Tesla\");\n  v->describe();\n  v->fuelType();\n  return 0;\n}\n```\n\n### Real-life use\nAbstract classes define contracts in frameworks \u2014 e.g., a base Repository class that forces all data sources to implement findById and save.",
+    "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\nclass Vehicle {\npublic:\n  string brand;\n  Vehicle(string b) {\n    brand = b;\n  }\n  virtual void fuelType() = 0;\n  void describe() {\n    cout << \"Vehicle brand: \" << brand << endl;\n  }\n};\n\nclass ElectricCar : public Vehicle {\npublic:\n  ElectricCar(string b) : Vehicle(b) {}\n  void fuelType() override {\n    cout << brand << \" runs on electricity.\" << endl;\n  }\n};\n\nint main() {\n  Vehicle* v = new ElectricCar(\"Tesla\");\n  v->describe();\n  v->fuelType();\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <string>\nusing namespace std;\nclass Vehicle {\npublic:\n  string brand;\n  Vehicle(string b) {\n    brand = b;\n  }\n  virtual void fuelType() = 0;\n  void describe() {\n    cout << \"Vehicle brand: \" << brand << endl;\n  }\n};\n\nclass ElectricCar : public Vehicle {\npublic:\n  ElectricCar(string b) : Vehicle(b) {}\n  void fuelType() override {\n    cout << brand << \" runs on electricity.\" << endl;\n  }\n};\n\nint main() {\n  Vehicle* v = new ElectricCar(\"Tesla\");\n  v->describe();\n  v->fuelType();\n  return 0;\n}",
+    "order": 18,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "abstraction"
+    ]
+  },
+  {
+    "lessonId": "cpp-019",
+    "title": "Error Handling",
+    "description": "Handle runtime errors gracefully.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Error Handling\n\nC++ uses exceptions with `try`, `catch`, and `throw` to handle runtime errors.\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint main() {\n  try {\n    int result = 10 / 0;\n    cout << result << endl;\n  } catch (const exception& e) {\n    cout << \"Error: \" << e.what() << endl;\n  }\n  return 0;\n}\n```\n\n### Real-life use\nException handling is critical in file I/O, network requests, database operations, and user input parsing.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint main() {\n  try {\n    int result = 10 / 0;\n    cout << result << endl;\n  } catch (const exception& e) {\n    cout << \"Error: \" << e.what() << endl;\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint main() {\n  try {\n    int result = 10 / 0;\n    cout << result << endl;\n  } catch (const exception& e) {\n    cout << \"Error: \" << e.what() << endl;\n  }\n  return 0;\n}",
+    "order": 19,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "exceptions",
+      "error-handling"
+    ]
+  },
+  {
+    "lessonId": "cpp-020",
+    "title": "Custom Exceptions / Errors",
+    "description": "Create your own exception classes to represent domain-specific errors.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Custom Exceptions / Errors\n\nYou can create custom exception classes by inheriting from `std::exception`.\n\n### Example\n``` cpp\n#include <iostream>\n#include <exception>\nusing namespace std;\nclass InsufficientFundsException : public exception {\nprivate:\n  double amount;\npublic:\n  InsufficientFundsException(double a) {\n    amount = a;\n  }\n  const char* what() const noexcept override {\n    static string msg;\n    msg = \"Insufficient funds. Tried to withdraw: \" + to_string(amount);\n    return msg.c_str();\n  }\n};\n\nclass Wallet {\nprivate:\n  double balance;\npublic:\n  Wallet(double b) {\n    balance = b;\n  }\n  void withdraw(double amount) {\n    if (amount > balance) {\n      throw InsufficientFundsException(amount);\n    }\n    balance -= amount;\n    cout << \"Withdrew: \" << amount << \". Remaining: \" << balance << endl;\n  }\n};\n\nint main() {\n  Wallet wallet(100);\n  try {\n    wallet.withdraw(50);\n    wallet.withdraw(80);\n  } catch (const InsufficientFundsException& e) {\n    cout << e.what() << endl;\n  }\n  return 0;\n}\n```\n\n### Real-life use\nCustom exceptions improve error clarity \u2014 ValidationError, NetworkError, and AuthenticationError all convey domain meaning.",
+    "starterCode": "#include <iostream>\n#include <exception>\nusing namespace std;\nclass InsufficientFundsException : public exception {\nprivate:\n  double amount;\npublic:\n  InsufficientFundsException(double a) {\n    amount = a;\n  }\n  const char* what() const noexcept override {\n    static string msg;\n    msg = \"Insufficient funds. Tried to withdraw: \" + to_string(amount);\n    return msg.c_str();\n  }\n};\n\nclass Wallet {\nprivate:\n  double balance;\npublic:\n  Wallet(double b) {\n    balance = b;\n  }\n  void withdraw(double amount) {\n    if (amount > balance) {\n      throw InsufficientFundsException(amount);\n    }\n    balance -= amount;\n    cout << \"Withdrew: \" << amount << \". Remaining: \" << balance << endl;\n  }\n};\n\nint main() {\n  Wallet wallet(100);\n  try {\n    wallet.withdraw(50);\n    wallet.withdraw(80);\n  } catch (const InsufficientFundsException& e) {\n    cout << e.what() << endl;\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <exception>\nusing namespace std;\nclass InsufficientFundsException : public exception {\nprivate:\n  double amount;\npublic:\n  InsufficientFundsException(double a) {\n    amount = a;\n  }\n  const char* what() const noexcept override {\n    static string msg;\n    msg = \"Insufficient funds. Tried to withdraw: \" + to_string(amount);\n    return msg.c_str();\n  }\n};\n\nclass Wallet {\nprivate:\n  double balance;\npublic:\n  Wallet(double b) {\n    balance = b;\n  }\n  void withdraw(double amount) {\n    if (amount > balance) {\n      throw InsufficientFundsException(amount);\n    }\n    balance -= amount;\n    cout << \"Withdrew: \" << amount << \". Remaining: \" << balance << endl;\n  }\n};\n\nint main() {\n  Wallet wallet(100);\n  try {\n    wallet.withdraw(50);\n    wallet.withdraw(80);\n  } catch (const InsufficientFundsException& e) {\n    cout << e.what() << endl;\n  }\n  return 0;\n}",
+    "order": 20,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "exceptions",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "cpp-021",
+    "title": "Maps / Dictionaries",
+    "description": "Store and retrieve key-value pairs efficiently.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Maps / Dictionaries\n\nA `std::map` stores data as key-value pairs. Keys are sorted automatically.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` cpp\n#include <iostream>\n#include <map>\n#include <string>\nusing namespace std;\nint main() {\n  map<string, int> scores;\n  scores[\"Alice\"] = 95;\n  scores[\"Bob\"] = 82;\n  scores[\"Charlie\"] = 91;\n\n  cout << \"Bob's score: \" << scores[\"Bob\"] << endl;\n  scores[\"Bob\"] = 88;\n  cout << \"Updated Bob: \" << scores[\"Bob\"] << endl;\n\n  for (const auto& pair : scores) {\n    cout << pair.first << \" -> \" << pair.second << endl;\n  }\n  return 0;\n}\n```\n\n### Real-life use\nMaps power dictionaries, caches, session stores, and config maps in nearly every application.",
+    "starterCode": "#include <iostream>\n#include <map>\n#include <string>\nusing namespace std;\nint main() {\n  map<string, int> scores;\n  scores[\"Alice\"] = 95;\n  scores[\"Bob\"] = 82;\n  scores[\"Charlie\"] = 91;\n\n  cout << \"Bob's score: \" << scores[\"Bob\"] << endl;\n  scores[\"Bob\"] = 88;\n  cout << \"Updated Bob: \" << scores[\"Bob\"] << endl;\n\n  for (const auto& pair : scores) {\n    cout << pair.first << \" -> \" << pair.second << endl;\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <map>\n#include <string>\nusing namespace std;\nint main() {\n  map<string, int> scores;\n  scores[\"Alice\"] = 95;\n  scores[\"Bob\"] = 82;\n  scores[\"Charlie\"] = 91;\n\n  cout << \"Bob's score: \" << scores[\"Bob\"] << endl;\n  scores[\"Bob\"] = 88;\n  cout << \"Updated Bob: \" << scores[\"Bob\"] << endl;\n\n  for (const auto& pair : scores) {\n    cout << pair.first << \" -> \" << pair.second << endl;\n  }\n  return 0;\n}",
+    "order": 21,
+    "durationMinutes": 14,
+    "points": 17,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "cpp-022",
+    "title": "Sets",
+    "description": "Store unique values and perform set operations.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Sets\n\nA `std::set` stores unique values with no guaranteed order. It's backed by a balanced binary tree.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` cpp\n#include <iostream>\n#include <set>\nusing namespace std;\nint main() {\n  set<string> tags;\n  tags.insert(\"cpp\");\n  tags.insert(\"oop\");\n  tags.insert(\"cpp\");\n  tags.insert(\"collections\");\n\n  cout << \"Tags: \";\n  for (const auto& tag : tags) {\n    cout << tag << \" \";\n  }\n  cout << endl;\n  cout << \"Contains cpp: \" << (tags.count(\"cpp\") > 0) << endl;\n  cout << \"Size: \" << tags.size() << endl;\n  return 0;\n}\n```\n\n### Real-life use\nSets enforce uniqueness \u2014 perfect for tracking visited URLs, unique user IDs, or deduplicating records.",
+    "starterCode": "#include <iostream>\n#include <set>\nusing namespace std;\nint main() {\n  set<string> tags;\n  tags.insert(\"cpp\");\n  tags.insert(\"oop\");\n  tags.insert(\"cpp\");\n  tags.insert(\"collections\");\n\n  cout << \"Tags: \";\n  for (const auto& tag : tags) {\n    cout << tag << \" \";\n  }\n  cout << endl;\n  cout << \"Contains cpp: \" << (tags.count(\"cpp\") > 0) << endl;\n  cout << \"Size: \" << tags.size() << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <set>\nusing namespace std;\nint main() {\n  set<string> tags;\n  tags.insert(\"cpp\");\n  tags.insert(\"oop\");\n  tags.insert(\"cpp\");\n  tags.insert(\"collections\");\n\n  cout << \"Tags: \";\n  for (const auto& tag : tags) {\n    cout << tag << \" \";\n  }\n  cout << endl;\n  cout << \"Contains cpp: \" << (tags.count(\"cpp\") > 0) << endl;\n  cout << \"Size: \" << tags.size() << endl;\n  return 0;\n}",
+    "order": 22,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "cpp-023",
+    "title": "Generics / Templates",
+    "description": "Write flexible, type-safe code that works with any data type.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Generics / Templates\n\nC++ templates provide compile-time generics for type-safe, reusable code.\n\n### Example\n``` cpp\n#include <iostream>\n#include <string>\nusing namespace std;\ntemplate<typename T>\nclass Box {\nprivate:\n  T value;\npublic:\n  Box(T v) {\n    value = v;\n  }\n  T getValue() {\n    return value;\n  }\n};\n\nint main() {\n  Box<int> intBox(42);\n  Box<string> strBox(\"Hello\");\n  cout << intBox.getValue() << endl;\n  cout << strBox.getValue() << endl;\n  return 0;\n}\n```\n\n### Real-life use\nTemplates enable type-safe, reusable code for containers, algorithms, and data structures.",
+    "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\ntemplate<typename T>\nclass Box {\nprivate:\n  T value;\npublic:\n  Box(T v) {\n    value = v;\n  }\n  T getValue() {\n    return value;\n  }\n};\n\nint main() {\n  Box<int> intBox(42);\n  Box<string> strBox(\"Hello\");\n  cout << intBox.getValue() << endl;\n  cout << strBox.getValue() << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <string>\nusing namespace std;\ntemplate<typename T>\nclass Box {\nprivate:\n  T value;\npublic:\n  Box(T v) {\n    value = v;\n  }\n  T getValue() {\n    return value;\n  }\n};\n\nint main() {\n  Box<int> intBox(42);\n  Box<string> strBox(\"Hello\");\n  cout << intBox.getValue() << endl;\n  cout << strBox.getValue() << endl;\n  return 0;\n}",
+    "order": 23,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "generics",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "cpp-024",
+    "title": "Recursion",
+    "description": "Solve problems by having a function call itself.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Recursion\n\nRecursion is when a function calls itself. Every recursive function needs a base case to stop.\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nint factorial(int n) {\n  if (n <= 1) return 1;\n  return n * factorial(n - 1);\n}\n\nint fibonacci(int n) {\n  if (n <= 1) return n;\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n  cout << \"5! = \" << factorial(5) << endl;\n  cout << \"Fib(7) = \" << fibonacci(7) << endl;\n  return 0;\n}\n```\n\n### Real-life use\nRecursion is used in tree traversals, folder scanning, parsing nested structures (JSON/XML), and divide-and-conquer algorithms like mergesort.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nint factorial(int n) {\n  if (n <= 1) return 1;\n  return n * factorial(n - 1);\n}\n\nint fibonacci(int n) {\n  if (n <= 1) return n;\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n  cout << \"5! = \" << factorial(5) << endl;\n  cout << \"Fib(7) = \" << fibonacci(7) << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nint factorial(int n) {\n  if (n <= 1) return 1;\n  return n * factorial(n - 1);\n}\n\nint fibonacci(int n) {\n  if (n <= 1) return n;\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n  cout << \"5! = \" << factorial(5) << endl;\n  cout << \"Fib(7) = \" << fibonacci(7) << endl;\n  return 0;\n}",
+    "order": 24,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "recursion",
+      "algorithms"
+    ]
+  },
+  {
+    "lessonId": "cpp-025",
+    "title": "Static Members / Global Functions",
+    "description": "Use static/global members that belong to the class/module.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Static Members / Global Functions\n\nStatic members belong to the class itself, not to any individual object. All instances share the same static member.\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nclass Counter {\nprivate:\n  static int count;\npublic:\n  Counter() {\n    count++;\n  }\n  static int getCount() {\n    return count;\n  }\n};\n\nint Counter::count = 0;\n\nint main() {\n  Counter c1;\n  Counter c2;\n  Counter c3;\n  cout << \"Total counters: \" << Counter::getCount() << endl;\n  return 0;\n}\n```\n\n### Real-life use\nStatic members are used for constants (Math.PI), utility methods, singleton patterns, and tracking shared state like a count of created objects.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nclass Counter {\nprivate:\n  static int count;\npublic:\n  Counter() {\n    count++;\n  }\n  static int getCount() {\n    return count;\n  }\n};\n\nint Counter::count = 0;\n\nint main() {\n  Counter c1;\n  Counter c2;\n  Counter c3;\n  cout << \"Total counters: \" << Counter::getCount() << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nclass Counter {\nprivate:\n  static int count;\npublic:\n  Counter() {\n    count++;\n  }\n  static int getCount() {\n    return count;\n  }\n};\n\nint Counter::count = 0;\n\nint main() {\n  Counter c1;\n  Counter c2;\n  Counter c3;\n  cout << \"Total counters: \" << Counter::getCount() << endl;\n  return 0;\n}",
+    "order": 25,
+    "durationMinutes": 13,
+    "points": 16,
+    "tags": [
+      "static",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "cpp-026",
+    "title": "Enums",
+    "description": "Define a fixed set of named constants using enum.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Enums\n\nC++ enums define a set of named integer constants.\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nenum Direction {\n  NORTH,\n  SOUTH,\n  EAST,\n  WEST\n};\n\nint main() {\n  Direction dir = NORTH;\n  cout << \"Direction: \" << dir << endl;\n\n  Direction directions[] = {NORTH, SOUTH, EAST, WEST};\n  for (Direction d : directions) {\n    cout << d << endl;\n  }\n  return 0;\n}\n```\n\n### Real-life use\nEnums model states: order status (PENDING, SHIPPED, DELIVERED), user roles (ADMIN, USER, GUEST), HTTP methods (GET, POST, PUT, DELETE).",
+    "starterCode": "#include <iostream>\nusing namespace std;\nenum Direction {\n  NORTH,\n  SOUTH,\n  EAST,\n  WEST\n};\n\nint main() {\n  Direction dir = NORTH;\n  cout << \"Direction: \" << dir << endl;\n\n  Direction directions[] = {NORTH, SOUTH, EAST, WEST};\n  for (Direction d : directions) {\n    cout << d << endl;\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nenum Direction {\n  NORTH,\n  SOUTH,\n  EAST,\n  WEST\n};\n\nint main() {\n  Direction dir = NORTH;\n  cout << \"Direction: \" << dir << endl;\n\n  Direction directions[] = {NORTH, SOUTH, EAST, WEST};\n  for (Direction d : directions) {\n    cout << d << endl;\n  }\n  return 0;\n}",
+    "order": 26,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "enums",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "cpp-027",
+    "title": "Lambda Expressions / Closures",
+    "description": "Write concise anonymous functions.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Lambda Expressions / Closures\n\nC++11+ supports lambda expressions, which are anonymous functions.\n\n### Syntax\n``` cpp\nparameter => expression\n```\n\n### Example\n``` cpp\n#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\nint main() {\n  vector<int> numbers = {1, 2, 3, 4, 5};\n  \n  auto isEven = [](int n) { return n % 2 == 0; };\n  auto square = [](int n) { return n * n; };\n  \n  vector<int> evens;\n  copy_if(numbers.begin(), numbers.end(), back_inserter(evens), isEven);\n  \n  vector<int> squares;\n  transform(evens.begin(), evens.end(), back_inserter(squares), square);\n  \n  for (int s : squares) {\n    cout << s << \" \";\n  }\n  cout << endl;\n  return 0;\n}\n```\n\n### Real-life use\nLambdas are used for event listeners, comparators, callbacks, and algorithm customization.",
+    "starterCode": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\nint main() {\n  vector<int> numbers = {1, 2, 3, 4, 5};\n  \n  auto isEven = [](int n) { return n % 2 == 0; };\n  auto square = [](int n) { return n * n; };\n  \n  vector<int> evens;\n  copy_if(numbers.begin(), numbers.end(), back_inserter(evens), isEven);\n  \n  vector<int> squares;\n  transform(evens.begin(), evens.end(), back_inserter(squares), square);\n  \n  for (int s : squares) {\n    cout << s << \" \";\n  }\n  cout << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\nint main() {\n  vector<int> numbers = {1, 2, 3, 4, 5};\n  \n  auto isEven = [](int n) { return n % 2 == 0; };\n  auto square = [](int n) { return n * n; };\n  \n  vector<int> evens;\n  copy_if(numbers.begin(), numbers.end(), back_inserter(evens), isEven);\n  \n  vector<int> squares;\n  transform(evens.begin(), evens.end(), back_inserter(squares), square);\n  \n  for (int s : squares) {\n    cout << s << \" \";\n  }\n  cout << endl;\n  return 0;\n}",
+    "order": 27,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "lambdas",
+      "functional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "cpp-028",
+    "title": "Streams / Iterators",
+    "description": "Process collections declaratively.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Streams / Iterators\n\nC++ has algorithms in `<algorithm>` for processing containers declaratively.\n\n### Example\n``` cpp\n#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <numeric>\nusing namespace std;\nint main() {\n  vector<int> numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};\n  \n  vector<int> result;\n  copy_if(numbers.begin(), numbers.end(), back_inserter(result), [](int n) { return n % 2 == 0; });\n  transform(result.begin(), result.end(), result.begin(), [](int n) { return n * n; });\n  \n  cout << \"Result: \";\n  for (int r : result) {\n    cout << r << \" \";\n  }\n  cout << endl;\n  \n  int sum = accumulate(numbers.begin(), numbers.end(), 0);\n  cout << \"Sum: \" << sum << endl;\n  \n  int count = count_if(numbers.begin(), numbers.end(), [](int n) { return n > 5; });\n  cout << \"Count > 5: \" << count << endl;\n  return 0;\n}\n```\n\n### Real-life use\nAlgorithms enable efficient, declarative processing of containers and data streams.",
+    "starterCode": "#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <numeric>\nusing namespace std;\nint main() {\n  vector<int> numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};\n  \n  vector<int> result;\n  copy_if(numbers.begin(), numbers.end(), back_inserter(result), [](int n) { return n % 2 == 0; });\n  transform(result.begin(), result.end(), result.begin(), [](int n) { return n * n; });\n  \n  cout << \"Result: \";\n  for (int r : result) {\n    cout << r << \" \";\n  }\n  cout << endl;\n  \n  int sum = accumulate(numbers.begin(), numbers.end(), 0);\n  cout << \"Sum: \" << sum << endl;\n  \n  int count = count_if(numbers.begin(), numbers.end(), [](int n) { return n > 5; });\n  cout << \"Count > 5: \" << count << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <numeric>\nusing namespace std;\nint main() {\n  vector<int> numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};\n  \n  vector<int> result;\n  copy_if(numbers.begin(), numbers.end(), back_inserter(result), [](int n) { return n % 2 == 0; });\n  transform(result.begin(), result.end(), result.begin(), [](int n) { return n * n; });\n  \n  cout << \"Result: \";\n  for (int r : result) {\n    cout << r << \" \";\n  }\n  cout << endl;\n  \n  int sum = accumulate(numbers.begin(), numbers.end(), 0);\n  cout << \"Sum: \" << sum << endl;\n  \n  int count = count_if(numbers.begin(), numbers.end(), [](int n) { return n > 5; });\n  cout << \"Count > 5: \" << count << endl;\n  return 0;\n}",
+    "order": 28,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "streams",
+      "functional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "cpp-029",
+    "title": "File I/O",
+    "description": "Read from and write to files.",
+    "languageId": "cpp",
+    "contentMarkdown": "## File I/O\n\nC++ uses `<fstream>` for file operations with `std::ifstream` and `std::ofstream`.\n\n### Example\n``` cpp\n#include <iostream>\n#include <fstream>\n#include <string>\nusing namespace std;\nint main() {\n  // Write to file\n  ofstream outfile(\"output.txt\");\n  outfile << \"Hello, File I/O!\" << endl;\n  outfile << \"Second line.\" << endl;\n  outfile.close();\n\n  // Read from file\n  ifstream infile(\"output.txt\");\n  string line;\n  while (getline(infile, line)) {\n    cout << line << endl;\n  }\n  infile.close();\n  return 0;\n}\n```\n\n### Real-life use\nFile I/O is used in log writing, config file reading, report generation, and data import/export.",
+    "starterCode": "#include <iostream>\n#include <fstream>\n#include <string>\nusing namespace std;\nint main() {\n  // Write to file\n  ofstream outfile(\"output.txt\");\n  outfile << \"Hello, File I/O!\" << endl;\n  outfile << \"Second line.\" << endl;\n  outfile.close();\n\n  // Read from file\n  ifstream infile(\"output.txt\");\n  string line;\n  while (getline(infile, line)) {\n    cout << line << endl;\n  }\n  infile.close();\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <fstream>\n#include <string>\nusing namespace std;\nint main() {\n  // Write to file\n  ofstream outfile(\"output.txt\");\n  outfile << \"Hello, File I/O!\" << endl;\n  outfile << \"Second line.\" << endl;\n  outfile.close();\n\n  // Read from file\n  ifstream infile(\"output.txt\");\n  string line;\n  while (getline(infile, line)) {\n    cout << line << endl;\n  }\n  infile.close();\n  return 0;\n}",
+    "order": 29,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "file-io",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "cpp-030",
+    "title": "Concurrency / Threads",
+    "description": "Run multiple tasks concurrently.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Concurrency / Threads\n\nC++ has threads in `<thread>` and synchronization primitives for concurrent programming.\n\n### Example\n``` cpp\n#include <iostream>\n#include <thread>\n#include <chrono>\nusing namespace std;\nvoid task(string name) {\n  for (int i = 1; i <= 3; i++) {\n    cout << name << \" - step \" << i << endl;\n    this_thread::sleep_for(chrono::milliseconds(100));\n  }\n}\n\nint main() {\n  thread t1(task, \"Thread A\");\n  thread t2(task, \"Thread B\");\n  t1.join();\n  t2.join();\n  cout << \"All threads done.\" << endl;\n  return 0;\n}\n```\n\n### Real-life use\nThreads enable parallel downloads, background processing, server request handling, and UI responsiveness.",
+    "starterCode": "#include <iostream>\n#include <thread>\n#include <chrono>\nusing namespace std;\nvoid task(string name) {\n  for (int i = 1; i <= 3; i++) {\n    cout << name << \" - step \" << i << endl;\n    this_thread::sleep_for(chrono::milliseconds(100));\n  }\n}\n\nint main() {\n  thread t1(task, \"Thread A\");\n  thread t2(task, \"Thread B\");\n  t1.join();\n  t2.join();\n  cout << \"All threads done.\" << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <thread>\n#include <chrono>\nusing namespace std;\nvoid task(string name) {\n  for (int i = 1; i <= 3; i++) {\n    cout << name << \" - step \" << i << endl;\n    this_thread::sleep_for(chrono::milliseconds(100));\n  }\n}\n\nint main() {\n  thread t1(task, \"Thread A\");\n  thread t2(task, \"Thread B\");\n  t1.join();\n  t2.join();\n  cout << \"All threads done.\" << endl;\n  return 0;\n}",
+    "order": 30,
+    "durationMinutes": 20,
+    "points": 24,
+    "tags": [
+      "concurrency",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "cpp-031",
+    "title": "Optionals / Null Safety",
+    "description": "Handle nullable values safely.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Optionals / Null Safety\n\nC++17+ has `std::optional<T>` for optional values.\n\n### Example\n``` cpp\n#include <iostream>\n#include <optional>\nusing namespace std;\noptional<string> findUser(int id) {\n  if (id == 1) {\n    return \"Alice\";\n  }\n  return nullopt;\n}\n\nint main() {\n  auto user1 = findUser(1);\n  auto user2 = findUser(99);\n  \n  cout << \"User 1: \" << user1.value_or(\"Unknown\") << endl;\n  cout << \"User 2: \" << user2.value_or(\"Unknown\") << endl;\n  \n  if (user1) {\n    cout << \"Found: \" << *user1 << endl;\n  }\n  return 0;\n}\n```\n\n### Real-life use\nOptional types prevent null pointer dereferences and make optional values explicit in the type system.",
+    "starterCode": "#include <iostream>\n#include <optional>\nusing namespace std;\noptional<string> findUser(int id) {\n  if (id == 1) {\n    return \"Alice\";\n  }\n  return nullopt;\n}\n\nint main() {\n  auto user1 = findUser(1);\n  auto user2 = findUser(99);\n  \n  cout << \"User 1: \" << user1.value_or(\"Unknown\") << endl;\n  cout << \"User 2: \" << user2.value_or(\"Unknown\") << endl;\n  \n  if (user1) {\n    cout << \"Found: \" << *user1 << endl;\n  }\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <optional>\nusing namespace std;\noptional<string> findUser(int id) {\n  if (id == 1) {\n    return \"Alice\";\n  }\n  return nullopt;\n}\n\nint main() {\n  auto user1 = findUser(1);\n  auto user2 = findUser(99);\n  \n  cout << \"User 1: \" << user1.value_or(\"Unknown\") << endl;\n  cout << \"User 2: \" << user2.value_or(\"Unknown\") << endl;\n  \n  if (user1) {\n    cout << \"Found: \" << *user1 << endl;\n  }\n  return 0;\n}",
+    "order": 31,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "optional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "cpp-032",
+    "title": "Nested Classes / Modules",
+    "description": "Define classes within classes or organize code in modules.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Nested Classes / Modules\n\nC++ supports nested classes and namespaces for organization.\n\n### Example\n``` cpp\n#include <iostream>\nusing namespace std;\nclass Outer {\nprivate:\n  string message = \"Hello from Outer!\";\npublic:\n  class Inner {\n  public:\n    void display(Outer* outer) {\n      cout << outer->message << endl;\n    }\n  };\n};\n\nint main() {\n  Outer outer;\n  Outer::Inner inner;\n  inner.display(&outer);\n  return 0;\n}\n```\n\n### Real-life use\nNested classes are used in UI event listeners, iterators within collections, and builder patterns.",
+    "starterCode": "#include <iostream>\nusing namespace std;\nclass Outer {\nprivate:\n  string message = \"Hello from Outer!\";\npublic:\n  class Inner {\n  public:\n    void display(Outer* outer) {\n      cout << outer->message << endl;\n    }\n  };\n};\n\nint main() {\n  Outer outer;\n  Outer::Inner inner;\n  inner.display(&outer);\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\nusing namespace std;\nclass Outer {\nprivate:\n  string message = \"Hello from Outer!\";\npublic:\n  class Inner {\n  public:\n    void display(Outer* outer) {\n      cout << outer->message << endl;\n    }\n  };\n};\n\nint main() {\n  Outer outer;\n  Outer::Inner inner;\n  inner.display(&outer);\n  return 0;\n}",
+    "order": 32,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "modules",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "cpp-033",
+    "title": "Modern Features",
+    "description": "Explore modern language features and patterns.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Modern Features\n\nModern C++ features include smart pointers, lambdas, auto, and range-based loops.\n\n### Example\n``` cpp\n#include <iostream>\n#include <memory>\n#include <vector>\nusing namespace std;\nint main() {\n  // Smart pointers\n  auto ptr = make_unique<int>(42);\n  cout << *ptr << endl;\n  \n  // Auto and range-based for\n  vector<int> numbers = {1, 2, 3, 4, 5};\n  for (auto num : numbers) {\n    cout << num << \" \";\n  }\n  cout << endl;\n  return 0;\n}\n```\n\n### Real-life use\nModern C++ features like smart pointers and lambdas improve safety, performance, and developer experience.",
+    "starterCode": "#include <iostream>\n#include <memory>\n#include <vector>\nusing namespace std;\nint main() {\n  // Smart pointers\n  auto ptr = make_unique<int>(42);\n  cout << *ptr << endl;\n  \n  // Auto and range-based for\n  vector<int> numbers = {1, 2, 3, 4, 5};\n  for (auto num : numbers) {\n    cout << num << \" \";\n  }\n  cout << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <memory>\n#include <vector>\nusing namespace std;\nint main() {\n  // Smart pointers\n  auto ptr = make_unique<int>(42);\n  cout << *ptr << endl;\n  \n  // Auto and range-based for\n  vector<int> numbers = {1, 2, 3, 4, 5};\n  for (auto num : numbers) {\n    cout << num << \" \";\n  }\n  cout << endl;\n  return 0;\n}",
+    "order": 33,
+    "durationMinutes": 13,
+    "points": 16,
+    "tags": [
+      "modern",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "cpp-034",
+    "title": "Functional Programming",
+    "description": "Use functional programming concepts and built-in functions.",
+    "languageId": "cpp",
+    "contentMarkdown": "## Functional Programming\n\nC++ supports functional programming with lambdas, algorithms, and function objects.\n\n### Example\n``` cpp\n#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <functional>\nusing namespace std;\nint main() {\n  vector<int> numbers = {1, 2, 3, 4, 5};\n  \n  // Functional style\n  auto is_even = [](int n) { return n % 2 == 0; };\n  auto square = [](int n) { return n * n; };\n  \n  vector<int> result;\n  copy_if(numbers.begin(), numbers.end(), back_inserter(result), is_even);\n  transform(result.begin(), result.end(), result.begin(), square);\n  \n  int sum = accumulate(result.begin(), result.end(), 0);\n  cout << \"Functional result: \" << sum << endl;\n  return 0;\n}\n```\n\n### Real-life use\nFunctional programming enables composable, testable code with pure functions and algorithms.",
+    "starterCode": "#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <functional>\nusing namespace std;\nint main() {\n  vector<int> numbers = {1, 2, 3, 4, 5};\n  \n  // Functional style\n  auto is_even = [](int n) { return n % 2 == 0; };\n  auto square = [](int n) { return n * n; };\n  \n  vector<int> result;\n  copy_if(numbers.begin(), numbers.end(), back_inserter(result), is_even);\n  transform(result.begin(), result.end(), result.begin(), square);\n  \n  int sum = accumulate(result.begin(), result.end(), 0);\n  cout << \"Functional result: \" << sum << endl;\n  return 0;\n}",
+    "solutionCode": "#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <functional>\nusing namespace std;\nint main() {\n  vector<int> numbers = {1, 2, 3, 4, 5};\n  \n  // Functional style\n  auto is_even = [](int n) { return n % 2 == 0; };\n  auto square = [](int n) { return n * n; };\n  \n  vector<int> result;\n  copy_if(numbers.begin(), numbers.end(), back_inserter(result), is_even);\n  transform(result.begin(), result.end(), result.begin(), square);\n  \n  int sum = accumulate(result.begin(), result.end(), 0);\n  cout << \"Functional result: \" << sum << endl;\n  return 0;\n}",
+    "order": 34,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "functional",
+      "advanced"
+    ]
+  }
+]

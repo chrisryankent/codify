@@ -1,0 +1,548 @@
+[
+  {
+    "lessonId": "go-001",
+    "title": "Hello, Go!",
+    "description": "Write your first Go program and learn the basic structure.",
+    "languageId": "go",
+    "contentMarkdown": "## Welcome to Go \ud83d\udc39\n\nGo is a fast, compiled language built for concurrency, networking, and system tools.\n\n### Explanation\nA Go program starts with `package main` and a `main()` function. The `fmt` package lets the program print text to the console.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  fmt.Println(\"Hello, Go!\")\n}\n```\n\n### Real-life use\nGo is used to build servers, command-line tools, and backend services where performance and simple concurrency matter.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  fmt.Println(\"Hello, Go!\")\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  fmt.Println(\"Hello, Go!\")\n}",
+    "order": 1,
+    "durationMinutes": 8,
+    "points": 12,
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "go-002",
+    "title": "Variables and Data Types in Go",
+    "description": "Learn how Go stores values with typed variables.",
+    "languageId": "go",
+    "contentMarkdown": "## Variables and Data Types\n\nGo uses type inference so you can declare variables with `:=` for fewer keystrokes. You can also declare a variable with `var` when you need an explicit type.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  name := \"Alice\"\n  age := 25\n  isActive := true\n  fmt.Println(name, age, isActive)\n}\n```\n\n### Real-life use\nVariables hold user data, configuration values, and counts in Go services, making it easy to work with structured information in server code.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  name := \"Alice\"\n  age := 25\n  isActive := true\n  fmt.Println(name, age, isActive)\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  name := \"Alice\"\n  age := 25\n  isActive := true\n  fmt.Println(name, age, isActive)\n}",
+    "order": 2,
+    "durationMinutes": 10,
+    "points": 14,
+    "tags": [
+      "variables",
+      "types"
+    ]
+  },
+  {
+    "lessonId": "go-003",
+    "title": "Operators and Expressions",
+    "description": "Explore arithmetic, comparison, and logical operators in Go.",
+    "languageId": "go",
+    "contentMarkdown": "## Operators and Expressions\n\nGo provides a rich set of operators to perform calculations, compare values, and build logic.\n\n### Types of Operators\n- **Arithmetic**: `+`, `-`, `*`, `/`, `%`\n- **Comparison**: `==`, `!=`, `<`, `>`, `<=`, `>=`\n- **Logical**: &&, ||, !\n- **Assignment**: `=`, `+=`, `-=`, `*=`, `/=`\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  a, b := 10, 3\n  fmt.Println(\"Sum:\", a+b)\n  fmt.Println(\"Remainder:\", a%b)\n  fmt.Println(\"Is a > b?\", a > b)\n  fmt.Println(\"Both positive?\", a > 0 && b > 0)\n}\n```\n\n### Real-life use\nOperators are used in every program \u2014 from calculating totals in a shopping cart to validating login conditions.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  a, b := 10, 3\n  fmt.Println(\"Sum:\", a+b)\n  fmt.Println(\"Remainder:\", a%b)\n  fmt.Println(\"Is a > b?\", a > b)\n  fmt.Println(\"Both positive?\", a > 0 && b > 0)\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  a, b := 10, 3\n  fmt.Println(\"Sum:\", a+b)\n  fmt.Println(\"Remainder:\", a%b)\n  fmt.Println(\"Is a > b?\", a > b)\n  fmt.Println(\"Both positive?\", a > 0 && b > 0)\n}",
+    "order": 3,
+    "durationMinutes": 10,
+    "points": 14,
+    "tags": [
+      "operators",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "go-004",
+    "title": "String Methods",
+    "description": "Manipulate text using Go's built-in string methods.",
+    "languageId": "go",
+    "contentMarkdown": "## String Methods\n\nStrings in Go are immutable byte slices with many built-in functions for manipulation.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` go\npackage main\nimport (\n  \"fmt\"\n  \"strings\"\n)\nfunc main() {\n  sentence := \"  Hello, Go World!  \"\n  fmt.Println(strings.TrimSpace(sentence))\n  fmt.Println(strings.ToUpper(strings.TrimSpace(sentence)))\n  fmt.Println(strings.Replace(strings.TrimSpace(sentence), \"Go\", \"Amazing\", 1))\n  fmt.Println(len(strings.TrimSpace(sentence)))\n  fmt.Println(strings.TrimSpace(sentence)[7:11])\n}\n```\n\n### Real-life use\nString methods are used to clean user input, format messages, parse CSV data, and validate fields like email addresses.",
+    "starterCode": "package main\nimport (\n  \"fmt\"\n  \"strings\"\n)\nfunc main() {\n  sentence := \"  Hello, Go World!  \"\n  fmt.Println(strings.TrimSpace(sentence))\n  fmt.Println(strings.ToUpper(strings.TrimSpace(sentence)))\n  fmt.Println(strings.Replace(strings.TrimSpace(sentence), \"Go\", \"Amazing\", 1))\n  fmt.Println(len(strings.TrimSpace(sentence)))\n  fmt.Println(strings.TrimSpace(sentence)[7:11])\n}",
+    "solutionCode": "package main\nimport (\n  \"fmt\"\n  \"strings\"\n)\nfunc main() {\n  sentence := \"  Hello, Go World!  \"\n  fmt.Println(strings.TrimSpace(sentence))\n  fmt.Println(strings.ToUpper(strings.TrimSpace(sentence)))\n  fmt.Println(strings.Replace(strings.TrimSpace(sentence), \"Go\", \"Amazing\", 1))\n  fmt.Println(len(strings.TrimSpace(sentence)))\n  fmt.Println(strings.TrimSpace(sentence)[7:11])\n}",
+    "order": 4,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "strings",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "go-005",
+    "title": "Conditional Statements: if / else",
+    "description": "Control your program's flow using if, else if, and else blocks.",
+    "languageId": "go",
+    "contentMarkdown": "## Conditional Statements\n\nConditionals let your program make decisions based on values or expressions.\n\n### Syntax\n``` go\nif condition {\n    // ...\n}\n```\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  score := 72\n  if score >= 90 {\n    fmt.Println(\"Grade: A\")\n  } else if score >= 75 {\n    fmt.Println(\"Grade: B\")\n  } else if score >= 60 {\n    fmt.Println(\"Grade: C\")\n  } else {\n    fmt.Println(\"Grade: F\")\n  }\n}\n```\n\n### Real-life use\nConditionals are used in login checks, access control, pricing tiers, and any decision-making logic in applications.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  score := 72\n  if score >= 90 {\n    fmt.Println(\"Grade: A\")\n  } else if score >= 75 {\n    fmt.Println(\"Grade: B\")\n  } else if score >= 60 {\n    fmt.Println(\"Grade: C\")\n  } else {\n    fmt.Println(\"Grade: F\")\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  score := 72\n  if score >= 90 {\n    fmt.Println(\"Grade: A\")\n  } else if score >= 75 {\n    fmt.Println(\"Grade: B\")\n  } else if score >= 60 {\n    fmt.Println(\"Grade: C\")\n  } else {\n    fmt.Println(\"Grade: F\")\n  }\n}",
+    "order": 5,
+    "durationMinutes": 12,
+    "points": 14,
+    "tags": [
+      "conditionals",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "go-006",
+    "title": "Switch Statements",
+    "description": "Use switch to handle multiple fixed conditions cleanly.",
+    "languageId": "go",
+    "contentMarkdown": "## Switch Statements\n\nA `switch` statement is a cleaner alternative to long `if/else if` chains when checking a single variable against multiple exact values.\n\n### Syntax\n``` go\nswitch variable {\n    case value: \n        // ...\n    default:\n        // ...\n}\n```\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  day := \"Monday\"\n  switch day {\n  case \"Monday\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\":\n    fmt.Println(\"Weekday\")\n  case \"Saturday\", \"Sunday\":\n    fmt.Println(\"Weekend\")\n  default:\n    fmt.Println(\"Unknown day\")\n  }\n}\n```\n\n### Real-life use\nSwitch is great for mapping commands, statuses, or menu choices to actions \u2014 e.g., routing HTTP methods (GET, POST, PUT, DELETE).",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  day := \"Monday\"\n  switch day {\n  case \"Monday\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\":\n    fmt.Println(\"Weekday\")\n  case \"Saturday\", \"Sunday\":\n    fmt.Println(\"Weekend\")\n  default:\n    fmt.Println(\"Unknown day\")\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  day := \"Monday\"\n  switch day {\n  case \"Monday\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\":\n    fmt.Println(\"Weekday\")\n  case \"Saturday\", \"Sunday\":\n    fmt.Println(\"Weekend\")\n  default:\n    fmt.Println(\"Unknown day\")\n  }\n}",
+    "order": 6,
+    "durationMinutes": 10,
+    "points": 13,
+    "tags": [
+      "conditionals",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "go-007",
+    "title": "for Loops",
+    "description": "Repeat actions a set number of times using the for loop.",
+    "languageId": "go",
+    "contentMarkdown": "## for Loops\n\nGo has only one loop construct: `for`. It can be used in different ways for different scenarios.\n\n### Syntax\n``` go\nfor (initialization; condition; update) {\n    // ...\n}\n```\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  for i := 1; i <= 10; i++ {\n    fmt.Printf(\"5 x %d = %d\\n\", i, 5*i)\n  }\n}\n```\n\n### Enhanced for (for-each)\nA for-each loop iterates over each item in a collection.\n\n### Real-life use\nLoops are essential for iterating over lists of users, processing batches of transactions, and generating repeated UI elements.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  for i := 1; i <= 10; i++ {\n    fmt.Printf(\"5 x %d = %d\\n\", i, 5*i)\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  for i := 1; i <= 10; i++ {\n    fmt.Printf(\"5 x %d = %d\\n\", i, 5*i)\n  }\n}",
+    "order": 7,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "loops",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "go-008",
+    "title": "while and do-while Loops",
+    "description": "Use while loops when the number of iterations is unknown.",
+    "languageId": "go",
+    "contentMarkdown": "## while and do-while Loops\n\nGo doesn't have `while` loops, but `for` can be used as a while loop by omitting initialization and increment.\n\n### while Loop\n``` go\nwhile condition {\n    // ...\n}\n```\n\n### do-while Loop\nA do-while loop runs once before checking the condition.\n``` go\ndo {\n    // ...\n} while (condition);\n```\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  count := 1\n  for count <= 5 {\n    fmt.Println(\"Count:\", count)\n    count++\n  }\n\n  num := 1\n  for num <= 3 {\n    fmt.Println(\"do-while style:\", num)\n    num++\n  }\n}\n```\n\n### Real-life use\nwhile loops are used when waiting for user input, polling a service, or reading lines from a file until the end.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  count := 1\n  for count <= 5 {\n    fmt.Println(\"Count:\", count)\n    count++\n  }\n\n  num := 1\n  for num <= 3 {\n    fmt.Println(\"do-while style:\", num)\n    num++\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  count := 1\n  for count <= 5 {\n    fmt.Println(\"Count:\", count)\n    count++\n  }\n\n  num := 1\n  for num <= 3 {\n    fmt.Println(\"do-while style:\", num)\n    num++\n  }\n}",
+    "order": 8,
+    "durationMinutes": 12,
+    "points": 14,
+    "tags": [
+      "loops",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "go-009",
+    "title": "Arrays",
+    "description": "Store and access multiple values in a fixed-size array.",
+    "languageId": "go",
+    "contentMarkdown": "## Arrays\n\nAn array holds a fixed number of values of the same type. Array indices start at 0.\n\n### Declaration\n``` go\nType name[size];\n```\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  scores := [5]int{88, 92, 75, 63, 97}\n  sum := 0\n  for _, score := range scores {\n    sum += score\n  }\n  average := float64(sum) / float64(len(scores))\n  fmt.Println(\"Total:\", sum)\n  fmt.Println(\"Average:\", average)\n  fmt.Println(\"First score:\", scores[0])\n}\n```\n\n### Real-life use\nArrays are used to store fixed sets of data like days of the week, pixel values in an image, or a batch of sensor readings.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  scores := [5]int{88, 92, 75, 63, 97}\n  sum := 0\n  for _, score := range scores {\n    sum += score\n  }\n  average := float64(sum) / float64(len(scores))\n  fmt.Println(\"Total:\", sum)\n  fmt.Println(\"Average:\", average)\n  fmt.Println(\"First score:\", scores[0])\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  scores := [5]int{88, 92, 75, 63, 97}\n  sum := 0\n  for _, score := range scores {\n    sum += score\n  }\n  average := float64(sum) / float64(len(scores))\n  fmt.Println(\"Total:\", sum)\n  fmt.Println(\"Average:\", average)\n  fmt.Println(\"First score:\", scores[0])\n}",
+    "order": 9,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "arrays",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "go-010",
+    "title": "Dynamic Arrays / Vectors",
+    "description": "Use dynamic arrays for resizable collections.",
+    "languageId": "go",
+    "contentMarkdown": "## Dynamic Arrays\n\nSlices are dynamic arrays that can grow or shrink. They have many built-in functions.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  fruits := []string{}\n  fruits = append(fruits, \"Apple\")\n  fruits = append(fruits, \"Banana\")\n  fruits = append(fruits, \"Cherry\")\n  \n  // Remove Banana\n  for i, fruit := range fruits {\n    if fruit == \"Banana\" {\n      fruits = append(fruits[:i], fruits[i+1:]...)\n      break\n    }\n  }\n  \n  fmt.Println(fruits)\n  fmt.Println(\"Size:\", len(fruits))\n  for _, fruit := range fruits {\n    fmt.Println(fruit)\n  }\n}\n```\n\n### Real-life use\nSlices are ideal for shopping carts, todo lists, search results, or any collection where items are added or removed at runtime.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  fruits := []string{}\n  fruits = append(fruits, \"Apple\")\n  fruits = append(fruits, \"Banana\")\n  fruits = append(fruits, \"Cherry\")\n  \n  // Remove Banana\n  for i, fruit := range fruits {\n    if fruit == \"Banana\" {\n      fruits = append(fruits[:i], fruits[i+1:]...)\n      break\n    }\n  }\n  \n  fmt.Println(fruits)\n  fmt.Println(\"Size:\", len(fruits))\n  for _, fruit := range fruits {\n    fmt.Println(fruit)\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  fruits := []string{}\n  fruits = append(fruits, \"Apple\")\n  fruits = append(fruits, \"Banana\")\n  fruits = append(fruits, \"Cherry\")\n  \n  // Remove Banana\n  for i, fruit := range fruits {\n    if fruit == \"Banana\" {\n      fruits = append(fruits[:i], fruits[i+1:]...)\n      break\n    }\n  }\n  \n  fmt.Println(fruits)\n  fmt.Println(\"Size:\", len(fruits))\n  for _, fruit := range fruits {\n    fmt.Println(fruit)\n  }\n}",
+    "order": 10,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "go-011",
+    "title": "Functions",
+    "description": "Define and call reusable blocks of code using functions.",
+    "languageId": "go",
+    "contentMarkdown": "## Functions\n\nFunctions are reusable blocks of code that perform a specific task. They help avoid repetition and make code easier to maintain.\n\n### Syntax\n``` go\nreturnType functionName(parameters) {\n    // ...\n}\n```\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc add(a, b int) int {\n  return a + b\n}\n\nfunc greet(name string) string {\n  return \"Hello, \" + name + \"!\"\n}\n\nfunc main() {\n  fmt.Println(add(5, 3))\n  fmt.Println(greet(\"Alice\"))\n}\n```\n\n### Real-life use\nFunctions are used everywhere \u2014 calculating tax, formatting dates, validating email addresses \u2014 any task that may need to run more than once.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc add(a, b int) int {\n  return a + b\n}\n\nfunc greet(name string) string {\n  return \"Hello, \" + name + \"!\"\n}\n\nfunc main() {\n  fmt.Println(add(5, 3))\n  fmt.Println(greet(\"Alice\"))\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc add(a, b int) int {\n  return a + b\n}\n\nfunc greet(name string) string {\n  return \"Hello, \" + name + \"!\"\n}\n\nfunc main() {\n  fmt.Println(add(5, 3))\n  fmt.Println(greet(\"Alice\"))\n}",
+    "order": 11,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "functions",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "go-012",
+    "title": "Function Overloading",
+    "description": "Define multiple functions with the same name but different parameters.",
+    "languageId": "go",
+    "contentMarkdown": "## Function Overloading\n\nGo doesn't support function overloading. Each function must have a unique name.\n\n### Rules\nDefine rules that specify how the function or class should behave.\n\n### Example\n``` go\n// Go doesn't support overloading\npackage main\nimport \"fmt\"\nfunc multiply(a, b int) int {\n  return a * b\n}\n\nfunc multiplyFloat(a, b float64) float64 {\n  return a * b\n}\n\nfunc multiplyThree(a, b, c int) int {\n  return a * b * c\n}\n\nfunc main() {\n  fmt.Println(multiply(3, 4))\n  fmt.Println(multiplyFloat(2.5, 3.0))\n  fmt.Println(multiplyThree(2, 3, 4))\n}\n```\n\n### Real-life use\nDifferent function names for similar operations are used in utility functions that need to handle different types.",
+    "starterCode": "// Go doesn't support overloading\npackage main\nimport \"fmt\"\nfunc multiply(a, b int) int {\n  return a * b\n}\n\nfunc multiplyFloat(a, b float64) float64 {\n  return a * b\n}\n\nfunc multiplyThree(a, b, c int) int {\n  return a * b * c\n}\n\nfunc main() {\n  fmt.Println(multiply(3, 4))\n  fmt.Println(multiplyFloat(2.5, 3.0))\n  fmt.Println(multiplyThree(2, 3, 4))\n}",
+    "solutionCode": "// Go doesn't support overloading\npackage main\nimport \"fmt\"\nfunc multiply(a, b int) int {\n  return a * b\n}\n\nfunc multiplyFloat(a, b float64) float64 {\n  return a * b\n}\n\nfunc multiplyThree(a, b, c int) int {\n  return a * b * c\n}\n\nfunc main() {\n  fmt.Println(multiply(3, 4))\n  fmt.Println(multiplyFloat(2.5, 3.0))\n  fmt.Println(multiplyThree(2, 3, 4))\n}",
+    "order": 12,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "functions",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "go-013",
+    "title": "Classes and Objects",
+    "description": "Model real-world entities using classes and instantiate them as objects.",
+    "languageId": "go",
+    "contentMarkdown": "## Classes and Objects\n\nGo doesn't have classes, but structs with methods provide similar functionality.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\ntype Car struct {\n  brand string\n  year  int\n}\n\nfunc (c Car) describe() {\n  fmt.Printf(\"%s (%d)\\n\", c.brand, c.year)\n}\n\nfunc main() {\n  car1 := Car{brand: \"Toyota\", year: 2022}\n  car2 := Car{brand: \"Tesla\", year: 2024}\n  car1.describe()\n  car2.describe()\n}\n```\n\n### Real-life use\nStructs with methods model anything: User, Product, Order, Invoice \u2014 the foundation of every Go application.",
+    "starterCode": "package main\nimport \"fmt\"\ntype Car struct {\n  brand string\n  year  int\n}\n\nfunc (c Car) describe() {\n  fmt.Printf(\"%s (%d)\\n\", c.brand, c.year)\n}\n\nfunc main() {\n  car1 := Car{brand: \"Toyota\", year: 2022}\n  car2 := Car{brand: \"Tesla\", year: 2024}\n  car1.describe()\n  car2.describe()\n}",
+    "solutionCode": "package main\nimport \"fmt\"\ntype Car struct {\n  brand string\n  year  int\n}\n\nfunc (c Car) describe() {\n  fmt.Printf(\"%s (%d)\\n\", c.brand, c.year)\n}\n\nfunc main() {\n  car1 := Car{brand: \"Toyota\", year: 2022}\n  car2 := Car{brand: \"Tesla\", year: 2024}\n  car1.describe()\n  car2.describe()\n}",
+    "order": 13,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "oop",
+      "classes"
+    ]
+  },
+  {
+    "lessonId": "go-014",
+    "title": "Constructors",
+    "description": "Initialize objects cleanly using constructors.",
+    "languageId": "go",
+    "contentMarkdown": "## Constructors\n\nGo doesn't have constructors, but you can create factory functions that return initialized structs.\n\n### Rules\nDefine rules that specify how the function or class should behave.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\ntype Person struct {\n  name string\n  age  int\n}\n\nfunc NewPerson(name string, age int) *Person {\n  return &Person{name: name, age: age}\n}\n\nfunc (p Person) introduce() {\n  fmt.Printf(\"Hi, I'm %s and I'm %d years old.\\n\", p.name, p.age)\n}\n\nfunc main() {\n  p1 := NewPerson(\"Alice\", 30)\n  p2 := NewPerson(\"Bob\", 25)\n  p1.introduce()\n  p2.introduce()\n}\n```\n\n### Real-life use\nFactory functions ensure structs are always created in a valid state, preventing missing or zero values.",
+    "starterCode": "package main\nimport \"fmt\"\ntype Person struct {\n  name string\n  age  int\n}\n\nfunc NewPerson(name string, age int) *Person {\n  return &Person{name: name, age: age}\n}\n\nfunc (p Person) introduce() {\n  fmt.Printf(\"Hi, I'm %s and I'm %d years old.\\n\", p.name, p.age)\n}\n\nfunc main() {\n  p1 := NewPerson(\"Alice\", 30)\n  p2 := NewPerson(\"Bob\", 25)\n  p1.introduce()\n  p2.introduce()\n}",
+    "solutionCode": "package main\nimport \"fmt\"\ntype Person struct {\n  name string\n  age  int\n}\n\nfunc NewPerson(name string, age int) *Person {\n  return &Person{name: name, age: age}\n}\n\nfunc (p Person) introduce() {\n  fmt.Printf(\"Hi, I'm %s and I'm %d years old.\\n\", p.name, p.age)\n}\n\nfunc main() {\n  p1 := NewPerson(\"Alice\", 30)\n  p2 := NewPerson(\"Bob\", 25)\n  p1.introduce()\n  p2.introduce()\n}",
+    "order": 14,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "oop",
+      "constructors"
+    ]
+  },
+  {
+    "lessonId": "go-015",
+    "title": "Encapsulation",
+    "description": "Protect class fields using private access and public methods.",
+    "languageId": "go",
+    "contentMarkdown": "## Encapsulation\n\nGo uses exported/unexported identifiers (capital/lowercase) for encapsulation.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\ntype BankAccount struct {\n  balance float64\n}\n\nfunc NewBankAccount(initialBalance float64) *BankAccount {\n  return &BankAccount{balance: initialBalance}\n}\n\nfunc (b *BankAccount) GetBalance() float64 {\n  return b.balance\n}\n\nfunc (b *BankAccount) Deposit(amount float64) {\n  if amount > 0 {\n    b.balance += amount\n  }\n}\n\nfunc (b *BankAccount) Withdraw(amount float64) {\n  if amount > 0 && amount <= b.balance {\n    b.balance -= amount\n  }\n}\n\nfunc main() {\n  account := NewBankAccount(1000)\n  account.Deposit(500)\n  account.Withdraw(200)\n  fmt.Println(\"Balance:\", account.GetBalance())\n}\n```\n\n### Real-life use\nExported/unexported fields protect internal state and provide controlled access to data.",
+    "starterCode": "package main\nimport \"fmt\"\ntype BankAccount struct {\n  balance float64\n}\n\nfunc NewBankAccount(initialBalance float64) *BankAccount {\n  return &BankAccount{balance: initialBalance}\n}\n\nfunc (b *BankAccount) GetBalance() float64 {\n  return b.balance\n}\n\nfunc (b *BankAccount) Deposit(amount float64) {\n  if amount > 0 {\n    b.balance += amount\n  }\n}\n\nfunc (b *BankAccount) Withdraw(amount float64) {\n  if amount > 0 && amount <= b.balance {\n    b.balance -= amount\n  }\n}\n\nfunc main() {\n  account := NewBankAccount(1000)\n  account.Deposit(500)\n  account.Withdraw(200)\n  fmt.Println(\"Balance:\", account.GetBalance())\n}",
+    "solutionCode": "package main\nimport \"fmt\"\ntype BankAccount struct {\n  balance float64\n}\n\nfunc NewBankAccount(initialBalance float64) *BankAccount {\n  return &BankAccount{balance: initialBalance}\n}\n\nfunc (b *BankAccount) GetBalance() float64 {\n  return b.balance\n}\n\nfunc (b *BankAccount) Deposit(amount float64) {\n  if amount > 0 {\n    b.balance += amount\n  }\n}\n\nfunc (b *BankAccount) Withdraw(amount float64) {\n  if amount > 0 && amount <= b.balance {\n    b.balance -= amount\n  }\n}\n\nfunc main() {\n  account := NewBankAccount(1000)\n  account.Deposit(500)\n  account.Withdraw(200)\n  fmt.Println(\"Balance:\", account.GetBalance())\n}",
+    "order": 15,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "oop",
+      "encapsulation"
+    ]
+  },
+  {
+    "lessonId": "go-016",
+    "title": "Inheritance",
+    "description": "Reuse and extend class behavior using inheritance.",
+    "languageId": "go",
+    "contentMarkdown": "## Inheritance\n\nGo doesn't have inheritance, but composition and interfaces provide similar functionality.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\ntype Animal struct {\n  name string\n}\n\nfunc (a Animal) sound() {\n  fmt.Printf(\"%s makes a sound.\\n\", a.name)\n}\n\ntype Dog struct {\n  Animal\n}\n\nfunc (d Dog) sound() {\n  fmt.Printf(\"%s barks!\\n\", d.name)\n}\n\ntype Cat struct {\n  Animal\n}\n\nfunc (c Cat) sound() {\n  fmt.Printf(\"%s meows!\\n\", c.name)\n}\n\nfunc main() {\n  dog := Dog{Animal{name: \"Rex\"}}\n  cat := Cat{Animal{name: \"Whiskers\"}}\n  dog.sound()\n  cat.sound()\n}\n```\n\n### Real-life use\nComposition models hierarchies: Employee containing Person, Vehicle containing Engine.",
+    "starterCode": "package main\nimport \"fmt\"\ntype Animal struct {\n  name string\n}\n\nfunc (a Animal) sound() {\n  fmt.Printf(\"%s makes a sound.\\n\", a.name)\n}\n\ntype Dog struct {\n  Animal\n}\n\nfunc (d Dog) sound() {\n  fmt.Printf(\"%s barks!\\n\", d.name)\n}\n\ntype Cat struct {\n  Animal\n}\n\nfunc (c Cat) sound() {\n  fmt.Printf(\"%s meows!\\n\", c.name)\n}\n\nfunc main() {\n  dog := Dog{Animal{name: \"Rex\"}}\n  cat := Cat{Animal{name: \"Whiskers\"}}\n  dog.sound()\n  cat.sound()\n}",
+    "solutionCode": "package main\nimport \"fmt\"\ntype Animal struct {\n  name string\n}\n\nfunc (a Animal) sound() {\n  fmt.Printf(\"%s makes a sound.\\n\", a.name)\n}\n\ntype Dog struct {\n  Animal\n}\n\nfunc (d Dog) sound() {\n  fmt.Printf(\"%s barks!\\n\", d.name)\n}\n\ntype Cat struct {\n  Animal\n}\n\nfunc (c Cat) sound() {\n  fmt.Printf(\"%s meows!\\n\", c.name)\n}\n\nfunc main() {\n  dog := Dog{Animal{name: \"Rex\"}}\n  cat := Cat{Animal{name: \"Whiskers\"}}\n  dog.sound()\n  cat.sound()\n}",
+    "order": 16,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "inheritance"
+    ]
+  },
+  {
+    "lessonId": "go-017",
+    "title": "Polymorphism",
+    "description": "Use inheritance and method overriding for flexible behavior.",
+    "languageId": "go",
+    "contentMarkdown": "## Polymorphism\n\nInterfaces in Go provide polymorphism - a type can implement multiple interfaces.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\ntype Shape interface {\n  draw()\n}\n\ntype Circle struct{}\nfunc (c Circle) draw() {\n  fmt.Println(\"Drawing a circle\")\n}\n\ntype Rectangle struct{}\nfunc (r Rectangle) draw() {\n  fmt.Println(\"Drawing a rectangle\")\n}\n\nfunc main() {\n  shapes := []Shape{Circle{}, Rectangle{}, Circle{}}\n  for _, s := range shapes {\n    s.draw()\n  }\n}\n```\n\n### Real-life use\nInterfaces power plugin systems, HTTP handlers, and any code that needs to work with multiple types through a common contract.",
+    "starterCode": "package main\nimport \"fmt\"\ntype Shape interface {\n  draw()\n}\n\ntype Circle struct{}\nfunc (c Circle) draw() {\n  fmt.Println(\"Drawing a circle\")\n}\n\ntype Rectangle struct{}\nfunc (r Rectangle) draw() {\n  fmt.Println(\"Drawing a rectangle\")\n}\n\nfunc main() {\n  shapes := []Shape{Circle{}, Rectangle{}, Circle{}}\n  for _, s := range shapes {\n    s.draw()\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\ntype Shape interface {\n  draw()\n}\n\ntype Circle struct{}\nfunc (c Circle) draw() {\n  fmt.Println(\"Drawing a circle\")\n}\n\ntype Rectangle struct{}\nfunc (r Rectangle) draw() {\n  fmt.Println(\"Drawing a rectangle\")\n}\n\nfunc main() {\n  shapes := []Shape{Circle{}, Rectangle{}, Circle{}}\n  for _, s := range shapes {\n    s.draw()\n  }\n}",
+    "order": 17,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "polymorphism"
+    ]
+  },
+  {
+    "lessonId": "go-018",
+    "title": "Abstract Classes / Interfaces",
+    "description": "Define incomplete blueprints that subclasses must complete.",
+    "languageId": "go",
+    "contentMarkdown": "## Abstract Classes / Interfaces\n\nGo uses interfaces to define contracts that types must implement.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\ntype Vehicle interface {\n  fuelType()\n  describe()\n}\n\ntype ElectricCar struct {\n  brand string\n}\n\nfunc (e ElectricCar) fuelType() {\n  fmt.Printf(\"%s runs on electricity.\\n\", e.brand)\n}\n\nfunc (e ElectricCar) describe() {\n  fmt.Printf(\"Vehicle brand: %s\\n\", e.brand)\n}\n\nfunc main() {\n  var v Vehicle = ElectricCar{brand: \"Tesla\"}\n  v.describe()\n  v.fuelType()\n}\n```\n\n### Real-life use\nInterfaces define contracts in frameworks \u2014 e.g., a Handler interface that forces all HTTP handlers to implement ServeHTTP.",
+    "starterCode": "package main\nimport \"fmt\"\ntype Vehicle interface {\n  fuelType()\n  describe()\n}\n\ntype ElectricCar struct {\n  brand string\n}\n\nfunc (e ElectricCar) fuelType() {\n  fmt.Printf(\"%s runs on electricity.\\n\", e.brand)\n}\n\nfunc (e ElectricCar) describe() {\n  fmt.Printf(\"Vehicle brand: %s\\n\", e.brand)\n}\n\nfunc main() {\n  var v Vehicle = ElectricCar{brand: \"Tesla\"}\n  v.describe()\n  v.fuelType()\n}",
+    "solutionCode": "package main\nimport \"fmt\"\ntype Vehicle interface {\n  fuelType()\n  describe()\n}\n\ntype ElectricCar struct {\n  brand string\n}\n\nfunc (e ElectricCar) fuelType() {\n  fmt.Printf(\"%s runs on electricity.\\n\", e.brand)\n}\n\nfunc (e ElectricCar) describe() {\n  fmt.Printf(\"Vehicle brand: %s\\n\", e.brand)\n}\n\nfunc main() {\n  var v Vehicle = ElectricCar{brand: \"Tesla\"}\n  v.describe()\n  v.fuelType()\n}",
+    "order": 18,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "abstraction"
+    ]
+  },
+  {
+    "lessonId": "go-019",
+    "title": "Error Handling",
+    "description": "Handle runtime errors gracefully.",
+    "languageId": "go",
+    "contentMarkdown": "## Error Handling\n\nGo uses explicit error handling with return values, not exceptions.\n\n### Example\n``` go\npackage main\nimport (\n  \"errors\"\n  \"fmt\"\n)\nfunc divide(a, b float64) (float64, error) {\n  if b == 0 {\n    return 0, errors.New(\"division by zero\")\n  }\n  return a / b, nil\n}\n\nfunc main() {\n  result, err := divide(10, 0)\n  if err != nil {\n    fmt.Println(\"Error:\", err)\n  } else {\n    fmt.Println(result)\n  }\n\n  result2, err2 := divide(10, 2)\n  if err2 != nil {\n    fmt.Println(\"Error:\", err2)\n  } else {\n    fmt.Println(result2)\n  }\n}\n```\n\n### Real-life use\nExplicit error handling is critical in network requests, file operations, and database queries.",
+    "starterCode": "package main\nimport (\n  \"errors\"\n  \"fmt\"\n)\nfunc divide(a, b float64) (float64, error) {\n  if b == 0 {\n    return 0, errors.New(\"division by zero\")\n  }\n  return a / b, nil\n}\n\nfunc main() {\n  result, err := divide(10, 0)\n  if err != nil {\n    fmt.Println(\"Error:\", err)\n  } else {\n    fmt.Println(result)\n  }\n\n  result2, err2 := divide(10, 2)\n  if err2 != nil {\n    fmt.Println(\"Error:\", err2)\n  } else {\n    fmt.Println(result2)\n  }\n}",
+    "solutionCode": "package main\nimport (\n  \"errors\"\n  \"fmt\"\n)\nfunc divide(a, b float64) (float64, error) {\n  if b == 0 {\n    return 0, errors.New(\"division by zero\")\n  }\n  return a / b, nil\n}\n\nfunc main() {\n  result, err := divide(10, 0)\n  if err != nil {\n    fmt.Println(\"Error:\", err)\n  } else {\n    fmt.Println(result)\n  }\n\n  result2, err2 := divide(10, 2)\n  if err2 != nil {\n    fmt.Println(\"Error:\", err2)\n  } else {\n    fmt.Println(result2)\n  }\n}",
+    "order": 19,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "exceptions",
+      "error-handling"
+    ]
+  },
+  {
+    "lessonId": "go-020",
+    "title": "Custom Exceptions / Errors",
+    "description": "Create your own exception classes to represent domain-specific errors.",
+    "languageId": "go",
+    "contentMarkdown": "## Custom Exceptions / Errors\n\nYou can create custom error types by implementing the error interface.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\ntype InsufficientFundsError struct {\n  amount float64\n}\n\nfunc (e InsufficientFundsError) Error() string {\n  return fmt.Sprintf(\"Insufficient funds. Tried to withdraw: %.2f\", e.amount)\n}\n\ntype Wallet struct {\n  balance float64\n}\n\nfunc (w *Wallet) Withdraw(amount float64) error {\n  if amount > w.balance {\n    return InsufficientFundsError{amount: amount}\n  }\n  w.balance -= amount\n  fmt.Printf(\"Withdrew: %.2f. Remaining: %.2f\\n\", amount, w.balance)\n  return nil\n}\n\nfunc main() {\n  wallet := &Wallet{balance: 100}\n  err := wallet.Withdraw(50)\n  if err != nil {\n    fmt.Println(err)\n  }\n  err = wallet.Withdraw(80)\n  if err != nil {\n    fmt.Println(err)\n  }\n}\n```\n\n### Real-life use\nCustom errors improve error clarity \u2014 ValidationError, NetworkError, and AuthenticationError all convey domain meaning.",
+    "starterCode": "package main\nimport \"fmt\"\ntype InsufficientFundsError struct {\n  amount float64\n}\n\nfunc (e InsufficientFundsError) Error() string {\n  return fmt.Sprintf(\"Insufficient funds. Tried to withdraw: %.2f\", e.amount)\n}\n\ntype Wallet struct {\n  balance float64\n}\n\nfunc (w *Wallet) Withdraw(amount float64) error {\n  if amount > w.balance {\n    return InsufficientFundsError{amount: amount}\n  }\n  w.balance -= amount\n  fmt.Printf(\"Withdrew: %.2f. Remaining: %.2f\\n\", amount, w.balance)\n  return nil\n}\n\nfunc main() {\n  wallet := &Wallet{balance: 100}\n  err := wallet.Withdraw(50)\n  if err != nil {\n    fmt.Println(err)\n  }\n  err = wallet.Withdraw(80)\n  if err != nil {\n    fmt.Println(err)\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\ntype InsufficientFundsError struct {\n  amount float64\n}\n\nfunc (e InsufficientFundsError) Error() string {\n  return fmt.Sprintf(\"Insufficient funds. Tried to withdraw: %.2f\", e.amount)\n}\n\ntype Wallet struct {\n  balance float64\n}\n\nfunc (w *Wallet) Withdraw(amount float64) error {\n  if amount > w.balance {\n    return InsufficientFundsError{amount: amount}\n  }\n  w.balance -= amount\n  fmt.Printf(\"Withdrew: %.2f. Remaining: %.2f\\n\", amount, w.balance)\n  return nil\n}\n\nfunc main() {\n  wallet := &Wallet{balance: 100}\n  err := wallet.Withdraw(50)\n  if err != nil {\n    fmt.Println(err)\n  }\n  err = wallet.Withdraw(80)\n  if err != nil {\n    fmt.Println(err)\n  }\n}",
+    "order": 20,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "exceptions",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "go-021",
+    "title": "Maps / Dictionaries",
+    "description": "Store and retrieve key-value pairs efficiently.",
+    "languageId": "go",
+    "contentMarkdown": "## Maps / Dictionaries\n\nA `map` stores data as key-value pairs. Keys must be comparable types; lookup is fast.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  scores := make(map[string]int)\n  scores[\"Alice\"] = 95\n  scores[\"Bob\"] = 82\n  scores[\"Charlie\"] = 91\n\n  fmt.Println(\"Bob's score:\", scores[\"Bob\"])\n  scores[\"Bob\"] = 88\n  fmt.Println(\"Updated Bob:\", scores[\"Bob\"])\n\n  for name, score := range scores {\n    fmt.Printf(\"%s -> %d\\n\", name, score)\n  }\n}\n```\n\n### Real-life use\nMaps power dictionaries, caches, session stores, and config maps in nearly every application.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  scores := make(map[string]int)\n  scores[\"Alice\"] = 95\n  scores[\"Bob\"] = 82\n  scores[\"Charlie\"] = 91\n\n  fmt.Println(\"Bob's score:\", scores[\"Bob\"])\n  scores[\"Bob\"] = 88\n  fmt.Println(\"Updated Bob:\", scores[\"Bob\"])\n\n  for name, score := range scores {\n    fmt.Printf(\"%s -> %d\\n\", name, score)\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  scores := make(map[string]int)\n  scores[\"Alice\"] = 95\n  scores[\"Bob\"] = 82\n  scores[\"Charlie\"] = 91\n\n  fmt.Println(\"Bob's score:\", scores[\"Bob\"])\n  scores[\"Bob\"] = 88\n  fmt.Println(\"Updated Bob:\", scores[\"Bob\"])\n\n  for name, score := range scores {\n    fmt.Printf(\"%s -> %d\\n\", name, score)\n  }\n}",
+    "order": 21,
+    "durationMinutes": 14,
+    "points": 17,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "go-022",
+    "title": "Sets",
+    "description": "Store unique values and perform set operations.",
+    "languageId": "go",
+    "contentMarkdown": "## Sets\n\nGo doesn't have built-in sets, but you can use maps with bool values to simulate sets.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc main() {\n  tags := make(map[string]bool)\n  tags[\"go\"] = true\n  tags[\"oop\"] = true\n  tags[\"go\"] = true // duplicate, no effect\n  tags[\"collections\"] = true\n\n  fmt.Println(\"Tags:\")\n  for tag := range tags {\n    fmt.Println(tag)\n  }\n  fmt.Println(\"Contains go:\", tags[\"go\"])\n  fmt.Println(\"Size:\", len(tags))\n}\n```\n\n### Real-life use\nMap-based sets enforce uniqueness \u2014 perfect for tracking visited URLs, unique user IDs, or deduplicating records.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc main() {\n  tags := make(map[string]bool)\n  tags[\"go\"] = true\n  tags[\"oop\"] = true\n  tags[\"go\"] = true // duplicate, no effect\n  tags[\"collections\"] = true\n\n  fmt.Println(\"Tags:\")\n  for tag := range tags {\n    fmt.Println(tag)\n  }\n  fmt.Println(\"Contains go:\", tags[\"go\"])\n  fmt.Println(\"Size:\", len(tags))\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc main() {\n  tags := make(map[string]bool)\n  tags[\"go\"] = true\n  tags[\"oop\"] = true\n  tags[\"go\"] = true // duplicate, no effect\n  tags[\"collections\"] = true\n\n  fmt.Println(\"Tags:\")\n  for tag := range tags {\n    fmt.Println(tag)\n  }\n  fmt.Println(\"Contains go:\", tags[\"go\"])\n  fmt.Println(\"Size:\", len(tags))\n}",
+    "order": 22,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "go-023",
+    "title": "Generics / Templates",
+    "description": "Write flexible, type-safe code that works with any data type.",
+    "languageId": "go",
+    "contentMarkdown": "## Generics / Templates\n\nGo 1.18+ supports generics with type parameters.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\n\nfunc printSlice[T any](s []T) {\n  for _, v := range s {\n    fmt.Print(v, \" \")\n  }\n  fmt.Println()\n}\n\nfunc main() {\n  nums := []int{1, 2, 3}\n  words := []string{\"a\", \"b\", \"c\"}\n  printSlice(nums)\n  printSlice(words)\n}\n```\n\n### Real-life use\nGenerics enable type-safe, reusable code for collections and algorithms.",
+    "starterCode": "package main\nimport \"fmt\"\n\nfunc printSlice[T any](s []T) {\n  for _, v := range s {\n    fmt.Print(v, \" \")\n  }\n  fmt.Println()\n}\n\nfunc main() {\n  nums := []int{1, 2, 3}\n  words := []string{\"a\", \"b\", \"c\"}\n  printSlice(nums)\n  printSlice(words)\n}",
+    "solutionCode": "package main\nimport \"fmt\"\n\nfunc printSlice[T any](s []T) {\n  for _, v := range s {\n    fmt.Print(v, \" \")\n  }\n  fmt.Println()\n}\n\nfunc main() {\n  nums := []int{1, 2, 3}\n  words := []string{\"a\", \"b\", \"c\"}\n  printSlice(nums)\n  printSlice(words)\n}",
+    "order": 23,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "generics",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "go-024",
+    "title": "Recursion",
+    "description": "Solve problems by having a function call itself.",
+    "languageId": "go",
+    "contentMarkdown": "## Recursion\n\nRecursion is when a function calls itself. Every recursive function needs a base case to stop.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nfunc factorial(n int) int {\n  if n <= 1 {\n    return 1\n  }\n  return n * factorial(n-1)\n}\n\nfunc fibonacci(n int) int {\n  if n <= 1 {\n    return n\n  }\n  return fibonacci(n-1) + fibonacci(n-2)\n}\n\nfunc main() {\n  fmt.Printf(\"5! = %d\\n\", factorial(5))\n  fmt.Printf(\"Fib(7) = %d\\n\", fibonacci(7))\n}\n```\n\n### Real-life use\nRecursion is used in tree traversals, folder scanning, parsing nested structures (JSON/XML), and divide-and-conquer algorithms like mergesort.",
+    "starterCode": "package main\nimport \"fmt\"\nfunc factorial(n int) int {\n  if n <= 1 {\n    return 1\n  }\n  return n * factorial(n-1)\n}\n\nfunc fibonacci(n int) int {\n  if n <= 1 {\n    return n\n  }\n  return fibonacci(n-1) + fibonacci(n-2)\n}\n\nfunc main() {\n  fmt.Printf(\"5! = %d\\n\", factorial(5))\n  fmt.Printf(\"Fib(7) = %d\\n\", fibonacci(7))\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nfunc factorial(n int) int {\n  if n <= 1 {\n    return 1\n  }\n  return n * factorial(n-1)\n}\n\nfunc fibonacci(n int) int {\n  if n <= 1 {\n    return n\n  }\n  return fibonacci(n-1) + fibonacci(n-2)\n}\n\nfunc main() {\n  fmt.Printf(\"5! = %d\\n\", factorial(5))\n  fmt.Printf(\"Fib(7) = %d\\n\", fibonacci(7))\n}",
+    "order": 24,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "recursion",
+      "algorithms"
+    ]
+  },
+  {
+    "lessonId": "go-025",
+    "title": "Static Members / Global Functions",
+    "description": "Use static/global members that belong to the class/module.",
+    "languageId": "go",
+    "contentMarkdown": "## Static Members / Global Functions\n\nGo doesn't have static methods, but package-level functions serve a similar purpose.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\nvar count int\n\nfunc increment() {\n  count++\n}\n\nfunc getCount() int {\n  return count\n}\n\nfunc main() {\n  increment()\n  increment()\n  increment()\n  fmt.Println(\"Total count:\", getCount())\n}\n```\n\n### Real-life use\nPackage-level functions are used for constants, utility methods, and shared state management.",
+    "starterCode": "package main\nimport \"fmt\"\nvar count int\n\nfunc increment() {\n  count++\n}\n\nfunc getCount() int {\n  return count\n}\n\nfunc main() {\n  increment()\n  increment()\n  increment()\n  fmt.Println(\"Total count:\", getCount())\n}",
+    "solutionCode": "package main\nimport \"fmt\"\nvar count int\n\nfunc increment() {\n  count++\n}\n\nfunc getCount() int {\n  return count\n}\n\nfunc main() {\n  increment()\n  increment()\n  increment()\n  fmt.Println(\"Total count:\", getCount())\n}",
+    "order": 25,
+    "durationMinutes": 13,
+    "points": 16,
+    "tags": [
+      "static",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "go-026",
+    "title": "Enums",
+    "description": "Define a fixed set of named constants using enum.",
+    "languageId": "go",
+    "contentMarkdown": "## Enums\n\nGo uses `iota` and constants to create enumerated types.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\n\ntype Direction int\n\nconst (\n  North Direction = iota\n  South\n  East\n  West\n)\n\nfunc (d Direction) String() string {\n  return [...]string{\"North\", \"South\", \"East\", \"West\"}[d]\n}\n\nfunc main() {\n  dir := North\n  fmt.Println(\"Direction:\", dir)\n\n  for d := North; d <= West; d++ {\n    fmt.Println(d)\n  }\n}\n```\n\n### Real-life use\nEnums model states: order status (PENDING, SHIPPED, DELIVERED), user roles (ADMIN, USER, GUEST), HTTP methods (GET, POST, PUT, DELETE).",
+    "starterCode": "package main\nimport \"fmt\"\n\ntype Direction int\n\nconst (\n  North Direction = iota\n  South\n  East\n  West\n)\n\nfunc (d Direction) String() string {\n  return [...]string{\"North\", \"South\", \"East\", \"West\"}[d]\n}\n\nfunc main() {\n  dir := North\n  fmt.Println(\"Direction:\", dir)\n\n  for d := North; d <= West; d++ {\n    fmt.Println(d)\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\n\ntype Direction int\n\nconst (\n  North Direction = iota\n  South\n  East\n  West\n)\n\nfunc (d Direction) String() string {\n  return [...]string{\"North\", \"South\", \"East\", \"West\"}[d]\n}\n\nfunc main() {\n  dir := North\n  fmt.Println(\"Direction:\", dir)\n\n  for d := North; d <= West; d++ {\n    fmt.Println(d)\n  }\n}",
+    "order": 26,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "enums",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "go-027",
+    "title": "Lambda Expressions / Closures",
+    "description": "Write concise anonymous functions.",
+    "languageId": "go",
+    "contentMarkdown": "## Lambda Expressions / Closures\n\nGo supports anonymous functions and closures.\n\n### Syntax\n``` go\nparameter => expression\n```\n\n### Example\n``` go\npackage main\nimport \"fmt\"\n\nfunc main() {\n  numbers := []int{1, 2, 3, 4, 5}\n  \n  // Filter evens\n  evens := []int{}\n  for _, n := range numbers {\n    if n%2 == 0 {\n      evens = append(evens, n)\n    }\n  }\n  fmt.Println(evens)\n  \n  // Map to squares\n  squares := []int{}\n  for _, n := range evens {\n    squares = append(squares, n*n)\n  }\n  fmt.Println(squares)\n}\n```\n\n### Real-life use\nAnonymous functions are used for callbacks, filtering, and mapping operations.",
+    "starterCode": "package main\nimport \"fmt\"\n\nfunc main() {\n  numbers := []int{1, 2, 3, 4, 5}\n  \n  // Filter evens\n  evens := []int{}\n  for _, n := range numbers {\n    if n%2 == 0 {\n      evens = append(evens, n)\n    }\n  }\n  fmt.Println(evens)\n  \n  // Map to squares\n  squares := []int{}\n  for _, n := range evens {\n    squares = append(squares, n*n)\n  }\n  fmt.Println(squares)\n}",
+    "solutionCode": "package main\nimport \"fmt\"\n\nfunc main() {\n  numbers := []int{1, 2, 3, 4, 5}\n  \n  // Filter evens\n  evens := []int{}\n  for _, n := range numbers {\n    if n%2 == 0 {\n      evens = append(evens, n)\n    }\n  }\n  fmt.Println(evens)\n  \n  // Map to squares\n  squares := []int{}\n  for _, n := range evens {\n    squares = append(squares, n*n)\n  }\n  fmt.Println(squares)\n}",
+    "order": 27,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "lambdas",
+      "functional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "go-028",
+    "title": "Streams / Iterators",
+    "description": "Process collections declaratively.",
+    "languageId": "go",
+    "contentMarkdown": "## Streams / Iterators\n\nGo has channels and goroutines for concurrent data processing.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\n\nfunc filter(numbers []int, predicate func(int) bool) []int {\n  result := []int{}\n  for _, n := range numbers {\n    if predicate(n) {\n      result = append(result, n)\n    }\n  }\n  return result\n}\n\nfunc mapFunc(numbers []int, mapper func(int) int) []int {\n  result := []int{}\n  for _, n := range numbers {\n    result = append(result, mapper(n))\n  }\n  return result\n}\n\nfunc main() {\n  numbers := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}\n  \n  evens := filter(numbers, func(n int) bool { return n%2 == 0 })\n  squares := mapFunc(evens, func(n int) int { return n * n })\n  fmt.Println(squares)\n  \n  sum := 0\n  for _, n := range numbers {\n    sum += n\n  }\n  fmt.Println(\"Sum:\", sum)\n  \n  count := len(filter(numbers, func(n int) bool { return n > 5 }))\n  fmt.Println(\"Count > 5:\", count)\n}\n```\n\n### Real-life use\nChannels and goroutines enable concurrent data processing pipelines.",
+    "starterCode": "package main\nimport \"fmt\"\n\nfunc filter(numbers []int, predicate func(int) bool) []int {\n  result := []int{}\n  for _, n := range numbers {\n    if predicate(n) {\n      result = append(result, n)\n    }\n  }\n  return result\n}\n\nfunc mapFunc(numbers []int, mapper func(int) int) []int {\n  result := []int{}\n  for _, n := range numbers {\n    result = append(result, mapper(n))\n  }\n  return result\n}\n\nfunc main() {\n  numbers := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}\n  \n  evens := filter(numbers, func(n int) bool { return n%2 == 0 })\n  squares := mapFunc(evens, func(n int) int { return n * n })\n  fmt.Println(squares)\n  \n  sum := 0\n  for _, n := range numbers {\n    sum += n\n  }\n  fmt.Println(\"Sum:\", sum)\n  \n  count := len(filter(numbers, func(n int) bool { return n > 5 }))\n  fmt.Println(\"Count > 5:\", count)\n}",
+    "solutionCode": "package main\nimport \"fmt\"\n\nfunc filter(numbers []int, predicate func(int) bool) []int {\n  result := []int{}\n  for _, n := range numbers {\n    if predicate(n) {\n      result = append(result, n)\n    }\n  }\n  return result\n}\n\nfunc mapFunc(numbers []int, mapper func(int) int) []int {\n  result := []int{}\n  for _, n := range numbers {\n    result = append(result, mapper(n))\n  }\n  return result\n}\n\nfunc main() {\n  numbers := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}\n  \n  evens := filter(numbers, func(n int) bool { return n%2 == 0 })\n  squares := mapFunc(evens, func(n int) int { return n * n })\n  fmt.Println(squares)\n  \n  sum := 0\n  for _, n := range numbers {\n    sum += n\n  }\n  fmt.Println(\"Sum:\", sum)\n  \n  count := len(filter(numbers, func(n int) bool { return n > 5 }))\n  fmt.Println(\"Count > 5:\", count)\n}",
+    "order": 28,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "streams",
+      "functional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "go-029",
+    "title": "File I/O",
+    "description": "Read from and write to files.",
+    "languageId": "go",
+    "contentMarkdown": "## File I/O\n\nGo uses the `os` and `io` packages for file operations.\n\n### Example\n``` go\npackage main\nimport (\n  \"fmt\"\n  \"os\"\n)\n\nfunc main() {\n  // Write to file\n  err := os.WriteFile(\"output.txt\", []byte(\"Hello, File I/O!\\nSecond line.\\n\"), 0644)\n  if err != nil {\n    fmt.Println(\"Write error:\", err)\n    return\n  }\n\n  // Read from file\n  content, err := os.ReadFile(\"output.txt\")\n  if err != nil {\n    fmt.Println(\"Read error:\", err)\n    return\n  }\n  fmt.Print(string(content))\n}\n```\n\n### Real-life use\nFile I/O is used in log writing, config file reading, report generation, and data import/export.",
+    "starterCode": "package main\nimport (\n  \"fmt\"\n  \"os\"\n)\n\nfunc main() {\n  // Write to file\n  err := os.WriteFile(\"output.txt\", []byte(\"Hello, File I/O!\\nSecond line.\\n\"), 0644)\n  if err != nil {\n    fmt.Println(\"Write error:\", err)\n    return\n  }\n\n  // Read from file\n  content, err := os.ReadFile(\"output.txt\")\n  if err != nil {\n    fmt.Println(\"Read error:\", err)\n    return\n  }\n  fmt.Print(string(content))\n}",
+    "solutionCode": "package main\nimport (\n  \"fmt\"\n  \"os\"\n)\n\nfunc main() {\n  // Write to file\n  err := os.WriteFile(\"output.txt\", []byte(\"Hello, File I/O!\\nSecond line.\\n\"), 0644)\n  if err != nil {\n    fmt.Println(\"Write error:\", err)\n    return\n  }\n\n  // Read from file\n  content, err := os.ReadFile(\"output.txt\")\n  if err != nil {\n    fmt.Println(\"Read error:\", err)\n    return\n  }\n  fmt.Print(string(content))\n}",
+    "order": 29,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "file-io",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "go-030",
+    "title": "Concurrency / Threads",
+    "description": "Run multiple tasks concurrently.",
+    "languageId": "go",
+    "contentMarkdown": "## Concurrency / Threads\n\nGo's goroutines and channels make concurrent programming simple and efficient.\n\n### Example\n``` go\npackage main\nimport (\n  \"fmt\"\n  \"time\"\n)\n\nfunc task(name string) {\n  for i := 1; i <= 3; i++ {\n    fmt.Printf(\"%s - step %d\\n\", name, i)\n    time.Sleep(100 * time.Millisecond)\n  }\n}\n\nfunc main() {\n  go task(\"Goroutine A\")\n  go task(\"Goroutine B\")\n  time.Sleep(1 * time.Second)\n  fmt.Println(\"All goroutines done.\")\n}\n```\n\n### Real-life use\nGoroutines and channels enable parallel downloads, background processing, server request handling, and UI responsiveness.",
+    "starterCode": "package main\nimport (\n  \"fmt\"\n  \"time\"\n)\n\nfunc task(name string) {\n  for i := 1; i <= 3; i++ {\n    fmt.Printf(\"%s - step %d\\n\", name, i)\n    time.Sleep(100 * time.Millisecond)\n  }\n}\n\nfunc main() {\n  go task(\"Goroutine A\")\n  go task(\"Goroutine B\")\n  time.Sleep(1 * time.Second)\n  fmt.Println(\"All goroutines done.\")\n}",
+    "solutionCode": "package main\nimport (\n  \"fmt\"\n  \"time\"\n)\n\nfunc task(name string) {\n  for i := 1; i <= 3; i++ {\n    fmt.Printf(\"%s - step %d\\n\", name, i)\n    time.Sleep(100 * time.Millisecond)\n  }\n}\n\nfunc main() {\n  go task(\"Goroutine A\")\n  go task(\"Goroutine B\")\n  time.Sleep(1 * time.Second)\n  fmt.Println(\"All goroutines done.\")\n}",
+    "order": 30,
+    "durationMinutes": 20,
+    "points": 24,
+    "tags": [
+      "concurrency",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "go-031",
+    "title": "Optionals / Null Safety",
+    "description": "Handle nullable values safely.",
+    "languageId": "go",
+    "contentMarkdown": "## Optionals / Null Safety\n\nGo doesn't have built-in optionals, but you can use pointers or custom types.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\n\nfunc findUser(id int) *string {\n  if id == 1 {\n    name := \"Alice\"\n    return &name\n  }\n  return nil\n}\n\nfunc main() {\n  user1 := findUser(1)\n  user2 := findUser(99)\n  \n  if user1 != nil {\n    fmt.Println(\"Found:\", *user1)\n  } else {\n    fmt.Println(\"Unknown\")\n  }\n  \n  if user2 != nil {\n    fmt.Println(\"Found:\", *user2)\n  } else {\n    fmt.Println(\"Unknown\")\n  }\n}\n```\n\n### Real-life use\nPointers provide optional values, preventing nil pointer dereferences in Go code.",
+    "starterCode": "package main\nimport \"fmt\"\n\nfunc findUser(id int) *string {\n  if id == 1 {\n    name := \"Alice\"\n    return &name\n  }\n  return nil\n}\n\nfunc main() {\n  user1 := findUser(1)\n  user2 := findUser(99)\n  \n  if user1 != nil {\n    fmt.Println(\"Found:\", *user1)\n  } else {\n    fmt.Println(\"Unknown\")\n  }\n  \n  if user2 != nil {\n    fmt.Println(\"Found:\", *user2)\n  } else {\n    fmt.Println(\"Unknown\")\n  }\n}",
+    "solutionCode": "package main\nimport \"fmt\"\n\nfunc findUser(id int) *string {\n  if id == 1 {\n    name := \"Alice\"\n    return &name\n  }\n  return nil\n}\n\nfunc main() {\n  user1 := findUser(1)\n  user2 := findUser(99)\n  \n  if user1 != nil {\n    fmt.Println(\"Found:\", *user1)\n  } else {\n    fmt.Println(\"Unknown\")\n  }\n  \n  if user2 != nil {\n    fmt.Println(\"Found:\", *user2)\n  } else {\n    fmt.Println(\"Unknown\")\n  }\n}",
+    "order": 31,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "optional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "go-032",
+    "title": "Nested Classes / Modules",
+    "description": "Define classes within classes or organize code in modules.",
+    "languageId": "go",
+    "contentMarkdown": "## Nested Classes / Modules\n\nGo supports nested structs and packages for organization.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\n\ntype Outer struct {\n  message string\n}\n\nfunc (o Outer) GetInner() Inner {\n  return Inner{outer: o}\n}\n\ntype Inner struct {\n  outer Outer\n}\n\nfunc (i Inner) display() {\n  fmt.Println(i.outer.message)\n}\n\nfunc main() {\n  outer := Outer{message: \"Hello from Outer!\"}\n  inner := outer.GetInner()\n  inner.display()\n}\n```\n\n### Real-life use\nNested structs and types are used in complex data models and for organizing related functionality.",
+    "starterCode": "package main\nimport \"fmt\"\n\ntype Outer struct {\n  message string\n}\n\nfunc (o Outer) GetInner() Inner {\n  return Inner{outer: o}\n}\n\ntype Inner struct {\n  outer Outer\n}\n\nfunc (i Inner) display() {\n  fmt.Println(i.outer.message)\n}\n\nfunc main() {\n  outer := Outer{message: \"Hello from Outer!\"}\n  inner := outer.GetInner()\n  inner.display()\n}",
+    "solutionCode": "package main\nimport \"fmt\"\n\ntype Outer struct {\n  message string\n}\n\nfunc (o Outer) GetInner() Inner {\n  return Inner{outer: o}\n}\n\ntype Inner struct {\n  outer Outer\n}\n\nfunc (i Inner) display() {\n  fmt.Println(i.outer.message)\n}\n\nfunc main() {\n  outer := Outer{message: \"Hello from Outer!\"}\n  inner := outer.GetInner()\n  inner.display()\n}",
+    "order": 32,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "modules",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "go-033",
+    "title": "Modern Features",
+    "description": "Explore modern language features and patterns.",
+    "languageId": "go",
+    "contentMarkdown": "## Modern Features\n\nModern Go features include generics, modules, and improved error handling.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\n\n// Generics example\nfunc printValue[T any](value T) {\n  fmt.Println(value)\n}\n\nfunc main() {\n  printValue(\"Hello\")\n  printValue(42)\n  printValue(3.14)\n}\n```\n\n### Real-life use\nModern Go features like generics and modules improve code reusability and maintainability.",
+    "starterCode": "package main\nimport \"fmt\"\n\n// Generics example\nfunc printValue[T any](value T) {\n  fmt.Println(value)\n}\n\nfunc main() {\n  printValue(\"Hello\")\n  printValue(42)\n  printValue(3.14)\n}",
+    "solutionCode": "package main\nimport \"fmt\"\n\n// Generics example\nfunc printValue[T any](value T) {\n  fmt.Println(value)\n}\n\nfunc main() {\n  printValue(\"Hello\")\n  printValue(42)\n  printValue(3.14)\n}",
+    "order": 33,
+    "durationMinutes": 13,
+    "points": 16,
+    "tags": [
+      "modern",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "go-034",
+    "title": "Functional Programming",
+    "description": "Use functional programming concepts and built-in functions.",
+    "languageId": "go",
+    "contentMarkdown": "## Functional Programming\n\nGo supports functional programming with first-class functions and closures.\n\n### Example\n``` go\npackage main\nimport \"fmt\"\n\nfunc filter(numbers []int, predicate func(int) bool) []int {\n  result := []int{}\n  for _, n := range numbers {\n    if predicate(n) {\n      result = append(result, n)\n    }\n  }\n  return result\n}\n\nfunc mapFunc(numbers []int, mapper func(int) int) []int {\n  result := []int{}\n  for _, n := range numbers {\n    result = append(result, mapper(n))\n  }\n  return result\n}\n\nfunc main() {\n  numbers := []int{1, 2, 3, 4, 5}\n  \n  // Functional style\n  result := mapFunc(filter(numbers, func(n int) bool { return n%2 == 0 }), func(n int) int { return n * n })\n  fmt.Println(\"Result:\", result)\n}\n```\n\n### Real-life use\nFunctional programming enables composable, testable code with pure functions and immutable data.",
+    "starterCode": "package main\nimport \"fmt\"\n\nfunc filter(numbers []int, predicate func(int) bool) []int {\n  result := []int{}\n  for _, n := range numbers {\n    if predicate(n) {\n      result = append(result, n)\n    }\n  }\n  return result\n}\n\nfunc mapFunc(numbers []int, mapper func(int) int) []int {\n  result := []int{}\n  for _, n := range numbers {\n    result = append(result, mapper(n))\n  }\n  return result\n}\n\nfunc main() {\n  numbers := []int{1, 2, 3, 4, 5}\n  \n  // Functional style\n  result := mapFunc(filter(numbers, func(n int) bool { return n%2 == 0 }), func(n int) int { return n * n })\n  fmt.Println(\"Result:\", result)\n}",
+    "solutionCode": "package main\nimport \"fmt\"\n\nfunc filter(numbers []int, predicate func(int) bool) []int {\n  result := []int{}\n  for _, n := range numbers {\n    if predicate(n) {\n      result = append(result, n)\n    }\n  }\n  return result\n}\n\nfunc mapFunc(numbers []int, mapper func(int) int) []int {\n  result := []int{}\n  for _, n := range numbers {\n    result = append(result, mapper(n))\n  }\n  return result\n}\n\nfunc main() {\n  numbers := []int{1, 2, 3, 4, 5}\n  \n  // Functional style\n  result := mapFunc(filter(numbers, func(n int) bool { return n%2 == 0 }), func(n int) int { return n * n })\n  fmt.Println(\"Result:\", result)\n}",
+    "order": 34,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "functional",
+      "advanced"
+    ]
+  }
+]

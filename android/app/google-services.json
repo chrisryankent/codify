@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "720466093263",
+    "firebase_url": "https://codify-641cd-default-rtdb.firebaseio.com",
+    "project_id": "codify-641cd",
+    "storage_bucket": "codify-641cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720466093263:android:607574fda90c39bc6e43ba",
+        "android_client_info": {
+          "package_name": "com.example.codify"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "720466093263-ts1a75ip7qfofhl3ghnvod8j4evtot0g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.codify",
+            "certificate_hash": "0b991d6be0874418e212cd6aca6520545e2735de"
+          }
+        },
+        {
+          "client_id": "720466093263-iogk3g2cavnrfarnjdsgb24ivdtpsu17.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA56Pvdt9AW5lkDLmFzpMZrmtcsT9O9Ebc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "720466093263-iogk3g2cavnrfarnjdsgb24ivdtpsu17.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "720466093263-iq6pne07l240s337t6vu8pl0gll25k7f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.codify"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

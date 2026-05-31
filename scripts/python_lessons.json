@@ -1,0 +1,322 @@
+[
+  {
+    "lessonId": "py-001",
+    "title": "Hello, Python!",
+    "description": "Write your first Python program and see output in the console.",
+    "languageId": "python",
+    "contentMarkdown": "## Welcome to Python 🐍\n\nPython is a beginner-friendly programming language used for web apps, automation, data analysis, and more. In this lesson, you learn how a Python program sends text to the console.\n\n### Explanation\nThe `print()` function displays text or values. It is the first way programmers check whether code is working.\n\n### Example\n```python\nprint(\"Hello, World!\")\n```\n\n### Real-life use\nWhen you run a small calculator script or a daily report, `print()` helps you see the result immediately.\n",
+    "starterCode": "print(\"Hello, World!\")",
+    "solutionCode": "print(\"Hello, World!\")",
+    "order": 1,
+    "durationMinutes": 5,
+    "points": 10,
+    "tags": [
+      "basics",
+      "syntax"
+    ]
+  },
+  {
+    "lessonId": "py-002",
+    "title": "Variables and Types",
+    "description": "Store values in variables and learn basic Python data types.",
+    "languageId": "python",
+    "contentMarkdown": "## Variables and Types\n\nA variable stores a value that your program can use later. Python automatically tracks the type of each value, like whole numbers, decimals, text, and true/false values.\n\n### Explanation\nVariables are named containers for data. Common types are: `int` for integers, `float` for decimals, `str` for text, and `bool` for boolean values.\n\n### Example\n```python\nname = \"Alice\"\nage = 25\nprice = 9.99\nis_active = True\nprint(name, age, price, is_active)\n```\n\n### Real-life use\nA web form saves user profile details in variables. An e-commerce site uses variables to hold item prices and stock counts.\n",
+    "starterCode": "name = \"Alice\"\nage = 25\nprice = 9.99\nis_active = True\nprint(name, age, price, is_active)",
+    "solutionCode": "name = \"Alice\"\nage = 25\nprice = 9.99\nis_active = True\nprint(name, age, price, is_active)",
+    "order": 2,
+    "durationMinutes": 7,
+    "points": 12,
+    "tags": [
+      "variables",
+      "types"
+    ]
+  },
+  {
+    "lessonId": "py-003",
+    "title": "Conditionals",
+    "description": "Use `if`, `elif`, and `else` to make decisions in your program.",
+    "languageId": "python",
+    "contentMarkdown": "## Conditionals\n\nConditionals let your code make decisions. Use `if` to run code only when a condition is true, `elif` for additional tests, and `else` as the fallback.\n\n### Explanation\nA conditional compares values and chooses which code path to run. This is how programs react to different input or states.\n\n### Example\n```python\nscore = 82\nif score >= 90:\n    print(\"Great job!\")\nelif score >= 75:\n    print(\"Nice work!\")\nelse:\n    print(\"Keep practicing!\")\n```\n\n### Real-life use\nOnline forms check whether a password is strong enough. A shipping calculator chooses rates based on package weight.\n",
+    "starterCode": "score = 82\nif score >= 90:\n    print(\"Great job!\")\nelif score >= 75:\n    print(\"Nice work!\")\nelse:\n    print(\"Keep practicing!\")",
+    "solutionCode": "score = 82\nif score >= 90:\n    print(\"Great job!\")\nelif score >= 75:\n    print(\"Nice work!\")\nelse:\n    print(\"Keep practicing!\")",
+    "order": 3,
+    "durationMinutes": 8,
+    "points": 13,
+    "tags": [
+      "conditionals",
+      "logic"
+    ]
+  },
+  {
+    "lessonId": "py-004",
+    "title": "Loops",
+    "description": "Repeat actions with `for` and `while` loops.",
+    "languageId": "python",
+    "contentMarkdown": "## Loops\n\nLoops repeat actions so you do not write the same code again and again. `for` is great for a fixed list, while `while` repeats until a condition changes.\n\n### Explanation\nA `for` loop iterates over a sequence like a list. A `while` loop keeps repeating as long as a boolean condition stays true.\n\n### Example\n```python\nnumbers = [1, 2, 3, 4, 5]\nfor n in numbers:\n    print(n * n)\n\ncount = 1\nwhile count <= 3:\n    print(\"Round\", count)\n    count += 1\n```\n\n### Real-life use\nLoops process every item in an order list or retry network requests until a connection succeeds.\n",
+    "starterCode": "numbers = [1, 2, 3, 4, 5]\nfor n in numbers:\n    print(n * n)\n\ncount = 1\nwhile count <= 3:\n    print(\"Round \", count)\n    count += 1",
+    "solutionCode": "numbers = [1, 2, 3, 4, 5]\nfor n in numbers:\n    print(n * n)\n\ncount = 1\nwhile count <= 3:\n    print(\"Round \", count)\n    count += 1",
+    "order": 4,
+    "durationMinutes": 10,
+    "points": 14,
+    "tags": [
+      "loops",
+      "iteration"
+    ]
+  },
+  {
+    "lessonId": "py-005",
+    "title": "Functions",
+    "description": "Create reusable code blocks with functions.",
+    "languageId": "python",
+    "contentMarkdown": "## Functions\n\nFunctions let you package code into reusable blocks. You define a function once, then call it whenever you need the same behavior.\n\n### Explanation\nA function has a name and a body. It can accept input, run instructions, and return a value.\n\n### Example\n```python\ndef greet(name):\n    return f\"Hello, {name}!\"\n\nmessage = greet(\"Sara\")\nprint(message)\n```\n\n### Real-life use\nA function can calculate a final price, build an email message, or validate user input across many pages.\n",
+    "starterCode": "def greet(name):\n    return f\"Hello, {name}!\"\n\nmessage = greet(\"Sara\")\nprint(message)",
+    "solutionCode": "def greet(name):\n    return f\"Hello, {name}!\"\n\nmessage = greet(\"Sara\")\nprint(message)",
+    "order": 5,
+    "durationMinutes": 9,
+    "points": 15,
+    "tags": [
+      "functions",
+      "reuse"
+    ]
+  },
+  {
+    "lessonId": "py-006",
+    "title": "Lists",
+    "description": "Store and use ordered collections of values.",
+    "languageId": "python",
+    "contentMarkdown": "## Lists\n\nLists store many values in order. You can add items, access them by position, and loop through every element.\n\n### Explanation\nThink of a list like a shopping list. Items appear in order, and you can use an index to get one entry.\n\n### Example\n```python\nfruits = [\"apple\", \"banana\", \"cherry\"]\nfruits.append(\"date\")\nfor fruit in fruits:\n    print(fruit)\nprint(fruits[1])\n```\n\n### Real-life use\nApps use lists for tasks like playlist songs, items in a cart, or daily to-do entries.\n",
+    "starterCode": "fruits = [\"apple\", \"banana\", \"cherry\"]\nfruits.append(\"date\")\nfor fruit in fruits:\n    print(fruit)\nprint(fruits[1])",
+    "solutionCode": "fruits = [\"apple\", \"banana\", \"cherry\"]\nfruits.append(\"date\")\nfor fruit in fruits:\n    print(fruit)\nprint(fruits[1])",
+    "order": 6,
+    "durationMinutes": 10,
+    "points": 15,
+    "tags": [
+      "lists",
+      "collections"
+    ]
+  },
+  {
+    "lessonId": "py-007",
+    "title": "Dictionaries",
+    "description": "Store named values using key/value pairs.",
+    "languageId": "python",
+    "contentMarkdown": "## Dictionaries\n\nDictionaries store values by key instead of position. That makes them ideal for named data such as profiles or product records.\n\n### Explanation\nA dictionary is like a real dictionary: you look up a value by its key name. Keys are unique and map to values.\n\n### Example\n```python\nstudent = {\"name\": \"Ali\", \"age\": 23, \"grade\": \"A\"}\nprint(student[\"name\"])\nfor key, value in student.items():\n    print(key, value)\n```\n\n### Real-life use\nDictionaries store settings, contact details, or database row values with clear names for each field.\n",
+    "starterCode": "student = {\"name\": \"Ali\", \"age\": 23, \"grade\": \"A\"}\nprint(student[\"name\"])\nfor key, value in student.items():\n    print(key, value)",
+    "solutionCode": "student = {\"name\": \"Ali\", \"age\": 23, \"grade\": \"A\"}\nprint(student[\"name\"])\nfor key, value in student.items():\n    print(key, value)",
+    "order": 7,
+    "durationMinutes": 11,
+    "points": 16,
+    "tags": [
+      "dictionaries",
+      "maps"
+    ]
+  },
+  {
+    "lessonId": "py-009",
+    "title": "Strings",
+    "description": "Work with text using string methods and formatting.",
+    "languageId": "python",
+    "contentMarkdown": "## Strings\n\nStrings are text values. Python gives you powerful methods to change, format, and search text safely.\n\n### Explanation\nText is everywhere in software. You can make it uppercase, change words, or build messages from variables.\n\n### Example\n```python\nmessage = \"hello, python\"\nprint(message.upper())\nprint(message.title())\nprint(message.replace(\"python\", \"world\"))\n```\n\n### Real-life use\nText code formats email subjects, cleans user input, or generates messages for chat apps and websites.\n",
+    "starterCode": "message = \"hello, python\"\nprint(message.upper())\nprint(message.title())\nprint(message.replace(\"python\", \"world\"))",
+    "solutionCode": "message = \"hello, python\"\nprint(message.upper())\nprint(message.title())\nprint(message.replace(\"python\", \"world\"))",
+    "order": 8,
+    "durationMinutes": 10,
+    "points": 16,
+    "tags": [
+      "strings",
+      "text"
+    ]
+  },
+  {
+    "lessonId": "py-008",
+    "title": "File Input and Output",
+    "description": "Read from and write to files using Python.",
+    "languageId": "python",
+    "contentMarkdown": "## File I/O\n\nFile input/output lets Python read data from files and save results back to disk. This is how programs keep information between runs.\n\n### Explanation\nUse `open()` with modes like `\"r\"` for reading and `\"w\"` for writing. `with` is the safest pattern because it closes the file automatically.\n\n### Example\n```python\nwith open(\"example.txt\", \"w\") as file:\n    file.write(\"Hello from Python!\")\n\nwith open(\"example.txt\", \"r\") as file:\n    contents = file.read()\nprint(contents)\n```\n\n### Real-life use\nPrograms use file I/O to save logs, read configuration, or export data like reports and user information.\n",
+    "starterCode": "with open(\"example.txt\", \"w\") as file:\n    file.write(\"Hello from Python!\")\n\nwith open(\"example.txt\", \"r\") as file:\n    contents = file.read()\nprint(contents)",
+    "solutionCode": "with open(\"example.txt\", \"w\") as file:\n    file.write(\"Hello from Python!\")\n\nwith open(\"example.txt\", \"r\") as file:\n    contents = file.read()\nprint(contents)",
+    "order": 9,
+    "durationMinutes": 12,
+    "points": 18,
+    "tags": [
+      "file io",
+      "filesystem"
+    ]
+  },
+  {
+    "lessonId": "py-010",
+    "title": "List Comprehensions",
+    "description": "Create lists quickly using comprehension syntax.",
+    "languageId": "python",
+    "contentMarkdown": "## List Comprehensions\n\nList comprehensions build lists using a compact expression. They are a concise alternative to loops for creating transformed or filtered lists.\n\n### Explanation\nYou write a single line that describes how to generate each value from an existing sequence. It is easy to read once you know the pattern.\n\n### Example\n```python\nnumbers = [1, 2, 3, 4, 5]\nsquares = [n * n for n in numbers]\nprint(squares)\n```\n\n### Real-life use\nList comprehensions are useful for creating data summaries, filtering only active users, or building results from incoming records.\n",
+    "starterCode": "numbers = [1, 2, 3, 4, 5]\nsquares = [n * n for n in numbers]\nprint(squares)",
+    "solutionCode": "numbers = [1, 2, 3, 4, 5]\nsquares = [n * n for n in numbers]\nprint(squares)",
+    "order": 10,
+    "durationMinutes": 10,
+    "points": 17,
+    "tags": [
+      "comprehension",
+      "lists"
+    ]
+  },
+  {
+    "lessonId": "py-011",
+    "title": "Exception Handling",
+    "description": "Catch errors with `try`, `except`, and `finally`.",
+    "languageId": "python",
+    "contentMarkdown": "## Exception Handling\n\nException handling lets your program recover from errors instead of crashing. Use `try` to run code and `except` to handle problems.\n\n### Explanation\nCode inside `try` may fail. If an exception occurs, Python jumps to the matching `except` block. `finally` runs whether or not there was an error.\n\n### Example\n```python\ntry:\n    value = int(\"0\")\n    print(10 // value)\nexcept ValueError:\n    print(\"That is not a valid integer.\")\nexcept ZeroDivisionError:\n    print(\"Cannot divide by zero.\")\nfinally:\n    print(\"Done.\")\n```\n\n### Real-life use\nException handling is used when reading files, parsing user input, or calling web services that may fail.\n",
+    "starterCode": "try:\n    value = int(\"0\")\n    print(10 // value)\nexcept ValueError:\n    print(\"That is not a valid integer.\")\nexcept ZeroDivisionError:\n    print(\"Cannot divide by zero.\")\nfinally:\n    print(\"Done.\")",
+    "solutionCode": "try:\n    value = int(\"0\")\n    print(10 // value)\nexcept ValueError:\n    print(\"That is not a valid integer.\")\nexcept ZeroDivisionError:\n    print(\"Cannot divide by zero.\")\nfinally:\n    print(\"Done.\")",
+    "order": 11,
+    "durationMinutes": 11,
+    "points": 18,
+    "tags": [
+      "exceptions",
+      "errors"
+    ]
+  },
+  {
+    "lessonId": "py-012",
+    "title": "Functions with Multiple Arguments",
+    "description": "Build more powerful functions with multiple parameters.",
+    "languageId": "python",
+    "contentMarkdown": "## Functions with Multiple Arguments\n\nFunctions can accept many arguments to work with multiple pieces of data. This makes your programs more flexible and reusable.\n\n### Explanation\nArguments are values you send into a function. Multiple arguments let you work with different data in one function call.\n\n### Example\n```python\ndef add(a, b):\n    return a + b\n\ndef greet(first_name, last_name):\n    return f\"Hello, {first_name} {last_name}!\"\n\nprint(add(5, 7))\nprint(greet(\"John\", \"Doe\"))\n```\n\n### Real-life use\nFunctions like this power calculators, tax estimators, string builders, and any tool that combines multiple values.\n",
+    "starterCode": "def add(a, b):\n    return a + b\n\ndef greet(first_name, last_name):\n    return f\"Hello, {first_name} {last_name}!\"\n\nprint(add(5, 7))\nprint(greet(\"John\", \"Doe\"))",
+    "solutionCode": "def add(a, b):\n    return a + b\n\ndef greet(first_name, last_name):\n    return f\"Hello, {first_name} {last_name}!\"\n\nprint(add(5, 7))\nprint(greet(\"John\", \"Doe\"))",
+    "order": 12,
+    "durationMinutes": 10,
+    "points": 18,
+    "tags": [
+      "functions",
+      "arguments"
+    ]
+  },
+  {
+    "lessonId": "py-013",
+    "title": "Classes and Objects",
+    "description": "Define your own classes and create objects.",
+    "languageId": "python",
+    "contentMarkdown": "## Classes and Objects\n\nClasses let you represent real-world things as code objects with data and behavior. Objects are the instances you create from those classes.\n\n### Explanation\nA class is a blueprint. It defines the properties and methods shared by all objects of that type.\n\n### Example\n```python\nclass Person:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def describe(self):\n        return f\"{self.name} is {self.age} years old.\"\n\nuser = Person(\"Lina\", 29)\nprint(user.describe())\n```\n\n### Real-life use\nClasses model customers, products, orders, and other entities in business applications.\n",
+    "starterCode": "class Person:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def describe(self):\n        return f\"{self.name} is {self.age} years old.\"\n\nuser = Person(\"Lina\", 29)\nprint(user.describe())",
+    "solutionCode": "class Person:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def describe(self):\n        return f\"{self.name} is {self.age} years old.\"\n\nuser = Person(\"Lina\", 29)\nprint(user.describe())",
+    "order": 13,
+    "durationMinutes": 14,
+    "points": 20,
+    "tags": [
+      "classes",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "py-014",
+    "title": "Modules and Imports",
+    "description": "Reuse code by importing modules and packages.",
+    "languageId": "python",
+    "contentMarkdown": "## Modules and Imports\n\nModules bundle related code so you can reuse it across programs. Python includes many built-in modules for math, dates, and more.\n\n### Explanation\nUse `import` to bring a module into your code. You can also import specific functions or classes.\n\n### Example\n```python\nimport math\nprint(math.sqrt(16))\n\nfrom datetime import datetime\nprint(datetime.now().year)\n```\n\n### Real-life use\nModules make it easy to work with dates, handle files, and perform calculations without writing everything yourself.\n",
+    "starterCode": "import math\nprint(math.sqrt(16))\n\nfrom datetime import datetime\nprint(datetime.now().year)",
+    "solutionCode": "import math\nprint(math.sqrt(16))\n\nfrom datetime import datetime\nprint(datetime.now().year)",
+    "order": 14,
+    "durationMinutes": 12,
+    "points": 18,
+    "tags": [
+      "modules",
+      "imports"
+    ]
+  },
+  {
+    "lessonId": "py-015",
+    "title": "Tuples",
+    "description": "Store ordered read-only data with tuples.",
+    "languageId": "python",
+    "contentMarkdown": "## Tuples\n\nTuples are ordered collections like lists, but they are immutable. Once created, their values cannot change.\n\n### Explanation\nUse tuples for data that should stay constant, like fixed configuration values or coordinates.\n\n### Example\n```python\ncolors = (\"red\", \"green\", \"blue\")\nprint(colors[0])\nprint(len(colors))\n```\n\n### Real-life use\nTuples are useful for storing GPS coordinates, fixed dates, or values that should not be modified accidentally.\n",
+    "starterCode": "colors = (\"red\", \"green\", \"blue\")\nprint(colors[0])\nprint(len(colors))",
+    "solutionCode": "colors = (\"red\", \"green\", \"blue\")\nprint(colors[0])\nprint(len(colors))",
+    "order": 15,
+    "durationMinutes": 10,
+    "points": 16,
+    "tags": [
+      "tuples",
+      "collections"
+    ]
+  },
+  {
+    "lessonId": "py-016",
+    "title": "Sets",
+    "description": "Work with unique collections using sets.",
+    "languageId": "python",
+    "contentMarkdown": "## Sets\n\nSets store unique values and are optimized for checking whether an item exists. They do not preserve order.\n\n### Explanation\nSets automatically remove duplicates and are fast for membership tests like `x in my_set`.\n\n### Example\n```python\nfruits = {\"apple\", \"banana\", \"apple\"}\nprint(fruits)\nfruits.add(\"cherry\")\nprint(\"banana\" in fruits)\n```\n\n### Real-life use\nSets are great for removing duplicate emails from a list or checking whether a user is already registered.\n",
+    "starterCode": "fruits = {\"apple\", \"banana\", \"apple\"}\nprint(fruits)\nfruits.add(\"cherry\")\nprint(\"banana\" in fruits)",
+    "solutionCode": "fruits = {\"apple\", \"banana\", \"apple\"}\nprint(fruits)\nfruits.add(\"cherry\")\nprint(\"banana\" in fruits)",
+    "order": 16,
+    "durationMinutes": 10,
+    "points": 16,
+    "tags": [
+      "sets",
+      "collections"
+    ]
+  },
+  {
+    "lessonId": "py-017",
+    "title": "Dictionary Methods",
+    "description": "Use common dictionary methods like `.get()` and `.items()`.",
+    "languageId": "python",
+    "contentMarkdown": "## Dictionary Methods\n\nDictionaries have helpful methods that make safe lookup and iteration easier. Use `.get()` when a key might be missing.\n\n### Explanation\nCommon dictionary methods include `.get()`, `.items()`, `.keys()`, and `.values()`. They help you work with keys and values cleanly.\n\n### Example\n```python\nstudent = {\"name\": \"Ali\", \"age\": 23}\nprint(student.get(\"grade\", \"N/A\"))\nfor key, value in student.items():\n    print(key, value)\n```\n\n### Real-life use\nUse dictionary methods when reading user settings, API responses, or configuration files where some keys may be optional.\n",
+    "starterCode": "student = {\"name\": \"Ali\", \"age\": 23}\nprint(student.get(\"grade\", \"N/A\"))\nfor key, value in student.items():\n    print(key, value)",
+    "solutionCode": "student = {\"name\": \"Ali\", \"age\": 23}\nprint(student.get(\"grade\", \"N/A\"))\nfor key, value in student.items():\n    print(key, value)",
+    "order": 17,
+    "durationMinutes": 11,
+    "points": 17,
+    "tags": [
+      "dictionaries",
+      "methods"
+    ]
+  },
+  {
+    "lessonId": "py-018",
+    "title": "JSON Data",
+    "description": "Read and write JSON data in Python.",
+    "languageId": "python",
+    "contentMarkdown": "## JSON Data\n\nJSON is a standard text format for exchanging structured data. Python can convert dictionaries to JSON and back using the `json` module.\n\n### Explanation\n`json.dumps()` converts Python data to a JSON string. `json.loads()` converts JSON text back into Python objects.\n\n### Example\n```python\nimport json\nuser = {\"name\": \"Mia\", \"age\": 28}\ntext = json.dumps(user)\nprint(text)\nparsed = json.loads(text)\nprint(parsed[\"name\"] )\n```\n\n### Real-life use\nJSON is used by web APIs, mobile apps, and configuration files to send and receive data between systems.\n",
+    "starterCode": "import json\nuser = {\"name\": \"Mia\", \"age\": 28}\ntext = json.dumps(user)\nprint(text)\nparsed = json.loads(text)\nprint(parsed[\"name\"])",
+    "solutionCode": "import json\nuser = {\"name\": \"Mia\", \"age\": 28}\ntext = json.dumps(user)\nprint(text)\nparsed = json.loads(text)\nprint(parsed[\"name\"])",
+    "order": 18,
+    "durationMinutes": 12,
+    "points": 18,
+    "tags": [
+      "json",
+      "data"
+    ]
+  },
+  {
+    "lessonId": "py-019",
+    "title": "Generators",
+    "description": "Create memory-efficient sequences with generators.",
+    "languageId": "python",
+    "contentMarkdown": "## Generators\n\nGenerators produce values one at a time, which saves memory when working with large sequences.\n\n### Explanation\nA function that uses `yield` returns an iterator. Values are generated lazily as you loop through them.\n\n### Example\n```python\ndef squares(n):\n    for i in range(n):\n        yield i * i\n\nfor value in squares(5):\n    print(value)\n```\n\n### Real-life use\nGenerators are useful for reading large log files, streaming data, or processing records without loading everything into memory.\n",
+    "starterCode": "def squares(n):\n    for i in range(n):\n        yield i * i\n\nfor value in squares(5):\n    print(value)",
+    "solutionCode": "def squares(n):\n    for i in range(n):\n        yield i * i\n\nfor value in squares(5):\n    print(value)",
+    "order": 19,
+    "durationMinutes": 12,
+    "points": 18,
+    "tags": [
+      "generators",
+      "iteration"
+    ]
+  },
+  {
+    "lessonId": "py-020",
+    "title": "Context Managers",
+    "description": "Use `with` to manage resources safely.",
+    "languageId": "python",
+    "contentMarkdown": "## Context Managers\n\nThe `with` statement ensures resources like files are opened and closed properly, even when errors happen.\n\n### Explanation\nA context manager wraps setup and cleanup actions. With files, it automatically closes the file at the end of the block.\n\n### Example\n```python\nwith open(\"example.txt\", \"w\") as f:\n    f.write(\"Hello!\")\n\nwith open(\"example.txt\", \"r\") as f:\n    print(f.read())\n```\n\n### Real-life use\nContext managers are used for file handling, database connections, and network sockets to prevent resource leaks.\n",
+    "starterCode": "with open(\"example.txt\", \"w\") as f:\n    f.write(\"Hello!\")\n\nwith open(\"example.txt\", \"r\") as f:\n    print(f.read())",
+    "solutionCode": "with open(\"example.txt\", \"w\") as f:\n    f.write(\"Hello!\")\n\nwith open(\"example.txt\", \"r\") as f:\n    print(f.read())",
+    "order": 20,
+    "durationMinutes": 12,
+    "points": 18,
+    "tags": [
+      "context managers",
+      "resources"
+    ]
+  }
+]

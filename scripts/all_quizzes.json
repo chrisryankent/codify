@@ -1,0 +1,182 @@
+[
+  {
+    "quizId": "py-001-q1",
+    "lessonId": "py-001",
+    "title": "Print Function Quiz",
+    "description": "What does the print() function do?",
+    "options": [
+      {"optionId": "a", "text": "Sends text to the console"},
+      {"optionId": "b", "text": "Prints a physical document"},
+      {"optionId": "c", "text": "Creates a variable"},
+      {"optionId": "d", "text": "Stops the program"}
+    ],
+    "correctOptionId": "a",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "py-002-q1",
+    "lessonId": "py-002",
+    "title": "Variables Quiz",
+    "description": "Which is a valid variable name in Python?",
+    "options": [
+      {"optionId": "a", "text": "123name"},
+      {"optionId": "b", "text": "my-age"},
+      {"optionId": "c", "text": "user_age"},
+      {"optionId": "d", "text": "class"}
+    ],
+    "correctOptionId": "c",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "js-001-q1",
+    "lessonId": "js-001",
+    "title": "JavaScript Console Quiz",
+    "description": "What does console.log() do in JavaScript?",
+    "options": [
+      {"optionId": "a", "text": "Logs in to an account"},
+      {"optionId": "b", "text": "Prints output to the console"},
+      {"optionId": "c", "text": "Creates a log file"},
+      {"optionId": "d", "text": "Displays the logs directory"}
+    ],
+    "correctOptionId": "b",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "js-002-q1",
+    "lessonId": "js-002",
+    "title": "let vs const Quiz",
+    "description": "What's the difference between let and const?",
+    "options": [
+      {"optionId": "a", "text": "They're identical"},
+      {"optionId": "b", "text": "const can be reassigned, let cannot"},
+      {"optionId": "c", "text": "let can be reassigned, const cannot"},
+      {"optionId": "d", "text": "const is faster than let"}
+    ],
+    "correctOptionId": "c",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "java-001-q1",
+    "lessonId": "java-001",
+    "title": "Java Main Method Quiz",
+    "description": "What is the entry point of a Java program?",
+    "options": [
+      {"optionId": "a", "text": "start() method"},
+      {"optionId": "b", "text": "main() method"},
+      {"optionId": "c", "text": "init() method"},
+      {"optionId": "d", "text": "run() method"}
+    ],
+    "correctOptionId": "b",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "java-002-q1",
+    "lessonId": "java-002",
+    "title": "Java Types Quiz",
+    "description": "Which is the correct way to declare a String in Java?",
+    "options": [
+      {"optionId": "a", "text": "string name = \"Alice\";"},
+      {"optionId": "b", "text": "String name = \"Alice\";"},
+      {"optionId": "c", "text": "str name = \"Alice\";"},
+      {"optionId": "d", "text": "char name = \"Alice\";"}
+    ],
+    "correctOptionId": "b",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "go-001-q1",
+    "lessonId": "go-001",
+    "title": "Go Package Main Quiz",
+    "description": "What does the 'package main' declare in Go?",
+    "options": [
+      {"optionId": "a", "text": "The main function of the app"},
+      {"optionId": "b", "text": "This is an executable program"},
+      {"optionId": "c", "text": "The main library"},
+      {"optionId": "d", "text": "Nothing special"}
+    ],
+    "correctOptionId": "b",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "go-002-q1",
+    "lessonId": "go-002",
+    "title": "Go Short Assignment Quiz",
+    "description": "What does := do in Go?",
+    "options": [
+      {"optionId": "a", "text": "Assigns to a pointer"},
+      {"optionId": "b", "text": "Declares and initializes a variable"},
+      {"optionId": "c", "text": "Compares two values"},
+      {"optionId": "d", "text": "Bitwise AND operation"}
+    ],
+    "correctOptionId": "b",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "rust-001-q1",
+    "lessonId": "rust-001",
+    "title": "Rust Main Function Quiz",
+    "description": "What is the entry point in Rust?",
+    "options": [
+      {"optionId": "a", "text": "start()"},
+      {"optionId": "b", "text": "main()"},
+      {"optionId": "c", "text": "init()"},
+      {"optionId": "d", "text": "run()"}
+    ],
+    "correctOptionId": "b",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "rust-002-q1",
+    "lessonId": "rust-002",
+    "title": "Rust println! Quiz",
+    "description": "What does println!() do in Rust?",
+    "options": [
+      {"optionId": "a", "text": "Prints a line to console (with newline)"},
+      {"optionId": "b", "text": "Prints a line to a file"},
+      {"optionId": "c", "text": "Creates a new line"},
+      {"optionId": "d", "text": "Compiles the code"}
+    ],
+    "correctOptionId": "a",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "cpp-001-q1",
+    "lessonId": "cpp-001",
+    "title": "C++ iostream Quiz",
+    "description": "What does #include <iostream> do?",
+    "options": [
+      {"optionId": "a", "text": "Creates a new input stream"},
+      {"optionId": "b", "text": "Includes the input/output stream library"},
+      {"optionId": "c", "text": "Declares the main function"},
+      {"optionId": "d", "text": "Ends the program"}
+    ],
+    "correctOptionId": "b",
+    "points": 10,
+    "difficulty": "easy"
+  },
+  {
+    "quizId": "cpp-002-q1",
+    "lessonId": "cpp-002",
+    "title": "C++ cout Quiz",
+    "description": "What does cout << do in C++?",
+    "options": [
+      {"optionId": "a", "text": "Reads input from console"},
+      {"optionId": "b", "text": "Bitwise left shift"},
+      {"optionId": "c", "text": "Outputs to console"},
+      {"optionId": "d", "text": "Declares a variable"}
+    ],
+    "correctOptionId": "c",
+    "points": 10,
+    "difficulty": "easy"
+  }
+]

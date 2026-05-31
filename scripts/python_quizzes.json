@@ -1,0 +1,422 @@
+[
+  {
+    "quizId": "quiz-py-001-1",
+    "lessonId": "py-001",
+    "question": "Which function prints text to the console in Python?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "print()"
+      },
+      {
+        "optionId": "b",
+        "text": "input()"
+      },
+      {
+        "optionId": "c",
+        "text": "len()"
+      }
+    ],
+    "correctOptionId": "a",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-002-1",
+    "lessonId": "py-002",
+    "question": "What type is the value `True`?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "str"
+      },
+      {
+        "optionId": "b",
+        "text": "bool"
+      },
+      {
+        "optionId": "c",
+        "text": "int"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-003-1",
+    "lessonId": "py-003",
+    "question": "If `score = 82`, which message prints?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "Great job!"
+      },
+      {
+        "optionId": "b",
+        "text": "Nice work!"
+      },
+      {
+        "optionId": "c",
+        "text": "Keep practicing!"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-004-1",
+    "lessonId": "py-004",
+    "question": "Which loop is best when you know the number of items?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "for loop"
+      },
+      {
+        "optionId": "b",
+        "text": "while loop"
+      },
+      {
+        "optionId": "c",
+        "text": "if statement"
+      }
+    ],
+    "correctOptionId": "a",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-005-1",
+    "lessonId": "py-005",
+    "question": "What keyword starts a function definition?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "def"
+      },
+      {
+        "optionId": "b",
+        "text": "func"
+      },
+      {
+        "optionId": "c",
+        "text": "function"
+      }
+    ],
+    "correctOptionId": "a",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-006-1",
+    "lessonId": "py-006",
+    "question": "How do you add an item to the end of a list?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "list.add(item)"
+      },
+      {
+        "optionId": "b",
+        "text": "list.append(item)"
+      },
+      {
+        "optionId": "c",
+        "text": "list.insert(item)"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-007-1",
+    "lessonId": "py-007",
+    "question": "Which syntax reads a dictionary value by key?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "dict.get(\"age\")"
+      },
+      {
+        "optionId": "b",
+        "text": "dict[\"age\"]"
+      },
+      {
+        "optionId": "c",
+        "text": "dict.age"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-008-1",
+    "lessonId": "py-008",
+    "question": "What mode opens a file for writing and creates it if needed?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "r"
+      },
+      {
+        "optionId": "b",
+        "text": "w"
+      },
+      {
+        "optionId": "c",
+        "text": "a"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-009-1",
+    "lessonId": "py-009",
+    "question": "Which string method converts text to uppercase?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "lower()"
+      },
+      {
+        "optionId": "b",
+        "text": "upper()"
+      },
+      {
+        "optionId": "c",
+        "text": "capitalize()"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-010-1",
+    "lessonId": "py-010",
+    "question": "What does `[n * n for n in [1,2,3]]` produce?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "[1, 2, 3]"
+      },
+      {
+        "optionId": "b",
+        "text": "[1, 4, 9]"
+      },
+      {
+        "optionId": "c",
+        "text": "[2, 4, 6]"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-011-1",
+    "lessonId": "py-011",
+    "question": "Which block catches exceptions in Python?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "try"
+      },
+      {
+        "optionId": "b",
+        "text": "except"
+      },
+      {
+        "optionId": "c",
+        "text": "finally"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-012-1",
+    "lessonId": "py-012",
+    "question": "What does `return` do inside a function?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "Prints text"
+      },
+      {
+        "optionId": "b",
+        "text": "Stops the function and returns a value"
+      },
+      {
+        "optionId": "c",
+        "text": "Starts a loop"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-013-1",
+    "lessonId": "py-013",
+    "question": "What keyword defines a class in Python?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "class"
+      },
+      {
+        "optionId": "b",
+        "text": "struct"
+      },
+      {
+        "optionId": "c",
+        "text": "object"
+      }
+    ],
+    "correctOptionId": "a",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-014-1",
+    "lessonId": "py-014",
+    "question": "How do you import the math module?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "import math"
+      },
+      {
+        "optionId": "b",
+        "text": "from math import *"
+      },
+      {
+        "optionId": "c",
+        "text": "#include <math>"
+      }
+    ],
+    "correctOptionId": "a",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-015-1",
+    "lessonId": "py-015",
+    "question": "Which collection type is immutable?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "list"
+      },
+      {
+        "optionId": "b",
+        "text": "tuple"
+      },
+      {
+        "optionId": "c",
+        "text": "set"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-016-1",
+    "lessonId": "py-016",
+    "question": "What happens to duplicate values in a set?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "They stay duplicated"
+      },
+      {
+        "optionId": "b",
+        "text": "They are removed"
+      },
+      {
+        "optionId": "c",
+        "text": "An error occurs"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-017-1",
+    "lessonId": "py-017",
+    "question": "Which method returns a default value if a key is missing?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "get()"
+      },
+      {
+        "optionId": "b",
+        "text": "pop()"
+      },
+      {
+        "optionId": "c",
+        "text": "keys()"
+      }
+    ],
+    "correctOptionId": "a",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-018-1",
+    "lessonId": "py-018",
+    "question": "Which module converts Python objects to JSON?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "json"
+      },
+      {
+        "optionId": "b",
+        "text": "random"
+      },
+      {
+        "optionId": "c",
+        "text": "sys"
+      }
+    ],
+    "correctOptionId": "a",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-019-1",
+    "lessonId": "py-019",
+    "question": "What keyword yields values from a generator?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "return"
+      },
+      {
+        "optionId": "b",
+        "text": "yield"
+      },
+      {
+        "optionId": "c",
+        "text": "generate"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  },
+  {
+    "quizId": "quiz-py-020-1",
+    "lessonId": "py-020",
+    "question": "Which syntax safely opens a file?",
+    "options": [
+      {
+        "optionId": "a",
+        "text": "open(\"file\", \"w\")"
+      },
+      {
+        "optionId": "b",
+        "text": "with open(\"file\", \"w\") as f:"
+      },
+      {
+        "optionId": "c",
+        "text": "file = open(\"file\", \"w\")"
+      }
+    ],
+    "correctOptionId": "b",
+    "points": 5
+  }
+]

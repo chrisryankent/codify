@@ -1,0 +1,548 @@
+[
+  {
+    "lessonId": "js-001",
+    "title": "Hello, JavaScript!",
+    "description": "Write your first JavaScript program and learn the basic structure.",
+    "languageId": "js",
+    "contentMarkdown": "## Welcome to JavaScript \ud83d\ude80\n\nJavaScript is the language of the web and runs in browsers, servers, and many tools.\n\n### Explanation\nThe `console.log()` function sends text to the console so you can check your program's output.\n\n### Example\n``` javascript\nconsole.log(\"Hello, JavaScript!\");\n```\n\n### Real-life use\nJavaScript is used for interactive websites, web apps, and server-side code. It's the language behind user interfaces, dynamic pages, and many web services.",
+    "starterCode": "console.log(\"Hello, JavaScript!\");",
+    "solutionCode": "console.log(\"Hello, JavaScript!\");",
+    "order": 1,
+    "durationMinutes": 8,
+    "points": 12,
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "js-002",
+    "title": "Variables and Data Types in JavaScript",
+    "description": "Learn how JavaScript stores values with typed variables.",
+    "languageId": "js",
+    "contentMarkdown": "## Variables and Data Types\n\nJavaScript stores values in variables so you can use them later in your program. Use `let` when a value can change and `const` when it stays the same.\n\n### Example\n``` javascript\nlet name = \"Alice\";\nconst age = 25;\nlet isActive = true;\nconsole.log(name, age, isActive);\n```\n\n### Real-life use\nVariables hold user answers, form input, calculations, and state in web apps so code can react to changes in data.",
+    "starterCode": "let name = \"Alice\";\nconst age = 25;\nlet isActive = true;\nconsole.log(name, age, isActive);",
+    "solutionCode": "let name = \"Alice\";\nconst age = 25;\nlet isActive = true;\nconsole.log(name, age, isActive);",
+    "order": 2,
+    "durationMinutes": 10,
+    "points": 14,
+    "tags": [
+      "variables",
+      "types"
+    ]
+  },
+  {
+    "lessonId": "js-003",
+    "title": "Operators and Expressions",
+    "description": "Explore arithmetic, comparison, and logical operators in JavaScript.",
+    "languageId": "js",
+    "contentMarkdown": "## Operators and Expressions\n\nJavaScript provides a rich set of operators to perform calculations, compare values, and build logic.\n\n### Types of Operators\n- **Arithmetic**: `+`, `-`, `*`, `/`, `%`\n- **Comparison**: `==`, `!=`, `<`, `>`, `<=`, `>=`\n- **Logical**: &&, ||, !\n- **Assignment**: `=`, `+=`, `-=`, `*=`, `/=`\n\n### Example\n``` javascript\nlet a = 10, b = 3;\nconsole.log(\"Sum: \" + (a + b));\nconsole.log(\"Remainder: \" + (a % b));\nconsole.log(\"Is a > b? \" + (a > b));\nconsole.log(\"Both positive? \" + (a > 0 && b > 0));\n```\n\n### Real-life use\nOperators are used in every program \u2014 from calculating totals in a shopping cart to validating login conditions.",
+    "starterCode": "let a = 10, b = 3;\nconsole.log(\"Sum: \" + (a + b));\nconsole.log(\"Remainder: \" + (a % b));\nconsole.log(\"Is a > b? \" + (a > b));\nconsole.log(\"Both positive? \" + (a > 0 && b > 0));",
+    "solutionCode": "let a = 10, b = 3;\nconsole.log(\"Sum: \" + (a + b));\nconsole.log(\"Remainder: \" + (a % b));\nconsole.log(\"Is a > b? \" + (a > b));\nconsole.log(\"Both positive? \" + (a > 0 && b > 0));",
+    "order": 3,
+    "durationMinutes": 10,
+    "points": 14,
+    "tags": [
+      "operators",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "js-004",
+    "title": "String Methods",
+    "description": "Manipulate text using JavaScript's built-in string methods.",
+    "languageId": "js",
+    "contentMarkdown": "## String Methods\n\nStrings in JavaScript are objects with many built-in methods for manipulation and inspection.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` javascript\nlet sentence = \"  Hello, JavaScript World!  \";\nconsole.log(sentence.trim());\nconsole.log(sentence.trim().toUpperCase());\nconsole.log(sentence.trim().replace(\"JavaScript\", \"Amazing\"));\nconsole.log(sentence.trim().length);\nconsole.log(sentence.trim().substring(7, 17));\n```\n\n### Real-life use\nString methods are used to clean user input, format messages, parse CSV data, and validate fields like email addresses.",
+    "starterCode": "let sentence = \"  Hello, JavaScript World!  \";\nconsole.log(sentence.trim());\nconsole.log(sentence.trim().toUpperCase());\nconsole.log(sentence.trim().replace(\"JavaScript\", \"Amazing\"));\nconsole.log(sentence.trim().length);\nconsole.log(sentence.trim().substring(7, 17));",
+    "solutionCode": "let sentence = \"  Hello, JavaScript World!  \";\nconsole.log(sentence.trim());\nconsole.log(sentence.trim().toUpperCase());\nconsole.log(sentence.trim().replace(\"JavaScript\", \"Amazing\"));\nconsole.log(sentence.trim().length);\nconsole.log(sentence.trim().substring(7, 17));",
+    "order": 4,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "strings",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "js-005",
+    "title": "Conditional Statements: if / else",
+    "description": "Control your program's flow using if, else if, and else blocks.",
+    "languageId": "js",
+    "contentMarkdown": "## Conditional Statements\n\nConditionals let your program make decisions based on values or expressions.\n\n### Syntax\n``` javascript\nif condition {\n    // ...\n}\n```\n\n### Example\n``` javascript\nlet score = 72;\nif (score >= 90) {\n  console.log(\"Grade: A\");\n} else if (score >= 75) {\n  console.log(\"Grade: B\");\n} else if (score >= 60) {\n  console.log(\"Grade: C\");\n} else {\n  console.log(\"Grade: F\");\n}\n```\n\n### Real-life use\nConditionals are used in login checks, access control, pricing tiers, and any decision-making logic in applications.",
+    "starterCode": "let score = 72;\nif (score >= 90) {\n  console.log(\"Grade: A\");\n} else if (score >= 75) {\n  console.log(\"Grade: B\");\n} else if (score >= 60) {\n  console.log(\"Grade: C\");\n} else {\n  console.log(\"Grade: F\");\n}",
+    "solutionCode": "let score = 72;\nif (score >= 90) {\n  console.log(\"Grade: A\");\n} else if (score >= 75) {\n  console.log(\"Grade: B\");\n} else if (score >= 60) {\n  console.log(\"Grade: C\");\n} else {\n  console.log(\"Grade: F\");\n}",
+    "order": 5,
+    "durationMinutes": 12,
+    "points": 14,
+    "tags": [
+      "conditionals",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "js-006",
+    "title": "Switch Statements",
+    "description": "Use switch to handle multiple fixed conditions cleanly.",
+    "languageId": "js",
+    "contentMarkdown": "## Switch Statements\n\nA `switch` statement is a cleaner alternative to long `if/else if` chains when checking a single variable against multiple exact values.\n\n### Syntax\n``` javascript\nswitch variable {\n    case value: \n        // ...\n    default:\n        // ...\n}\n```\n\n### Example\n``` javascript\nlet day = \"Monday\";\nswitch (day) {\n  case \"Monday\":\n  case \"Tuesday\":\n  case \"Wednesday\":\n  case \"Thursday\":\n  case \"Friday\":\n    console.log(\"Weekday\");\n    break;\n  case \"Saturday\":\n  case \"Sunday\":\n    console.log(\"Weekend\");\n    break;\n  default:\n    console.log(\"Unknown day\");\n}\n```\n\n### Real-life use\nSwitch is great for mapping commands, statuses, or menu choices to actions \u2014 e.g., routing HTTP methods (GET, POST, PUT, DELETE).",
+    "starterCode": "let day = \"Monday\";\nswitch (day) {\n  case \"Monday\":\n  case \"Tuesday\":\n  case \"Wednesday\":\n  case \"Thursday\":\n  case \"Friday\":\n    console.log(\"Weekday\");\n    break;\n  case \"Saturday\":\n  case \"Sunday\":\n    console.log(\"Weekend\");\n    break;\n  default:\n    console.log(\"Unknown day\");\n}",
+    "solutionCode": "let day = \"Monday\";\nswitch (day) {\n  case \"Monday\":\n  case \"Tuesday\":\n  case \"Wednesday\":\n  case \"Thursday\":\n  case \"Friday\":\n    console.log(\"Weekday\");\n    break;\n  case \"Saturday\":\n  case \"Sunday\":\n    console.log(\"Weekend\");\n    break;\n  default:\n    console.log(\"Unknown day\");\n}",
+    "order": 6,
+    "durationMinutes": 10,
+    "points": 13,
+    "tags": [
+      "conditionals",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "js-007",
+    "title": "for Loops",
+    "description": "Repeat actions a set number of times using the for loop.",
+    "languageId": "js",
+    "contentMarkdown": "## for Loops\n\nA `for` loop repeats a block of code a known number of times. It consists of an initializer, a condition, and an update expression.\n\n### Syntax\n``` javascript\nfor (initialization; condition; update) {\n    // ...\n}\n```\n\n### Example\n``` javascript\nfor (let i = 1; i <= 10; i++) {\n  console.log(\"5 x \" + i + \" = \" + (5 * i));\n}\n```\n\n### Enhanced for (for-each)\nA for-each loop iterates over each item in a collection.\n\n### Real-life use\nLoops are essential for iterating over lists of users, processing batches of transactions, and generating repeated UI elements.",
+    "starterCode": "for (let i = 1; i <= 10; i++) {\n  console.log(\"5 x \" + i + \" = \" + (5 * i));\n}",
+    "solutionCode": "for (let i = 1; i <= 10; i++) {\n  console.log(\"5 x \" + i + \" = \" + (5 * i));\n}",
+    "order": 7,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "loops",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "js-008",
+    "title": "while and do-while Loops",
+    "description": "Use while loops when the number of iterations is unknown.",
+    "languageId": "js",
+    "contentMarkdown": "## while and do-while Loops\n\nUse `while` when you don't know in advance how many times to loop \u2014 only when to stop.\n\n### while Loop\n``` javascript\nwhile condition {\n    // ...\n}\n```\n\n### do-while Loop\nA do-while loop runs once before checking the condition.\n``` javascript\ndo {\n    // ...\n} while (condition);\n```\n\n### Example\n``` javascript\nlet count = 1;\nwhile (count <= 5) {\n  console.log(\"Count: \" + count);\n  count++;\n}\n\nlet num = 1;\ndo {\n  console.log(\"do-while: \" + num);\n  num++;\n} while (num <= 3);\n```\n\n### Real-life use\nwhile loops are used when waiting for user input, polling a service, or reading lines from a file until the end.",
+    "starterCode": "let count = 1;\nwhile (count <= 5) {\n  console.log(\"Count: \" + count);\n  count++;\n}\n\nlet num = 1;\ndo {\n  console.log(\"do-while: \" + num);\n  num++;\n} while (num <= 3);",
+    "solutionCode": "let count = 1;\nwhile (count <= 5) {\n  console.log(\"Count: \" + count);\n  count++;\n}\n\nlet num = 1;\ndo {\n  console.log(\"do-while: \" + num);\n  num++;\n} while (num <= 3);",
+    "order": 8,
+    "durationMinutes": 12,
+    "points": 14,
+    "tags": [
+      "loops",
+      "control-flow"
+    ]
+  },
+  {
+    "lessonId": "js-009",
+    "title": "Arrays",
+    "description": "Store and access multiple values in a fixed-size array.",
+    "languageId": "js",
+    "contentMarkdown": "## Arrays\n\nAn array holds multiple values of any type. Array indices start at 0.\n\n### Declaration\n``` javascript\nType name[size];\n```\n\n### Example\n``` javascript\nlet scores = [88, 92, 75, 63, 97];\nlet sum = 0;\nfor (let score of scores) {\n  sum += score;\n}\nlet average = sum / scores.length;\nconsole.log(\"Total: \" + sum);\nconsole.log(\"Average: \" + average);\nconsole.log(\"First score: \" + scores[0]);\n```\n\n### Real-life use\nArrays are used to store fixed sets of data like days of the week, pixel values in an image, or a batch of sensor readings.",
+    "starterCode": "let scores = [88, 92, 75, 63, 97];\nlet sum = 0;\nfor (let score of scores) {\n  sum += score;\n}\nlet average = sum / scores.length;\nconsole.log(\"Total: \" + sum);\nconsole.log(\"Average: \" + average);\nconsole.log(\"First score: \" + scores[0]);",
+    "solutionCode": "let scores = [88, 92, 75, 63, 97];\nlet sum = 0;\nfor (let score of scores) {\n  sum += score;\n}\nlet average = sum / scores.length;\nconsole.log(\"Total: \" + sum);\nconsole.log(\"Average: \" + average);\nconsole.log(\"First score: \" + scores[0]);",
+    "order": 9,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "arrays",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "js-010",
+    "title": "Dynamic Arrays / Vectors",
+    "description": "Use dynamic arrays for resizable collections.",
+    "languageId": "js",
+    "contentMarkdown": "## Dynamic Arrays\n\nArrays in JavaScript are dynamic and can grow or shrink. They have many built-in methods.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` javascript\nlet fruits = [];\nfruits.push(\"Apple\");\nfruits.push(\"Banana\");\nfruits.push(\"Cherry\");\nfruits.splice(fruits.indexOf(\"Banana\"), 1);\nconsole.log(fruits);\nconsole.log(\"Size: \" + fruits.length);\nfruits.forEach(fruit => console.log(fruit));\n```\n\n### Real-life use\nArrays are ideal for shopping carts, todo lists, search results, or any collection where items are added or removed at runtime.",
+    "starterCode": "let fruits = [];\nfruits.push(\"Apple\");\nfruits.push(\"Banana\");\nfruits.push(\"Cherry\");\nfruits.splice(fruits.indexOf(\"Banana\"), 1);\nconsole.log(fruits);\nconsole.log(\"Size: \" + fruits.length);\nfruits.forEach(fruit => console.log(fruit));",
+    "solutionCode": "let fruits = [];\nfruits.push(\"Apple\");\nfruits.push(\"Banana\");\nfruits.push(\"Cherry\");\nfruits.splice(fruits.indexOf(\"Banana\"), 1);\nconsole.log(fruits);\nconsole.log(\"Size: \" + fruits.length);\nfruits.forEach(fruit => console.log(fruit));",
+    "order": 10,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "js-011",
+    "title": "Functions",
+    "description": "Define and call reusable blocks of code using functions.",
+    "languageId": "js",
+    "contentMarkdown": "## Functions\n\nFunctions are reusable blocks of code that perform a specific task. They help avoid repetition and make code easier to maintain.\n\n### Syntax\n``` javascript\nreturnType functionName(parameters) {\n    // ...\n}\n```\n\n### Example\n``` javascript\nfunction add(a, b) {\n  return a + b;\n}\n\nfunction greet(name) {\n  return \"Hello, \" + name + \"!\";\n}\n\nconsole.log(add(5, 3));\nconsole.log(greet(\"Alice\"));\n```\n\n### Real-life use\nFunctions are used everywhere \u2014 calculating tax, formatting dates, validating email addresses \u2014 any task that may need to run more than once.",
+    "starterCode": "function add(a, b) {\n  return a + b;\n}\n\nfunction greet(name) {\n  return \"Hello, \" + name + \"!\";\n}\n\nconsole.log(add(5, 3));\nconsole.log(greet(\"Alice\"));",
+    "solutionCode": "function add(a, b) {\n  return a + b;\n}\n\nfunction greet(name) {\n  return \"Hello, \" + name + \"!\";\n}\n\nconsole.log(add(5, 3));\nconsole.log(greet(\"Alice\"));",
+    "order": 11,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "functions",
+      "basics"
+    ]
+  },
+  {
+    "lessonId": "js-012",
+    "title": "Function Overloading",
+    "description": "Define multiple functions with the same name but different parameters.",
+    "languageId": "js",
+    "contentMarkdown": "## Function Overloading\n\nJavaScript doesn't have traditional function overloading, but you can use default parameters and rest parameters for similar effects.\n\n### Rules\nDefine rules that specify how the function or class should behave.\n\n### Example\n``` javascript\nfunction multiply(a, b, c = 1) {\n  return a * b * c;\n}\n\nconsole.log(multiply(3, 4));\nconsole.log(multiply(2.5, 3.0));\nconsole.log(multiply(2, 3, 4));\n```\n\n### Real-life use\nFunction overloading with default parameters is used in utility functions that need to handle different numbers of arguments.",
+    "starterCode": "function multiply(a, b, c = 1) {\n  return a * b * c;\n}\n\nconsole.log(multiply(3, 4));\nconsole.log(multiply(2.5, 3.0));\nconsole.log(multiply(2, 3, 4));",
+    "solutionCode": "function multiply(a, b, c = 1) {\n  return a * b * c;\n}\n\nconsole.log(multiply(3, 4));\nconsole.log(multiply(2.5, 3.0));\nconsole.log(multiply(2, 3, 4));",
+    "order": 12,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "functions",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "js-013",
+    "title": "Classes and Objects",
+    "description": "Model real-world entities using classes and instantiate them as objects.",
+    "languageId": "js",
+    "contentMarkdown": "## Classes and Objects\n\nA class is a blueprint; an object is an instance of that blueprint. Classes bundle data and behavior together.\n\n### Example\n``` javascript\nclass Car {\n  constructor(brand, year) {\n    this.brand = brand;\n    this.year = year;\n  }\n\n  describe() {\n    console.log(this.brand + \" (\" + this.year + \")\");\n  }\n}\n\nlet car1 = new Car(\"Toyota\", 2022);\nlet car2 = new Car(\"Tesla\", 2024);\ncar1.describe();\ncar2.describe();\n```\n\n### Real-life use\nClasses model anything: User, Product, Order, Invoice \u2014 the foundation of every JavaScript application.",
+    "starterCode": "class Car {\n  constructor(brand, year) {\n    this.brand = brand;\n    this.year = year;\n  }\n\n  describe() {\n    console.log(this.brand + \" (\" + this.year + \")\");\n  }\n}\n\nlet car1 = new Car(\"Toyota\", 2022);\nlet car2 = new Car(\"Tesla\", 2024);\ncar1.describe();\ncar2.describe();",
+    "solutionCode": "class Car {\n  constructor(brand, year) {\n    this.brand = brand;\n    this.year = year;\n  }\n\n  describe() {\n    console.log(this.brand + \" (\" + this.year + \")\");\n  }\n}\n\nlet car1 = new Car(\"Toyota\", 2022);\nlet car2 = new Car(\"Tesla\", 2024);\ncar1.describe();\ncar2.describe();",
+    "order": 13,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "oop",
+      "classes"
+    ]
+  },
+  {
+    "lessonId": "js-014",
+    "title": "Constructors",
+    "description": "Initialize objects cleanly using constructors.",
+    "languageId": "js",
+    "contentMarkdown": "## Constructors\n\nA constructor is a special method that runs when an object is created. It initializes the object's properties.\n\n### Rules\nDefine rules that specify how the function or class should behave.\n\n### Example\n``` javascript\nclass Person {\n  constructor(name, age) {\n    this.name = name;\n    this.age = age;\n  }\n\n  introduce() {\n    console.log(\"Hi, I'm \" + this.name + \" and I'm \" + this.age + \" years old.\");\n  }\n}\n\nlet p1 = new Person(\"Alice\", 30);\nlet p2 = new Person(\"Bob\", 25);\np1.introduce();\np2.introduce();\n```\n\n### Real-life use\nConstructors ensure objects are always created in a valid state, preventing missing or null properties.",
+    "starterCode": "class Person {\n  constructor(name, age) {\n    this.name = name;\n    this.age = age;\n  }\n\n  introduce() {\n    console.log(\"Hi, I'm \" + this.name + \" and I'm \" + this.age + \" years old.\");\n  }\n}\n\nlet p1 = new Person(\"Alice\", 30);\nlet p2 = new Person(\"Bob\", 25);\np1.introduce();\np2.introduce();",
+    "solutionCode": "class Person {\n  constructor(name, age) {\n    this.name = name;\n    this.age = age;\n  }\n\n  introduce() {\n    console.log(\"Hi, I'm \" + this.name + \" and I'm \" + this.age + \" years old.\");\n  }\n}\n\nlet p1 = new Person(\"Alice\", 30);\nlet p2 = new Person(\"Bob\", 25);\np1.introduce();\np2.introduce();",
+    "order": 14,
+    "durationMinutes": 14,
+    "points": 16,
+    "tags": [
+      "oop",
+      "constructors"
+    ]
+  },
+  {
+    "lessonId": "js-015",
+    "title": "Encapsulation",
+    "description": "Protect class fields using private access and public methods.",
+    "languageId": "js",
+    "contentMarkdown": "## Encapsulation\n\nEncapsulation hides an object's internal state and only exposes it through controlled methods.\n\n### Example\n``` javascript\nclass BankAccount {\n  #balance;\n\n  constructor(initialBalance) {\n    this.#balance = initialBalance;\n  }\n\n  getBalance() {\n    return this.#balance;\n  }\n\n  deposit(amount) {\n    if (amount > 0) this.#balance += amount;\n  }\n\n  withdraw(amount) {\n    if (amount > 0 && amount <= this.#balance) this.#balance -= amount;\n  }\n}\n\nlet account = new BankAccount(1000);\naccount.deposit(500);\naccount.withdraw(200);\nconsole.log(\"Balance: \" + account.getBalance());\n```\n\n### Real-life use\nEncapsulation is the backbone of secure application design \u2014 it prevents invalid data from corrupting object state.",
+    "starterCode": "class BankAccount {\n  #balance;\n\n  constructor(initialBalance) {\n    this.#balance = initialBalance;\n  }\n\n  getBalance() {\n    return this.#balance;\n  }\n\n  deposit(amount) {\n    if (amount > 0) this.#balance += amount;\n  }\n\n  withdraw(amount) {\n    if (amount > 0 && amount <= this.#balance) this.#balance -= amount;\n  }\n}\n\nlet account = new BankAccount(1000);\naccount.deposit(500);\naccount.withdraw(200);\nconsole.log(\"Balance: \" + account.getBalance());",
+    "solutionCode": "class BankAccount {\n  #balance;\n\n  constructor(initialBalance) {\n    this.#balance = initialBalance;\n  }\n\n  getBalance() {\n    return this.#balance;\n  }\n\n  deposit(amount) {\n    if (amount > 0) this.#balance += amount;\n  }\n\n  withdraw(amount) {\n    if (amount > 0 && amount <= this.#balance) this.#balance -= amount;\n  }\n}\n\nlet account = new BankAccount(1000);\naccount.deposit(500);\naccount.withdraw(200);\nconsole.log(\"Balance: \" + account.getBalance());",
+    "order": 15,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "oop",
+      "encapsulation"
+    ]
+  },
+  {
+    "lessonId": "js-016",
+    "title": "Inheritance",
+    "description": "Reuse and extend class behavior using inheritance.",
+    "languageId": "js",
+    "contentMarkdown": "## Inheritance\n\nInheritance lets a class acquire properties and methods of another class using the `extends` keyword.\n\n### Example\n``` javascript\nclass Animal {\n  constructor(name) {\n    this.name = name;\n  }\n\n  sound() {\n    console.log(this.name + \" makes a sound.\");\n  }\n}\n\nclass Dog extends Animal {\n  sound() {\n    console.log(this.name + \" barks!\");\n  }\n}\n\nclass Cat extends Animal {\n  sound() {\n    console.log(this.name + \" meows!\");\n  }\n}\n\nlet dog = new Dog(\"Rex\");\nlet cat = new Cat(\"Whiskers\");\ndog.sound();\ncat.sound();\n```\n\n### Real-life use\nInheritance models hierarchies: Employee \u2192 Manager, Vehicle \u2192 Car \u2192 ElectricCar.",
+    "starterCode": "class Animal {\n  constructor(name) {\n    this.name = name;\n  }\n\n  sound() {\n    console.log(this.name + \" makes a sound.\");\n  }\n}\n\nclass Dog extends Animal {\n  sound() {\n    console.log(this.name + \" barks!\");\n  }\n}\n\nclass Cat extends Animal {\n  sound() {\n    console.log(this.name + \" meows!\");\n  }\n}\n\nlet dog = new Dog(\"Rex\");\nlet cat = new Cat(\"Whiskers\");\ndog.sound();\ncat.sound();",
+    "solutionCode": "class Animal {\n  constructor(name) {\n    this.name = name;\n  }\n\n  sound() {\n    console.log(this.name + \" makes a sound.\");\n  }\n}\n\nclass Dog extends Animal {\n  sound() {\n    console.log(this.name + \" barks!\");\n  }\n}\n\nclass Cat extends Animal {\n  sound() {\n    console.log(this.name + \" meows!\");\n  }\n}\n\nlet dog = new Dog(\"Rex\");\nlet cat = new Cat(\"Whiskers\");\ndog.sound();\ncat.sound();",
+    "order": 16,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "inheritance"
+    ]
+  },
+  {
+    "lessonId": "js-017",
+    "title": "Polymorphism",
+    "description": "Use inheritance and method overriding for flexible behavior.",
+    "languageId": "js",
+    "contentMarkdown": "## Polymorphism\n\nPolymorphism means 'many forms'. In JavaScript, a parent reference can point to a child object.\n\n### Example\n``` javascript\nclass Shape {\n  draw() {\n    console.log(\"Drawing a shape\");\n  }\n}\n\nclass Circle extends Shape {\n  draw() {\n    console.log(\"Drawing a circle\");\n  }\n}\n\nclass Rectangle extends Shape {\n  draw() {\n    console.log(\"Drawing a rectangle\");\n  }\n}\n\nlet shapes = [new Circle(), new Rectangle(), new Circle()];\nshapes.forEach(s => s.draw());\n```\n\n### Real-life use\nPolymorphism powers plugin systems, UI rendering engines, and payment processors that accept multiple payment types through a shared interface.",
+    "starterCode": "class Shape {\n  draw() {\n    console.log(\"Drawing a shape\");\n  }\n}\n\nclass Circle extends Shape {\n  draw() {\n    console.log(\"Drawing a circle\");\n  }\n}\n\nclass Rectangle extends Shape {\n  draw() {\n    console.log(\"Drawing a rectangle\");\n  }\n}\n\nlet shapes = [new Circle(), new Rectangle(), new Circle()];\nshapes.forEach(s => s.draw());",
+    "solutionCode": "class Shape {\n  draw() {\n    console.log(\"Drawing a shape\");\n  }\n}\n\nclass Circle extends Shape {\n  draw() {\n    console.log(\"Drawing a circle\");\n  }\n}\n\nclass Rectangle extends Shape {\n  draw() {\n    console.log(\"Drawing a rectangle\");\n  }\n}\n\nlet shapes = [new Circle(), new Rectangle(), new Circle()];\nshapes.forEach(s => s.draw());",
+    "order": 17,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "polymorphism"
+    ]
+  },
+  {
+    "lessonId": "js-018",
+    "title": "Abstract Classes / Interfaces",
+    "description": "Define incomplete blueprints that subclasses must complete.",
+    "languageId": "js",
+    "contentMarkdown": "## Abstract Classes / Interfaces\n\nJavaScript doesn't have abstract classes, but you can simulate them with base classes that throw errors.\n\n### Example\n``` javascript\nclass Vehicle {\n  constructor(brand) {\n    this.brand = brand;\n    if (this.constructor === Vehicle) {\n      throw new Error(\"Cannot instantiate abstract class\");\n    }\n  }\n\n  fuelType() {\n    throw new Error(\"Must implement fuelType method\");\n  }\n\n  describe() {\n    console.log(\"Vehicle brand: \" + this.brand);\n  }\n}\n\nclass ElectricCar extends Vehicle {\n  fuelType() {\n    console.log(this.brand + \" runs on electricity.\");\n  }\n}\n\nlet car = new ElectricCar(\"Tesla\");\ncar.describe();\ncar.fuelType();\n```\n\n### Real-life use\nAbstract classes define contracts in frameworks \u2014 e.g., a base Component class that forces all UI components to implement render().",
+    "starterCode": "class Vehicle {\n  constructor(brand) {\n    this.brand = brand;\n    if (this.constructor === Vehicle) {\n      throw new Error(\"Cannot instantiate abstract class\");\n    }\n  }\n\n  fuelType() {\n    throw new Error(\"Must implement fuelType method\");\n  }\n\n  describe() {\n    console.log(\"Vehicle brand: \" + this.brand);\n  }\n}\n\nclass ElectricCar extends Vehicle {\n  fuelType() {\n    console.log(this.brand + \" runs on electricity.\");\n  }\n}\n\nlet car = new ElectricCar(\"Tesla\");\ncar.describe();\ncar.fuelType();",
+    "solutionCode": "class Vehicle {\n  constructor(brand) {\n    this.brand = brand;\n    if (this.constructor === Vehicle) {\n      throw new Error(\"Cannot instantiate abstract class\");\n    }\n  }\n\n  fuelType() {\n    throw new Error(\"Must implement fuelType method\");\n  }\n\n  describe() {\n    console.log(\"Vehicle brand: \" + this.brand);\n  }\n}\n\nclass ElectricCar extends Vehicle {\n  fuelType() {\n    console.log(this.brand + \" runs on electricity.\");\n  }\n}\n\nlet car = new ElectricCar(\"Tesla\");\ncar.describe();\ncar.fuelType();",
+    "order": 18,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "abstraction"
+    ]
+  },
+  {
+    "lessonId": "js-019",
+    "title": "Error Handling",
+    "description": "Handle runtime errors gracefully.",
+    "languageId": "js",
+    "contentMarkdown": "## Error Handling\n\nJavaScript uses `try`, `catch`, and `finally` to handle runtime errors without crashing the program.\n\n### Example\n``` javascript\ntry {\n  let result = 10 / 0;\n  console.log(result);\n} catch (e) {\n  console.log(\"Error: \" + e.message);\n} finally {\n  console.log(\"This always runs.\");\n}\n\ntry {\n  let s = null;\n  console.log(s.length);\n} catch (e) {\n  console.log(\"Null reference caught!\");\n}\n```\n\n### Real-life use\nException handling is critical in file I/O, network requests, database operations, and user input parsing.",
+    "starterCode": "try {\n  let result = 10 / 0;\n  console.log(result);\n} catch (e) {\n  console.log(\"Error: \" + e.message);\n} finally {\n  console.log(\"This always runs.\");\n}\n\ntry {\n  let s = null;\n  console.log(s.length);\n} catch (e) {\n  console.log(\"Null reference caught!\");\n}",
+    "solutionCode": "try {\n  let result = 10 / 0;\n  console.log(result);\n} catch (e) {\n  console.log(\"Error: \" + e.message);\n} finally {\n  console.log(\"This always runs.\");\n}\n\ntry {\n  let s = null;\n  console.log(s.length);\n} catch (e) {\n  console.log(\"Null reference caught!\");\n}",
+    "order": 19,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "exceptions",
+      "error-handling"
+    ]
+  },
+  {
+    "lessonId": "js-020",
+    "title": "Custom Exceptions / Errors",
+    "description": "Create your own exception classes to represent domain-specific errors.",
+    "languageId": "js",
+    "contentMarkdown": "## Custom Exceptions / Errors\n\nYou can create your own error classes by extending the built-in `Error` class.\n\n### Example\n``` javascript\nclass InsufficientFundsError extends Error {\n  constructor(amount) {\n    super(\"Insufficient funds. Tried to withdraw: \" + amount);\n    this.name = \"InsufficientFundsError\";\n  }\n}\n\nclass Wallet {\n  constructor(balance) {\n    this.balance = balance;\n  }\n\n  withdraw(amount) {\n    if (amount > this.balance) {\n      throw new InsufficientFundsError(amount);\n    }\n    this.balance -= amount;\n    console.log(\"Withdrew: \" + amount + \". Remaining: \" + this.balance);\n  }\n}\n\nlet wallet = new Wallet(100);\ntry {\n  wallet.withdraw(50);\n  wallet.withdraw(80);\n} catch (e) {\n  console.log(e.message);\n}\n```\n\n### Real-life use\nCustom errors improve error clarity \u2014 ValidationError, NetworkError, and AuthenticationError all convey domain meaning.",
+    "starterCode": "class InsufficientFundsError extends Error {\n  constructor(amount) {\n    super(\"Insufficient funds. Tried to withdraw: \" + amount);\n    this.name = \"InsufficientFundsError\";\n  }\n}\n\nclass Wallet {\n  constructor(balance) {\n    this.balance = balance;\n  }\n\n  withdraw(amount) {\n    if (amount > this.balance) {\n      throw new InsufficientFundsError(amount);\n    }\n    this.balance -= amount;\n    console.log(\"Withdrew: \" + amount + \". Remaining: \" + this.balance);\n  }\n}\n\nlet wallet = new Wallet(100);\ntry {\n  wallet.withdraw(50);\n  wallet.withdraw(80);\n} catch (e) {\n  console.log(e.message);\n}",
+    "solutionCode": "class InsufficientFundsError extends Error {\n  constructor(amount) {\n    super(\"Insufficient funds. Tried to withdraw: \" + amount);\n    this.name = \"InsufficientFundsError\";\n  }\n}\n\nclass Wallet {\n  constructor(balance) {\n    this.balance = balance;\n  }\n\n  withdraw(amount) {\n    if (amount > this.balance) {\n      throw new InsufficientFundsError(amount);\n    }\n    this.balance -= amount;\n    console.log(\"Withdrew: \" + amount + \". Remaining: \" + this.balance);\n  }\n}\n\nlet wallet = new Wallet(100);\ntry {\n  wallet.withdraw(50);\n  wallet.withdraw(80);\n} catch (e) {\n  console.log(e.message);\n}",
+    "order": 20,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "exceptions",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "js-021",
+    "title": "Maps / Dictionaries",
+    "description": "Store and retrieve key-value pairs efficiently.",
+    "languageId": "js",
+    "contentMarkdown": "## Maps / Dictionaries\n\nA `Map` stores data as key-value pairs. Keys can be any type; lookup is fast.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` javascript\nlet scores = new Map();\nscores.set(\"Alice\", 95);\nscores.set(\"Bob\", 82);\nscores.set(\"Charlie\", 91);\n\nconsole.log(\"Bob's score: \" + scores.get(\"Bob\"));\nscores.set(\"Bob\", 88);\nconsole.log(\"Updated Bob: \" + scores.get(\"Bob\"));\n\nfor (let [name, score] of scores) {\n  console.log(name + \" -> \" + score);\n}\n```\n\n### Real-life use\nMaps power dictionaries, caches, session stores, and config maps in nearly every application.",
+    "starterCode": "let scores = new Map();\nscores.set(\"Alice\", 95);\nscores.set(\"Bob\", 82);\nscores.set(\"Charlie\", 91);\n\nconsole.log(\"Bob's score: \" + scores.get(\"Bob\"));\nscores.set(\"Bob\", 88);\nconsole.log(\"Updated Bob: \" + scores.get(\"Bob\"));\n\nfor (let [name, score] of scores) {\n  console.log(name + \" -> \" + score);\n}",
+    "solutionCode": "let scores = new Map();\nscores.set(\"Alice\", 95);\nscores.set(\"Bob\", 82);\nscores.set(\"Charlie\", 91);\n\nconsole.log(\"Bob's score: \" + scores.get(\"Bob\"));\nscores.set(\"Bob\", 88);\nconsole.log(\"Updated Bob: \" + scores.get(\"Bob\"));\n\nfor (let [name, score] of scores) {\n  console.log(name + \" -> \" + score);\n}",
+    "order": 21,
+    "durationMinutes": 14,
+    "points": 17,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "js-022",
+    "title": "Sets",
+    "description": "Store unique values and perform set operations.",
+    "languageId": "js",
+    "contentMarkdown": "## Sets\n\nA `Set` stores unique values with no guaranteed order. It's backed by a hash table.\n\n### Common Methods\n- Use built-in methods to work with strings, arrays, or collections.\n\n### Example\n``` javascript\nlet tags = new Set();\ntags.add(\"javascript\");\ntags.add(\"oop\");\ntags.add(\"javascript\");\ntags.add(\"collections\");\n\nconsole.log(tags);\nconsole.log(\"Contains javascript: \" + tags.has(\"javascript\"));\nconsole.log(\"Size: \" + tags.size);\n```\n\n### Real-life use\nSets enforce uniqueness \u2014 perfect for tracking visited URLs, unique user IDs, or deduplicating records.",
+    "starterCode": "let tags = new Set();\ntags.add(\"javascript\");\ntags.add(\"oop\");\ntags.add(\"javascript\");\ntags.add(\"collections\");\n\nconsole.log(tags);\nconsole.log(\"Contains javascript: \" + tags.has(\"javascript\"));\nconsole.log(\"Size: \" + tags.size);",
+    "solutionCode": "let tags = new Set();\ntags.add(\"javascript\");\ntags.add(\"oop\");\ntags.add(\"javascript\");\ntags.add(\"collections\");\n\nconsole.log(tags);\nconsole.log(\"Contains javascript: \" + tags.has(\"javascript\"));\nconsole.log(\"Size: \" + tags.size);",
+    "order": 22,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "collections",
+      "data-structures"
+    ]
+  },
+  {
+    "lessonId": "js-023",
+    "title": "Generics / Templates",
+    "description": "Write flexible, type-safe code that works with any data type.",
+    "languageId": "js",
+    "contentMarkdown": "## Generics / Templates\n\nJavaScript doesn't have generics, but TypeScript does. In plain JS, you work with dynamic types.\n\n### Example\n``` javascript\n// JavaScript is dynamically typed, no generics needed\nlet box = {\n  value: 42,\n  getValue: function() { return this.value; }\n};\n\nconsole.log(box.getValue());\n```\n\n### Real-life use\nDynamic typing in JavaScript eliminates the need for generics, but TypeScript uses them for type safety.",
+    "starterCode": "// JavaScript is dynamically typed, no generics needed\nlet box = {\n  value: 42,\n  getValue: function() { return this.value; }\n};\n\nconsole.log(box.getValue());",
+    "solutionCode": "// JavaScript is dynamically typed, no generics needed\nlet box = {\n  value: 42,\n  getValue: function() { return this.value; }\n};\n\nconsole.log(box.getValue());",
+    "order": 23,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "generics",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "js-024",
+    "title": "Recursion",
+    "description": "Solve problems by having a function call itself.",
+    "languageId": "js",
+    "contentMarkdown": "## Recursion\n\nRecursion is when a function calls itself. Every recursive function needs a base case to stop.\n\n### Example\n``` javascript\nfunction factorial(n) {\n  if (n <= 1) return 1;\n  return n * factorial(n - 1);\n}\n\nfunction fibonacci(n) {\n  if (n <= 1) return n;\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nconsole.log(\"5! = \" + factorial(5));\nconsole.log(\"Fib(7) = \" + fibonacci(7));\n```\n\n### Real-life use\nRecursion is used in tree traversals, folder scanning, parsing nested structures (JSON/XML), and divide-and-conquer algorithms like mergesort.",
+    "starterCode": "function factorial(n) {\n  if (n <= 1) return 1;\n  return n * factorial(n - 1);\n}\n\nfunction fibonacci(n) {\n  if (n <= 1) return n;\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nconsole.log(\"5! = \" + factorial(5));\nconsole.log(\"Fib(7) = \" + fibonacci(7));",
+    "solutionCode": "function factorial(n) {\n  if (n <= 1) return 1;\n  return n * factorial(n - 1);\n}\n\nfunction fibonacci(n) {\n  if (n <= 1) return n;\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nconsole.log(\"5! = \" + factorial(5));\nconsole.log(\"Fib(7) = \" + fibonacci(7));",
+    "order": 24,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "recursion",
+      "algorithms"
+    ]
+  },
+  {
+    "lessonId": "js-025",
+    "title": "Static Members / Global Functions",
+    "description": "Use static/global members that belong to the class/module.",
+    "languageId": "js",
+    "contentMarkdown": "## Static Members / Global Functions\n\nStatic methods belong to the class itself, not to any individual object. All instances share the same static method.\n\n### Example\n``` javascript\nclass Counter {\n  static count = 0;\n  \n  constructor() {\n    Counter.count++;\n    this.id = Counter.count;\n  }\n\n  static getCount() {\n    return Counter.count;\n  }\n\n  display() {\n    console.log(\"Counter #\" + this.id);\n  }\n}\n\nlet c1 = new Counter();\nlet c2 = new Counter();\nlet c3 = new Counter();\nc1.display();\nc2.display();\nc3.display();\nconsole.log(\"Total counters: \" + Counter.getCount());\n```\n\n### Real-life use\nStatic members are used for constants (Math.PI), utility methods (Math.sqrt()), singleton patterns, and tracking shared state.",
+    "starterCode": "class Counter {\n  static count = 0;\n  \n  constructor() {\n    Counter.count++;\n    this.id = Counter.count;\n  }\n\n  static getCount() {\n    return Counter.count;\n  }\n\n  display() {\n    console.log(\"Counter #\" + this.id);\n  }\n}\n\nlet c1 = new Counter();\nlet c2 = new Counter();\nlet c3 = new Counter();\nc1.display();\nc2.display();\nc3.display();\nconsole.log(\"Total counters: \" + Counter.getCount());",
+    "solutionCode": "class Counter {\n  static count = 0;\n  \n  constructor() {\n    Counter.count++;\n    this.id = Counter.count;\n  }\n\n  static getCount() {\n    return Counter.count;\n  }\n\n  display() {\n    console.log(\"Counter #\" + this.id);\n  }\n}\n\nlet c1 = new Counter();\nlet c2 = new Counter();\nlet c3 = new Counter();\nc1.display();\nc2.display();\nc3.display();\nconsole.log(\"Total counters: \" + Counter.getCount());",
+    "order": 25,
+    "durationMinutes": 13,
+    "points": 16,
+    "tags": [
+      "static",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "js-026",
+    "title": "Enums",
+    "description": "Define a fixed set of named constants using enum.",
+    "languageId": "js",
+    "contentMarkdown": "## Enums\n\nJavaScript doesn't have built-in enums, but you can simulate them with objects or classes.\n\n### Example\n``` javascript\nconst Direction = {\n  NORTH: \"north\",\n  SOUTH: \"south\",\n  EAST: \"east\",\n  WEST: \"west\"\n};\n\nconsole.log(\"Direction: \" + Direction.NORTH);\n\nfor (let dir in Direction) {\n  console.log(dir);\n}\n```\n\n### Real-life use\nEnums model states: order status (PENDING, SHIPPED, DELIVERED), user roles (ADMIN, USER, GUEST), HTTP methods (GET, POST, PUT, DELETE).",
+    "starterCode": "const Direction = {\n  NORTH: \"north\",\n  SOUTH: \"south\",\n  EAST: \"east\",\n  WEST: \"west\"\n};\n\nconsole.log(\"Direction: \" + Direction.NORTH);\n\nfor (let dir in Direction) {\n  console.log(dir);\n}",
+    "solutionCode": "const Direction = {\n  NORTH: \"north\",\n  SOUTH: \"south\",\n  EAST: \"east\",\n  WEST: \"west\"\n};\n\nconsole.log(\"Direction: \" + Direction.NORTH);\n\nfor (let dir in Direction) {\n  console.log(dir);\n}",
+    "order": 26,
+    "durationMinutes": 12,
+    "points": 15,
+    "tags": [
+      "enums",
+      "oop"
+    ]
+  },
+  {
+    "lessonId": "js-027",
+    "title": "Lambda Expressions / Closures",
+    "description": "Write concise anonymous functions.",
+    "languageId": "js",
+    "contentMarkdown": "## Lambda Expressions / Closures\n\nArrow functions (`=>`) are JavaScript's concise way to write anonymous functions.\n\n### Syntax\n``` javascript\nparameter => expression\n```\n\n### Example\n``` javascript\nlet numbers = [1, 2, 3, 4, 5];\nlet evens = numbers.filter(n => n % 2 === 0);\nconsole.log(evens);\n\nlet doubled = numbers.map(n => n * 2);\nconsole.log(doubled);\n\nlet sum = numbers.reduce((a, b) => a + b, 0);\nconsole.log(\"Sum: \" + sum);\n```\n\n### Real-life use\nLambdas are used for event listeners, comparators, callbacks, and array processing operations.",
+    "starterCode": "let numbers = [1, 2, 3, 4, 5];\nlet evens = numbers.filter(n => n % 2 === 0);\nconsole.log(evens);\n\nlet doubled = numbers.map(n => n * 2);\nconsole.log(doubled);\n\nlet sum = numbers.reduce((a, b) => a + b, 0);\nconsole.log(\"Sum: \" + sum);",
+    "solutionCode": "let numbers = [1, 2, 3, 4, 5];\nlet evens = numbers.filter(n => n % 2 === 0);\nconsole.log(evens);\n\nlet doubled = numbers.map(n => n * 2);\nconsole.log(doubled);\n\nlet sum = numbers.reduce((a, b) => a + b, 0);\nconsole.log(\"Sum: \" + sum);",
+    "order": 27,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "lambdas",
+      "functional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "js-028",
+    "title": "Streams / Iterators",
+    "description": "Process collections declaratively.",
+    "languageId": "js",
+    "contentMarkdown": "## Streams / Iterators\n\nJavaScript has array methods like `map`, `filter`, and `reduce` for processing collections declaratively.\n\n### Example\n``` javascript\nlet numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];\nlet result = numbers\n  .filter(n => n % 2 === 0)\n  .map(n => n * n);\nconsole.log(result);\n\nlet sum = numbers.reduce((a, b) => a + b, 0);\nconsole.log(\"Sum: \" + sum);\n\nlet count = numbers.filter(n => n > 5).length;\nconsole.log(\"Count > 5: \" + count);\n```\n\n### Real-life use\nStreams simplify complex data transformations: filtering products, aggregating sales data, and mapping API response lists.",
+    "starterCode": "let numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];\nlet result = numbers\n  .filter(n => n % 2 === 0)\n  .map(n => n * n);\nconsole.log(result);\n\nlet sum = numbers.reduce((a, b) => a + b, 0);\nconsole.log(\"Sum: \" + sum);\n\nlet count = numbers.filter(n => n > 5).length;\nconsole.log(\"Count > 5: \" + count);",
+    "solutionCode": "let numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];\nlet result = numbers\n  .filter(n => n % 2 === 0)\n  .map(n => n * n);\nconsole.log(result);\n\nlet sum = numbers.reduce((a, b) => a + b, 0);\nconsole.log(\"Sum: \" + sum);\n\nlet count = numbers.filter(n => n > 5).length;\nconsole.log(\"Count > 5: \" + count);",
+    "order": 28,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "streams",
+      "functional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "js-029",
+    "title": "File I/O",
+    "description": "Read from and write to files.",
+    "languageId": "js",
+    "contentMarkdown": "## File I/O\n\nJavaScript uses the `fs` module in Node.js for file operations. In browsers, use File API.\n\n### Example\n``` javascript\nconst fs = require(\"fs\");\n\n// Write to file\nfs.writeFileSync(\"output.txt\", \"Hello, File I/O!\\nSecond line.\\n\");\n\n// Read from file\nlet content = fs.readFileSync(\"output.txt\", \"utf8\");\nconsole.log(content);\n```\n\n### Real-life use\nFile I/O is used in log writing, config file reading, report generation, and data import/export.",
+    "starterCode": "const fs = require(\"fs\");\n\n// Write to file\nfs.writeFileSync(\"output.txt\", \"Hello, File I/O!\\nSecond line.\\n\");\n\n// Read from file\nlet content = fs.readFileSync(\"output.txt\", \"utf8\");\nconsole.log(content);",
+    "solutionCode": "const fs = require(\"fs\");\n\n// Write to file\nfs.writeFileSync(\"output.txt\", \"Hello, File I/O!\\nSecond line.\\n\");\n\n// Read from file\nlet content = fs.readFileSync(\"output.txt\", \"utf8\");\nconsole.log(content);",
+    "order": 29,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "file-io",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "js-030",
+    "title": "Concurrency / Threads",
+    "description": "Run multiple tasks concurrently.",
+    "languageId": "js",
+    "contentMarkdown": "## Concurrency / Threads\n\nJavaScript uses async/await and Promises for asynchronous operations, not traditional threads.\n\n### Example\n``` javascript\nasync function fetchData() {\n  try {\n    let response = await fetch(\"https://api.example.com/data\");\n    let data = await response.json();\n    console.log(data);\n  } catch (error) {\n    console.log(\"Error:\", error);\n  }\n}\n\nfetchData();\n```\n\n### Real-life use\nAsync/await enables parallel downloads, background processing, server request handling, and UI responsiveness.",
+    "starterCode": "async function fetchData() {\n  try {\n    let response = await fetch(\"https://api.example.com/data\");\n    let data = await response.json();\n    console.log(data);\n  } catch (error) {\n    console.log(\"Error:\", error);\n  }\n}\n\nfetchData();",
+    "solutionCode": "async function fetchData() {\n  try {\n    let response = await fetch(\"https://api.example.com/data\");\n    let data = await response.json();\n    console.log(data);\n  } catch (error) {\n    console.log(\"Error:\", error);\n  }\n}\n\nfetchData();",
+    "order": 30,
+    "durationMinutes": 20,
+    "points": 24,
+    "tags": [
+      "concurrency",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "js-031",
+    "title": "Optionals / Null Safety",
+    "description": "Handle nullable values safely.",
+    "languageId": "js",
+    "contentMarkdown": "## Optionals / Null Safety\n\nJavaScript doesn't have built-in optionals, but you can use null checks or libraries like Optional.js.\n\n### Example\n``` javascript\n// JavaScript uses null/undefined checks\nlet user = { name: \"Alice\" };\nlet displayName = user.name || \"Unknown\";\nconsole.log(displayName);\n\nlet user2 = null;\nlet displayName2 = user2?.name || \"Unknown\";\nconsole.log(displayName2);\n```\n\n### Real-life use\nOptional chaining and nullish coalescing prevent runtime errors when accessing potentially undefined properties.",
+    "starterCode": "// JavaScript uses null/undefined checks\nlet user = { name: \"Alice\" };\nlet displayName = user.name || \"Unknown\";\nconsole.log(displayName);\n\nlet user2 = null;\nlet displayName2 = user2?.name || \"Unknown\";\nconsole.log(displayName2);",
+    "solutionCode": "// JavaScript uses null/undefined checks\nlet user = { name: \"Alice\" };\nlet displayName = user.name || \"Unknown\";\nconsole.log(displayName);\n\nlet user2 = null;\nlet displayName2 = user2?.name || \"Unknown\";\nconsole.log(displayName2);",
+    "order": 31,
+    "durationMinutes": 15,
+    "points": 18,
+    "tags": [
+      "optional",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "js-032",
+    "title": "Nested Classes / Modules",
+    "description": "Define classes within classes or organize code in modules.",
+    "languageId": "js",
+    "contentMarkdown": "## Nested Classes / Modules\n\nJavaScript supports classes within classes and modules for organization.\n\n### Example\n``` javascript\nclass Outer {\n  static innerMessage = \"Hello from Outer!\";\n\n  static Inner = class {\n    display() {\n      console.log(Outer.innerMessage);\n    }\n  }\n}\n\nlet inner = new Outer.Inner();\ninner.display();\n```\n\n### Real-life use\nNested classes are used in UI event listeners, iterators within collections, and builder patterns.",
+    "starterCode": "class Outer {\n  static innerMessage = \"Hello from Outer!\";\n\n  static Inner = class {\n    display() {\n      console.log(Outer.innerMessage);\n    }\n  }\n}\n\nlet inner = new Outer.Inner();\ninner.display();",
+    "solutionCode": "class Outer {\n  static innerMessage = \"Hello from Outer!\";\n\n  static Inner = class {\n    display() {\n      console.log(Outer.innerMessage);\n    }\n  }\n}\n\nlet inner = new Outer.Inner();\ninner.display();",
+    "order": 32,
+    "durationMinutes": 16,
+    "points": 20,
+    "tags": [
+      "oop",
+      "modules",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "js-033",
+    "title": "Modern Features",
+    "description": "Explore modern language features and patterns.",
+    "languageId": "js",
+    "contentMarkdown": "## Modern Features\n\nModern JavaScript features include destructuring, spread operator, and template literals.\n\n### Example\n``` javascript\nlet { name, age } = { name: \"Alice\", age: 25 };\nconsole.log(`${name} is ${age} years old`);\n\nlet arr1 = [1, 2, 3];\nlet arr2 = [...arr1, 4, 5];\nconsole.log(arr2);\n\nlet obj1 = { a: 1, b: 2 };\nlet obj2 = { ...obj1, c: 3 };\nconsole.log(obj2);\n```\n\n### Real-life use\nModern features like destructuring and spread operators make code more concise and readable.",
+    "starterCode": "let { name, age } = { name: \"Alice\", age: 25 };\nconsole.log(`${name} is ${age} years old`);\n\nlet arr1 = [1, 2, 3];\nlet arr2 = [...arr1, 4, 5];\nconsole.log(arr2);\n\nlet obj1 = { a: 1, b: 2 };\nlet obj2 = { ...obj1, c: 3 };\nconsole.log(obj2);",
+    "solutionCode": "let { name, age } = { name: \"Alice\", age: 25 };\nconsole.log(`${name} is ${age} years old`);\n\nlet arr1 = [1, 2, 3];\nlet arr2 = [...arr1, 4, 5];\nconsole.log(arr2);\n\nlet obj1 = { a: 1, b: 2 };\nlet obj2 = { ...obj1, c: 3 };\nconsole.log(obj2);",
+    "order": 33,
+    "durationMinutes": 13,
+    "points": 16,
+    "tags": [
+      "modern",
+      "advanced"
+    ]
+  },
+  {
+    "lessonId": "js-034",
+    "title": "Functional Programming",
+    "description": "Use functional programming concepts and built-in functions.",
+    "languageId": "js",
+    "contentMarkdown": "## Functional Programming\n\nJavaScript supports functional programming with first-class functions, closures, and higher-order functions.\n\n### Example\n``` javascript\nlet numbers = [1, 2, 3, 4, 5];\n\n// Higher-order functions\nlet isEven = n => n % 2 === 0;\nlet square = n => n * n;\nlet add = (a, b) => a + b;\n\nlet result = numbers\n  .filter(isEven)\n  .map(square)\n  .reduce(add, 0);\n\nconsole.log(\"Result:\", result);\n\n// Closures\nlet createCounter = () => {\n  let count = 0;\n  return () => ++count;\n};\n\nlet counter = createCounter();\nconsole.log(counter());\nconsole.log(counter());\n```\n\n### Real-life use\nFunctional programming enables composable, testable code with pure functions and immutable data.",
+    "starterCode": "let numbers = [1, 2, 3, 4, 5];\n\n// Higher-order functions\nlet isEven = n => n % 2 === 0;\nlet square = n => n * n;\nlet add = (a, b) => a + b;\n\nlet result = numbers\n  .filter(isEven)\n  .map(square)\n  .reduce(add, 0);\n\nconsole.log(\"Result:\", result);\n\n// Closures\nlet createCounter = () => {\n  let count = 0;\n  return () => ++count;\n};\n\nlet counter = createCounter();\nconsole.log(counter());\nconsole.log(counter());",
+    "solutionCode": "let numbers = [1, 2, 3, 4, 5];\n\n// Higher-order functions\nlet isEven = n => n % 2 === 0;\nlet square = n => n * n;\nlet add = (a, b) => a + b;\n\nlet result = numbers\n  .filter(isEven)\n  .map(square)\n  .reduce(add, 0);\n\nconsole.log(\"Result:\", result);\n\n// Closures\nlet createCounter = () => {\n  let count = 0;\n  return () => ++count;\n};\n\nlet counter = createCounter();\nconsole.log(counter());\nconsole.log(counter());",
+    "order": 34,
+    "durationMinutes": 18,
+    "points": 22,
+    "tags": [
+      "functional",
+      "advanced"
+    ]
+  }
+]
